@@ -86,7 +86,8 @@
    "categoria": "Universidade federal",
    "uf": "AC",
    "url": "https://www.ufac.br/",
-   "ead_url": "https://ead.ufac.br/"
+   "ead_url": "https://ead.ufac.br/",
+   "aliases": []
   },
   {
    "sigla": "UNIFAP",
@@ -94,7 +95,8 @@
    "categoria": "Universidade federal",
    "uf": "AP",
    "url": "https://www.unifap.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFAM",
@@ -102,7 +104,8 @@
    "categoria": "Universidade federal",
    "uf": "AM",
    "url": "https://www.ufam.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFPA",
@@ -110,7 +113,8 @@
    "categoria": "Universidade federal",
    "uf": "PA",
    "url": "https://www.ufpa.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFOPA",
@@ -118,7 +122,8 @@
    "categoria": "Universidade federal",
    "uf": "PA",
    "url": "https://www.ufopa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIFESSPA",
@@ -126,7 +131,8 @@
    "categoria": "Universidade federal",
    "uf": "PA",
    "url": "https://www.unifesspa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRA",
@@ -134,7 +140,8 @@
    "categoria": "Universidade federal",
    "uf": "PA",
    "url": "https://novo.ufra.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIR",
@@ -142,7 +149,8 @@
    "categoria": "Universidade federal",
    "uf": "RO",
    "url": "https://www.unir.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRR",
@@ -150,7 +158,8 @@
    "categoria": "Universidade federal",
    "uf": "RR",
    "url": "https://ufrr.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFT",
@@ -158,7 +167,8 @@
    "categoria": "Universidade federal",
    "uf": "TO",
    "url": "https://www.uft.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFNT",
@@ -166,7 +176,8 @@
    "categoria": "Universidade federal",
    "uf": "TO",
    "url": "https://www.ufnt.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFAL",
@@ -174,7 +185,8 @@
    "categoria": "Universidade federal",
    "uf": "AL",
    "url": "https://ufal.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFBA",
@@ -182,7 +194,8 @@
    "categoria": "Universidade federal",
    "uf": "BA",
    "url": "https://www.ufba.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRB",
@@ -190,7 +203,8 @@
    "categoria": "Universidade federal",
    "uf": "BA",
    "url": "https://www.ufrb.edu.br/",
-   "ead_url": "https://www2.ufrb.edu.br/ead/"
+   "ead_url": "https://www2.ufrb.edu.br/ead/",
+   "aliases": []
   },
   {
    "sigla": "UFSB",
@@ -198,7 +212,8 @@
    "categoria": "Universidade federal",
    "uf": "BA",
    "url": "https://ufsb.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFOB",
@@ -206,7 +221,8 @@
    "categoria": "Universidade federal",
    "uf": "BA",
    "url": "https://ufob.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNILAB",
@@ -214,7 +230,8 @@
    "categoria": "Universidade federal",
    "uf": "CE",
    "url": "https://unilab.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFC",
@@ -222,7 +239,8 @@
    "categoria": "Universidade federal",
    "uf": "CE",
    "url": "https://www.ufc.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFCA",
@@ -230,7 +248,8 @@
    "categoria": "Universidade federal",
    "uf": "CE",
    "url": "https://www.ufca.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFMA",
@@ -238,7 +257,8 @@
    "categoria": "Universidade federal",
    "uf": "MA",
    "url": "https://portalpadrao.ufma.br/",
-   "ead_url": "https://portalpadrao.ufma.br/dted"
+   "ead_url": "https://portalpadrao.ufma.br/dted",
+   "aliases": []
   },
   {
    "sigla": "UFPB",
@@ -246,7 +266,8 @@
    "categoria": "Universidade federal",
    "uf": "PB",
    "url": "https://www.ufpb.br/",
-   "ead_url": "https://www.sead.ufpb.br/"
+   "ead_url": "https://www.sead.ufpb.br/",
+   "aliases": []
   },
   {
    "sigla": "UFCG",
@@ -254,7 +275,8 @@
    "categoria": "Universidade federal",
    "uf": "PB",
    "url": "https://portal.ufcg.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFPE",
@@ -262,7 +284,8 @@
    "categoria": "Universidade federal",
    "uf": "PE",
    "url": "https://www.ufpe.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRPE",
@@ -270,7 +293,8 @@
    "categoria": "Universidade federal",
    "uf": "PE",
    "url": "https://www.ufrpe.br/",
-   "ead_url": "https://www.ead.ufrpe.br/"
+   "ead_url": "https://www.ead.ufrpe.br/",
+   "aliases": []
   },
   {
    "sigla": "UFAPE",
@@ -278,7 +302,8 @@
    "categoria": "Universidade federal",
    "uf": "PE",
    "url": "https://ufape.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIVASF",
@@ -286,7 +311,8 @@
    "categoria": "Universidade federal",
    "uf": "PE",
    "url": "https://portais.univasf.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFPI",
@@ -294,7 +320,10 @@
    "categoria": "Universidade federal",
    "uf": "PI",
    "url": "https://ufpi.br/",
-   "ead_url": "https://ufpi.br/cead"
+   "ead_url": "https://ufpi.br/cead",
+   "aliases": [
+    "FUFPI"
+   ]
   },
   {
    "sigla": "UFDPar",
@@ -302,7 +331,8 @@
    "categoria": "Universidade federal",
    "uf": "PI",
    "url": "https://ufdpar.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRN",
@@ -310,7 +340,8 @@
    "categoria": "Universidade federal",
    "uf": "RN",
    "url": "https://www.ufrn.br/",
-   "ead_url": "https://sedis.ufrn.br/"
+   "ead_url": "https://sedis.ufrn.br/",
+   "aliases": []
   },
   {
    "sigla": "UFERSA",
@@ -318,7 +349,8 @@
    "categoria": "Universidade federal",
    "uf": "RN",
    "url": "https://ufersa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFS",
@@ -326,7 +358,8 @@
    "categoria": "Universidade federal",
    "uf": "SE",
    "url": "https://www.ufs.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFG",
@@ -334,7 +367,8 @@
    "categoria": "Universidade federal",
    "uf": "GO",
    "url": "https://ufg.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFJ",
@@ -342,7 +376,8 @@
    "categoria": "Universidade federal",
    "uf": "GO",
    "url": "https://portalufj.jatai.ufg.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFCAT",
@@ -350,7 +385,8 @@
    "categoria": "Universidade federal",
    "uf": "GO",
    "url": "https://ufcat.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFMT",
@@ -358,7 +394,8 @@
    "categoria": "Universidade federal",
    "uf": "MT",
    "url": "https://www.ufmt.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFR",
@@ -366,7 +403,8 @@
    "categoria": "Universidade federal",
    "uf": "MT",
    "url": "https://ufr.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFMS",
@@ -374,7 +412,8 @@
    "categoria": "Universidade federal",
    "uf": "MS",
    "url": "https://www.ufms.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFGD",
@@ -382,7 +421,8 @@
    "categoria": "Universidade federal",
    "uf": "MS",
    "url": "https://portal.ufgd.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UnB",
@@ -390,7 +430,8 @@
    "categoria": "Universidade federal",
    "uf": "DF",
    "url": "https://www.unb.br/",
-   "ead_url": "https://cead.unb.br/"
+   "ead_url": "https://cead.unb.br/",
+   "aliases": []
   },
   {
    "sigla": "UFES",
@@ -398,7 +439,8 @@
    "categoria": "Universidade federal",
    "uf": "ES",
    "url": "https://www.ufes.br/",
-   "ead_url": "https://sead.ufes.br/"
+   "ead_url": "https://sead.ufes.br/",
+   "aliases": []
   },
   {
    "sigla": "UFMG",
@@ -406,7 +448,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://ufmg.br/",
-   "ead_url": "https://www.ufmg.br/dedd/"
+   "ead_url": "https://www.ufmg.br/dedd/",
+   "aliases": []
   },
   {
    "sigla": "UFOP",
@@ -414,7 +457,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://ufop.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFJF",
@@ -422,7 +466,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://www2.ufjf.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFLA",
@@ -430,7 +475,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://ufla.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFV",
@@ -438,7 +484,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://www.ufv.br/",
-   "ead_url": "https://www.cead.ufv.br/site/"
+   "ead_url": "https://www.cead.ufv.br/site/",
+   "aliases": []
   },
   {
    "sigla": "UFU",
@@ -446,7 +493,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://ufu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFTM",
@@ -454,7 +502,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://www.uftm.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFSJ",
@@ -462,7 +511,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://ufsj.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIFAL-MG",
@@ -470,7 +520,10 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://www.unifal-mg.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "UNIFAL"
+   ]
   },
   {
    "sigla": "UNIFEI",
@@ -478,7 +531,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://unifei.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFVJM",
@@ -486,7 +540,8 @@
    "categoria": "Universidade federal",
    "uf": "MG",
    "url": "https://portal.ufvjm.edu.br/",
-   "ead_url": "https://www.ead.ufvjm.edu.br/"
+   "ead_url": "https://www.ead.ufvjm.edu.br/",
+   "aliases": []
   },
   {
    "sigla": "UFRJ",
@@ -494,7 +549,8 @@
    "categoria": "Universidade federal",
    "uf": "RJ",
    "url": "https://ufrj.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFF",
@@ -502,7 +558,8 @@
    "categoria": "Universidade federal",
    "uf": "RJ",
    "url": "https://www.uff.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRRJ",
@@ -510,7 +567,8 @@
    "categoria": "Universidade federal",
    "uf": "RJ",
    "url": "https://portal.ufrrj.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIRIO",
@@ -518,7 +576,8 @@
    "categoria": "Universidade federal",
    "uf": "RJ",
    "url": "https://www.unirio.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIFESP",
@@ -526,7 +585,8 @@
    "categoria": "Universidade federal",
    "uf": "SP",
    "url": "https://www.unifesp.br/",
-   "ead_url": "https://site.unifesp.br/uab/"
+   "ead_url": "https://site.unifesp.br/uab/",
+   "aliases": []
   },
   {
    "sigla": "UFSCar",
@@ -534,7 +594,8 @@
    "categoria": "Universidade federal",
    "uf": "SP",
    "url": "https://www.ufscar.br/",
-   "ead_url": "https://www.sead.ufscar.br/"
+   "ead_url": "https://www.sead.ufscar.br/",
+   "aliases": []
   },
   {
    "sigla": "UFABC",
@@ -542,7 +603,8 @@
    "categoria": "Universidade federal",
    "uf": "SP",
    "url": "https://www.ufabc.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFPR",
@@ -550,7 +612,8 @@
    "categoria": "Universidade federal",
    "uf": "PR",
    "url": "https://ufpr.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UTFPR",
@@ -558,7 +621,8 @@
    "categoria": "Universidade federal",
    "uf": "PR",
    "url": "https://www.utfpr.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNILA",
@@ -566,7 +630,8 @@
    "categoria": "Universidade federal",
    "uf": "PR",
    "url": "https://portal.unila.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFSC",
@@ -574,7 +639,8 @@
    "categoria": "Universidade federal",
    "uf": "SC",
    "url": "https://ufsc.br/",
-   "ead_url": "https://uab.ufsc.br/"
+   "ead_url": "https://uab.ufsc.br/",
+   "aliases": []
   },
   {
    "sigla": "UFFS",
@@ -582,7 +648,8 @@
    "categoria": "Universidade federal",
    "uf": "SC",
    "url": "https://www.uffs.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFRGS",
@@ -590,7 +657,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://www.ufrgs.br/",
-   "ead_url": "https://www.ufrgs.br/sead/"
+   "ead_url": "https://www.ufrgs.br/sead/",
+   "aliases": []
   },
   {
    "sigla": "UFSM",
@@ -598,7 +666,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://www.ufsm.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFPel",
@@ -606,7 +675,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://portal.ufpel.edu.br/",
-   "ead_url": "https://wp.ufpel.edu.br/cpted/"
+   "ead_url": "https://wp.ufpel.edu.br/cpted/",
+   "aliases": []
   },
   {
    "sigla": "FURG",
@@ -614,7 +684,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://www.furg.br/",
-   "ead_url": "https://sead.furg.br/editais"
+   "ead_url": "https://sead.furg.br/editais",
+   "aliases": []
   },
   {
    "sigla": "UNIPAMPA",
@@ -622,7 +693,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://unipampa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UFCSPA",
@@ -630,7 +702,8 @@
    "categoria": "Universidade federal",
    "uf": "RS",
    "url": "https://ufcspa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFAC",
@@ -638,7 +711,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "AC",
    "url": "https://www.ifac.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFAL",
@@ -646,7 +720,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "AL",
    "url": "https://www2.ifal.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFAP",
@@ -654,7 +729,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "AP",
    "url": "https://portal.ifap.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFAM",
@@ -662,7 +738,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "AM",
    "url": "https://www2.ifam.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFBA",
@@ -670,7 +747,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "BA",
    "url": "https://portal.ifba.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IF Baiano",
@@ -678,7 +756,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "BA",
    "url": "https://ifbaiano.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "IFBAIANO"
+   ]
   },
   {
    "sigla": "IFCE",
@@ -686,7 +767,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "CE",
    "url": "https://ifce.edu.br/",
-   "ead_url": "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/"
+   "ead_url": "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/",
+   "aliases": []
   },
   {
    "sigla": "IFB",
@@ -694,7 +776,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "DF",
    "url": "https://www.ifb.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFES",
@@ -702,7 +785,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "ES",
    "url": "https://www.ifes.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFG",
@@ -710,7 +794,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "GO",
    "url": "https://www.ifg.edu.br/",
-   "ead_url": "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead"
+   "ead_url": "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead",
+   "aliases": []
   },
   {
    "sigla": "IF Goiano",
@@ -718,7 +803,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "GO",
    "url": "https://www.ifgoiano.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "IFGOIANO"
+   ]
   },
   {
    "sigla": "IFMA",
@@ -726,7 +814,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MA",
    "url": "https://portal.ifma.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFMG",
@@ -734,7 +823,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://www.ifmg.edu.br/",
-   "ead_url": "https://plone.ifmg.edu.br/portal/educacao-a-distancia"
+   "ead_url": "https://plone.ifmg.edu.br/portal/educacao-a-distancia",
+   "aliases": []
   },
   {
    "sigla": "IFNMG",
@@ -742,7 +832,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://www.ifnmg.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFSULDEMINAS",
@@ -750,7 +841,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://portal.ifsuldeminas.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IF Sudeste MG",
@@ -758,7 +850,11 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://www.ifsudestemg.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "IFSEMG",
+    "IFSUDESTEMG"
+   ]
   },
   {
    "sigla": "IFTM",
@@ -766,7 +862,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://iftm.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFMT",
@@ -774,7 +871,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MT",
    "url": "https://ifmt.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFMS",
@@ -782,7 +880,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MS",
    "url": "https://www.ifms.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFPA",
@@ -790,7 +889,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PA",
    "url": "https://ifpa.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFPB",
@@ -798,7 +898,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PB",
    "url": "https://www.ifpb.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFPE",
@@ -806,7 +907,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PE",
    "url": "https://www.ifpe.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFSertãoPE",
@@ -814,7 +916,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PE",
    "url": "https://ifsertaope.edu.br/",
-   "ead_url": "https://ifsertaope.edu.br/ead/editais/"
+   "ead_url": "https://ifsertaope.edu.br/ead/editais/",
+   "aliases": [
+    "IF SERTÃO-PE"
+   ]
   },
   {
    "sigla": "IFPI",
@@ -822,7 +927,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PI",
    "url": "https://www.ifpi.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFPR",
@@ -830,7 +936,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PR",
    "url": "https://ifpr.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFRJ",
@@ -838,7 +945,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RJ",
    "url": "https://portal.ifrj.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFF",
@@ -846,7 +954,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RJ",
    "url": "https://portal1.iff.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "IF FLUMINENSE"
+   ]
   },
   {
    "sigla": "IFRN",
@@ -854,7 +965,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RN",
    "url": "https://portal.ifrn.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFRS",
@@ -862,7 +974,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RS",
    "url": "https://ifrs.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFFar",
@@ -870,7 +983,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RS",
    "url": "https://www.iffarroupilha.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "IFFARROUPILHA"
+   ]
   },
   {
    "sigla": "IFSul",
@@ -878,7 +994,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RS",
    "url": "https://www.ifsul.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFRO",
@@ -886,7 +1003,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RO",
    "url": "https://portal.ifro.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFRR",
@@ -894,7 +1012,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RR",
    "url": "https://www.ifrr.edu.br/",
-   "ead_url": "https://sgc.ifrr.edu.br/"
+   "ead_url": "https://sgc.ifrr.edu.br/",
+   "aliases": []
   },
   {
    "sigla": "IFSC",
@@ -902,7 +1021,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "SC",
    "url": "https://www.ifsc.edu.br/",
-   "ead_url": "https://www.ifsc.edu.br/editais-ead"
+   "ead_url": "https://www.ifsc.edu.br/editais-ead",
+   "aliases": []
   },
   {
    "sigla": "IFC",
@@ -910,7 +1030,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "SC",
    "url": "https://ifc.edu.br/",
-   "ead_url": "https://editais.ifc.edu.br/"
+   "ead_url": "https://editais.ifc.edu.br/",
+   "aliases": [
+    "IFCATARINENSE"
+   ]
   },
   {
    "sigla": "IFSP",
@@ -918,7 +1041,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "SP",
    "url": "https://www.ifsp.edu.br/",
-   "ead_url": "https://concursopublico.ifsp.edu.br/"
+   "ead_url": "https://concursopublico.ifsp.edu.br/",
+   "aliases": []
   },
   {
    "sigla": "IFS",
@@ -926,7 +1050,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "SE",
    "url": "https://www.ifs.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IFTO",
@@ -934,7 +1059,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "TO",
    "url": "https://portal.ifto.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "CEFET-MG",
@@ -942,7 +1068,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "MG",
    "url": "https://www.cefetmg.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "CEFET/RJ",
@@ -950,7 +1077,10 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RJ",
    "url": "https://www.cefet-rj.br/",
-   "ead_url": "https://processoseletivo.cefet-rj.br/"
+   "ead_url": "https://processoseletivo.cefet-rj.br/",
+   "aliases": [
+    "CEFET-RJ"
+   ]
   },
   {
    "sigla": "CPII",
@@ -958,7 +1088,8 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "RJ",
    "url": "https://www.cp2.g12.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEA",
@@ -966,7 +1097,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "AM",
    "url": "https://www1.uea.edu.br/",
-   "ead_url": "https://selecao1.uea.edu.br/?area=10&dest=lista"
+   "ead_url": "https://selecao1.uea.edu.br/?area=10&dest=lista",
+   "aliases": []
   },
   {
    "sigla": "UERR",
@@ -974,7 +1106,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RR",
    "url": "https://www.uerr.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEAP",
@@ -982,7 +1115,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "AP",
    "url": "https://www.ueap.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEPA",
@@ -990,7 +1124,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PA",
    "url": "https://www.uepa.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNITINS",
@@ -998,7 +1133,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "TO",
    "url": "https://www.unitins.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIRG",
@@ -1006,7 +1142,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "TO",
    "url": "https://www.unirg.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNEMAT",
@@ -1014,7 +1151,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MT",
    "url": "https://unemat.br/",
-   "ead_url": "https://dead.unemat.br/portal/"
+   "ead_url": "https://dead.unemat.br/portal/",
+   "aliases": []
   },
   {
    "sigla": "UEMS",
@@ -1022,7 +1160,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MS",
    "url": "https://www.uems.br/",
-   "ead_url": "https://ead4.uems.br/"
+   "ead_url": "https://ead4.uems.br/",
+   "aliases": []
   },
   {
    "sigla": "UEG",
@@ -1030,7 +1169,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "GO",
    "url": "https://www.ueg.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEMA",
@@ -1038,7 +1178,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MA",
    "url": "https://www.uema.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEMASUL",
@@ -1046,7 +1187,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MA",
    "url": "https://www.uemasul.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UESPI",
@@ -1054,7 +1196,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PI",
    "url": "https://www.uespi.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UECE",
@@ -1062,7 +1205,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "CE",
    "url": "https://www.uece.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UVA",
@@ -1070,7 +1214,10 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "CE",
    "url": "https://www.uvanet.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": [
+    "UVA-CE"
+   ]
   },
   {
    "sigla": "URCA",
@@ -1078,7 +1225,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "CE",
    "url": "https://www.urca.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UERN",
@@ -1086,7 +1234,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RN",
    "url": "https://portal.uern.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEPB",
@@ -1094,7 +1243,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PB",
    "url": "https://uepb.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UPE",
@@ -1102,7 +1252,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PE",
    "url": "https://www.upe.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNCISAL",
@@ -1110,7 +1261,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "AL",
    "url": "https://www.uncisal.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNEAL",
@@ -1118,7 +1270,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "AL",
    "url": "https://www.uneal.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNEB",
@@ -1126,7 +1279,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://portal.uneb.br/",
-   "ead_url": "https://unead.uneb.br/"
+   "ead_url": "https://unead.uneb.br/",
+   "aliases": []
   },
   {
    "sigla": "UEFS",
@@ -1134,7 +1288,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://www.uefs.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UESB",
@@ -1142,7 +1297,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://www.uesb.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UESC",
@@ -1150,7 +1306,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://www.uesc.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEMG",
@@ -1158,7 +1315,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MG",
    "url": "https://www.uemg.br/",
-   "ead_url": "https://www.uemg.br/publicacoes"
+   "ead_url": "https://www.uemg.br/publicacoes",
+   "aliases": []
   },
   {
    "sigla": "UNIMONTES",
@@ -1166,7 +1324,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "MG",
    "url": "https://unimontes.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UERJ",
@@ -1174,7 +1333,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RJ",
    "url": "https://www.uerj.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UENF",
@@ -1182,7 +1342,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RJ",
    "url": "https://uenf.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "CECIERJ",
@@ -1190,7 +1351,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RJ",
    "url": "https://www.cecierj.edu.br/",
-   "ead_url": "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/"
+   "ead_url": "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/",
+   "aliases": []
   },
   {
    "sigla": "USP",
@@ -1198,7 +1360,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://www5.usp.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNESP",
@@ -1206,7 +1369,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://www.unesp.br/",
-   "ead_url": "https://processoseletivo.ead.unesp.br/"
+   "ead_url": "https://processoseletivo.ead.unesp.br/",
+   "aliases": []
   },
   {
    "sigla": "UNICAMP",
@@ -1214,7 +1378,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://unicamp.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNIVESP",
@@ -1222,7 +1387,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://univesp.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "FAMERP",
@@ -1230,7 +1396,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://www.famerp.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "FAMEMA",
@@ -1238,7 +1405,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://www.famema.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "USCS",
@@ -1246,7 +1414,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://www.uscs.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNITAU",
@@ -1254,7 +1423,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SP",
    "url": "https://unitau.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UEL",
@@ -1262,7 +1432,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://portal.uel.br/",
-   "ead_url": "https://sites.uel.br/nead/editais/"
+   "ead_url": "https://sites.uel.br/nead/editais/",
+   "aliases": []
   },
   {
    "sigla": "UEM",
@@ -1270,7 +1441,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://www.uem.br/",
-   "ead_url": "https://www.nead.uem.br/"
+   "ead_url": "https://www.nead.uem.br/",
+   "aliases": []
   },
   {
    "sigla": "UEPG",
@@ -1278,7 +1450,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://www.uepg.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNICENTRO",
@@ -1286,7 +1459,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://www3.unicentro.br/",
-   "ead_url": "https://ead.unicentro.br/editais/"
+   "ead_url": "https://ead.unicentro.br/editais/",
+   "aliases": []
   },
   {
    "sigla": "UNIOESTE",
@@ -1294,7 +1468,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://www.unioeste.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UENP",
@@ -1302,7 +1477,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://uenp.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UNESPAR",
@@ -1310,7 +1486,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "PR",
    "url": "https://unespar.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UDESC",
@@ -1318,7 +1495,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SC",
    "url": "https://www.udesc.br/",
-   "ead_url": "https://www.udesc.br/cead"
+   "ead_url": "https://www.udesc.br/cead",
+   "aliases": []
   },
   {
    "sigla": "FURB",
@@ -1326,7 +1504,8 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "SC",
    "url": "https://www.furb.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "UERGS",
@@ -1334,7 +1513,73 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "RS",
    "url": "https://www.uergs.edu.br/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "UnDF",
+   "nome": "Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "DF",
+   "url": "https://www.undf.edu.br/",
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "UniRV",
+   "nome": "Universidade de Rio Verde (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "GO",
+   "url": "https://www.unirv.edu.br/",
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "UNIFIMES",
+   "nome": "Centro Universitário de Mineiros (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "GO",
+   "url": "https://www.unifimes.edu.br/",
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "UNICERRADO",
+   "nome": "Centro Universitário de Goiatuba (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "GO",
+   "url": "https://www.unicerrado.edu.br/",
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "UNIFAI",
+   "nome": "Centro Universitário de Adamantina (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.unifai.edu.br/",
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "Uni-FACEF",
+   "nome": "Centro Universitário Municipal de Franca",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.unifacef.com.br/",
+   "ead_url": null,
+   "aliases": [
+    "UNIFACEF"
+   ]
+  },
+  {
+   "sigla": "UNIFAE",
+   "nome": "Centro Universitário das Faculdades Associadas de Ensino (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.fae.br/",
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "IBC",
@@ -1342,7 +1587,8 @@
    "categoria": "Outra instituição pública da UAB",
    "uf": "RJ",
    "url": "https://www.gov.br/ibc/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
   },
   {
    "sigla": "INES",
@@ -1350,7 +1596,17 @@
    "categoria": "Outra instituição pública da UAB",
    "uf": "RJ",
    "url": "https://www.gov.br/ines/",
-   "ead_url": null
+   "ead_url": null,
+   "aliases": []
+  },
+  {
+   "sigla": "FIOCRUZ",
+   "nome": "Fundação Oswaldo Cruz",
+   "categoria": "Outra instituição pública da UAB",
+   "uf": "RJ",
+   "url": "https://portal.fiocruz.br/",
+   "ead_url": null,
+   "aliases": []
   }
  ]
 }

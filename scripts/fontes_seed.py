@@ -170,12 +170,25 @@ UNESPAR|Universidade Estadual do Paraná|PR|unespar.edu.br|
 UDESC|Universidade do Estado de Santa Catarina|SC|www.udesc.br|https://www.udesc.br/cead
 FURB|Universidade Regional de Blumenau (municipal)|SC|www.furb.br|
 UERGS|Universidade Estadual do Rio Grande do Sul|RS|www.uergs.edu.br|
+UnDF|Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes|DF|www.undf.edu.br|
+UniRV|Universidade de Rio Verde (municipal)|GO|www.unirv.edu.br|
+UNIFIMES|Centro Universitário de Mineiros (municipal)|GO|www.unifimes.edu.br|
+UNICERRADO|Centro Universitário de Goiatuba (municipal)|GO|www.unicerrado.edu.br|
+UNIFAI|Centro Universitário de Adamantina (municipal)|SP|www.unifai.edu.br|
+Uni-FACEF|Centro Universitário Municipal de Franca|SP|www.unifacef.com.br|
+UNIFAE|Centro Universitário das Faculdades Associadas de Ensino (municipal)|SP|www.fae.br|
 """
 
 OUTRAS_UAB = """
 IBC|Instituto Benjamin Constant|RJ|www.gov.br/ibc|
 INES|Instituto Nacional de Educação de Surdos|RJ|www.gov.br/ines|
+FIOCRUZ|Fundação Oswaldo Cruz|RJ|portal.fiocruz.br|
 """
+
+# Siglas usadas pela CAPES/UAB ou pela ABRUEM que correspondem a instituições já na base
+ALIASES = {"CEFET/RJ": ["CEFET-RJ"], "UFPI": ["FUFPI"], "IFF": ["IF FLUMINENSE"], "IFSertãoPE": ["IF SERTÃO-PE"],
+           "IF Baiano": ["IFBAIANO"], "IFC": ["IFCATARINENSE"], "IFFar": ["IFFARROUPILHA"], "IF Goiano": ["IFGOIANO"],
+           "IF Sudeste MG": ["IFSEMG", "IFSUDESTEMG"], "UVA": ["UVA-CE"], "UNIFAL-MG": ["UNIFAL"], "Uni-FACEF": ["UNIFACEF"]}
 
 LISTAS = [
     {"nome": "Cadastro e-MEC", "url": "https://emec.mec.gov.br/", "uso": "Diretório oficial de instituições e cursos credenciados. Sem interface de dados aberta estável: conferência manual."},
@@ -211,8 +224,9 @@ def parse(block, categoria):
     return out
 
 
-inst = (parse(FEDERAIS, "Universidade federal") + parse(IFS, "Instituto Federal, CEFET ou Colégio Pedro II")
+inst_ = (parse(FEDERAIS, "Universidade federal") + parse(IFS, "Instituto Federal, CEFET ou Colégio Pedro II")
         + parse(ESTADUAIS, "Universidade estadual ou municipal") + parse(OUTRAS_UAB, "Outra instituição pública da UAB"))
+inst = [dict(i, aliases=ALIASES.get(i["sigla"], [])) for i in inst_]
 fontes = {"listas_mestras": LISTAS,
           "portais": [{"nome": n, "url": u} for n, u in PORTAIS],
           "instituicoes": inst}

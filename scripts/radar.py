@@ -242,8 +242,9 @@ def lista_uab(base_siglas: set[str]):
         lidos.append(res.get("name") or url)
         if len(lidos) >= 3:
             break
-    base_n = {norm(s) for s in base_siglas}
-    ausentes = sorted(s for s in siglas if norm(s) not in base_n)
+    comp = lambda x: re.sub(r"[^a-z0-9]", "", norm(x))
+    base_n = {comp(s) for s in base_siglas}
+    ausentes = sorted(s for s in siglas if comp(s) not in base_n)
     return {"ok": bool(siglas), "arquivos": lidos, "ies_na_lista": len(siglas), "colunas": locals().get("colunas_vistas", []),
             "ausentes_na_base": [{"sigla": s, "nome": nomes.get(s, "")} for s in ausentes][:120]}
 
@@ -300,11 +301,16 @@ def main():
     todas = fontes["instituicoes"] + [d for d in descobertas if d.get("url")]
     bases = {dominio_base(urlparse(i["url"]).hostname or "") for i in todas}
     nomes_base = {i["nome"] for i in todas}
-    siglas_base = {i["sigla"] for i in todas}
+    siglas_base = {i["sigla"] for i in todas} | {a for i in todas for a in i.get("aliases", [])}
     novas_inst = []
 
     def registrar(sigla, nome, url, origem, uf=""):
         if not url:
+            # sem site localizado: fica registrada como lacuna até alguém informar o endereço
+            if not any(norm(d["nome"]) == norm(nome) for d in descobertas) and sigla not in siglas_base:
+                d = {"sigla": sigla, "nome": nome, "categoria": "Descoberta pelo robô", "uf": uf, "url": None,
+                     "ead_url": None, "origem": origem + "; site ainda não localizado", "descoberta_em": HOJE}
+                descobertas.append(d); novas_inst.append(d); siglas_base.add(sigla)
             return
         b = dominio_base(urlparse(url).hostname or "")
         if b in bases or sigla in siglas_base:
@@ -318,7 +324,7 @@ def main():
     abruem = lista_abruem(nomes_base)
     for nome, site in (abruem.pop("_sites", None) or {}).items():
         sig = "".join(w[0] for w in nome.split() if w[:1].isupper())[:10] or nome[:10]
-        registrar(sig, nome, site, "lista ABRUEM")
+        registrar(sig, nome, site or inferir_site(sig, nome), "lista ABRUEM")
     uab = lista_uab(siglas_base)
     tentativas = 0
     for x in uab.get("ausentes_na_base", []):
@@ -410,6 +416,7 @@ def main():
         "portais": [{"nome": p["nome"], "erro": p["erro"], "achados": len(p["candidatos"])} for p in portais],
         "candidatos": len(cands), "candidatos_novos": novos,
         "ampliacao": {"instituicoes_novas": [{"sigla": d["sigla"], "nome": d["nome"], "url": d["url"], "origem": d["origem"]} for d in novas_inst],
+                  "sem_site_localizado": [d["nome"] for d in descobertas if not d.get("url")],
                       "instituicoes_descobertas_total": len(descobertas),
                       "paginas_novas_aprendidas": paginas_novas,
                       "paginas_conhecidas_total": sum(len(v["paginas"]) for v in conhecidas.values())},
