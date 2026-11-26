@@ -4,9 +4,9 @@
   "tipo": "automática",
   "instituicoes_na_base": 159,
   "instituicoes_percorridas": 159,
-  "instituicoes_lidas": 125,
-  "com_pagina_ead_localizada": 72,
-  "paginas_lidas": 421,
+  "instituicoes_lidas": 123,
+  "com_pagina_ead_localizada": 79,
+  "paginas_lidas": 504,
   "inacessiveis": [
    {
     "sigla": "CPII",
@@ -54,6 +54,16 @@
     "erros": [
      {
       "url": "https://portal.ifma.edu.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "IFMS",
+    "uf": "MS",
+    "erros": [
+     {
+      "url": "https://www.ifms.edu.br/",
       "erro": "HTTP 403"
      }
     ]
@@ -109,6 +119,20 @@
      {
       "url": "https://www.ifsp.edu.br/",
       "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "IFSertãoPE",
+    "uf": "PE",
+    "erros": [
+     {
+      "url": "https://ifsertaope.edu.br/ead/editais/",
+      "erro": "UnicodeDecodeError"
+     },
+     {
+      "url": "https://ifsertaope.edu.br/",
+      "erro": "UnicodeDecodeError"
      }
     ]
    },
@@ -267,22 +291,26 @@
     ]
    },
    {
-    "sigla": "UFRJ",
-    "uf": "RJ",
-    "erros": [
-     {
-      "url": "https://ufrj.br/",
-      "erro": "ReadTimeout"
-     }
-    ]
-   },
-   {
     "sigla": "UFTM",
     "uf": "MG",
     "erros": [
      {
       "url": "https://www.uftm.edu.br/",
       "erro": "HTTP 400"
+     }
+    ]
+   },
+   {
+    "sigla": "UFVJM",
+    "uf": "MG",
+    "erros": [
+     {
+      "url": "https://www.ead.ufvjm.edu.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://portal.ufvjm.edu.br/",
+      "erro": "ReadTimeout"
      }
     ]
    },
@@ -374,33 +402,24 @@
    "IFRS",
    "IFSULDEMINAS",
    "IFTM",
-   "UEG",
    "UEL",
    "UEMASUL",
    "UENF",
-   "UEPG",
    "UERR",
-   "UESB",
-   "UESC",
-   "UESPI",
    "UFAM",
    "UFAPE",
    "UFBA",
    "UFC",
-   "UFG",
    "UFJ",
    "UFJF",
    "UFLA",
-   "UFMS",
-   "UFOP",
    "UFOPA",
-   "UFPR",
+   "UFRJ",
    "UFRN",
    "UFRR",
    "UFRRJ",
    "UFS",
    "UFSB",
-   "UFSC",
    "UFSJ",
    "UFT",
    "UNESPAR",
@@ -441,12 +460,12 @@
    {
     "nome": "PEBSP: tutor EaD",
     "erro": null,
-    "achados": 8
+    "achados": 6
    },
    {
     "nome": "PEBSP: especializações",
     "erro": null,
-    "achados": 5
+    "achados": 4
    },
    {
     "nome": "PEBSP: mestrados",
@@ -484,34 +503,117 @@
     "achados": 0
    }
   ],
-  "candidatos": 828,
-  "candidatos_novos": 828,
+  "candidatos": 493,
+  "candidatos_novos": 224,
+  "ampliacao": {
+   "instituicoes_novas": [],
+   "instituicoes_descobertas_total": 0,
+   "paginas_novas_aprendidas": 387,
+   "paginas_conhecidas_total": 387
+  },
   "listas_mestras": {
    "abruem": {
     "ok": true,
-    "total_lido": 49,
+    "total_lido": 46,
     "ausentes_na_base": [
-     "46 universidades afiliadas",
-     "Associação Brasileira de Reitoras e Reitores das Universidades Estaduais e Municipais",
      "Centro Universitário Municipal de Franca",
      "Centro Universitário das Faculdades Associadas de Ensino",
      "Centro Universitário de Adamantina",
      "Centro Universitário de Goiatuba",
      "Centro Universitário de Mineiros",
-     "Nenhuma universidade encontrada para a busca.",
      "Universidade de Rio Verde",
      "Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes"
     ]
    },
    "capes_uab": {
-    "ok": false,
+    "ok": true,
     "arquivos": [
      "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
      "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
      "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
     ],
-    "ies_na_lista": 0,
-    "ausentes_na_base": []
+    "ies_na_lista": 144,
+    "colunas": [
+     "AN_INICIO_OFERTA",
+     "NM_REGIAO",
+     "SG_UF",
+     "SG_INSTITUICAO_ENSINO",
+     "NM_IES",
+     "DS_TIPO_CURSO",
+     "NM_CURSO",
+     "ST_FORMACAO_PROFESSORES",
+     "NM_SITUACAO_OFERTA",
+     "ID_POLO",
+     "SG_REGIAO_POLO",
+     "SG_UF_POLO",
+     "NM_SITUACAO_POLO",
+     "NM_POLO",
+     "NM_MUNICIPIO_POLO",
+     "DS_ENDERECO_POLO",
+     "NR_ENDERECO_POLO",
+     "NM_BAIRRO_POLO",
+     "NR_DDD_POLO",
+     "NR_TELEFONE_POLO",
+     "DS_EMAIL_POLO",
+     "QT_INGRESSANTES",
+     "QT_MATRICULADOS",
+     "QT_DESVINCULADO",
+     "QT_DESISTENTE",
+     "QT_FALECIDO",
+     "QT_FORMADOS",
+     "QT_TRANCADOS",
+     "QT_RETIDOS_TCC",
+     "QT_TRANSFERIDO",
+     "QT_NAO_CONCLUINTE",
+     "QT_MATRICULA_CANCELADA",
+     "QT_NAO_MATRICULADO_SEMESTRE"
+    ],
+    "ausentes_na_base": [
+     {
+      "sigla": "CEFET-RJ",
+      "nome": "CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA CELSO SUCKOW DA FONSECA"
+     },
+     {
+      "sigla": "FIOCRUZ",
+      "nome": "FUNDAÇÃO OSWALDO CRUZ"
+     },
+     {
+      "sigla": "FUFPI",
+      "nome": "FUNDAÇÃO UNIVERSIDADE FEDERAL DO PIAUÍ"
+     },
+     {
+      "sigla": "IF FLUMINENSE",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA FLUMINENSE"
+     },
+     {
+      "sigla": "IF SERTÃO-PE",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO SERTÃO PERNAMBUCANO"
+     },
+     {
+      "sigla": "IFBAIANO",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO"
+     },
+     {
+      "sigla": "IFCATARINENSE",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA CATARINENSE"
+     },
+     {
+      "sigla": "IFFARROUPILHA",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA FARROUPILHA"
+     },
+     {
+      "sigla": "IFGoiano",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA GOIANO"
+     },
+     {
+      "sigla": "IFSEMG",
+      "nome": "INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO SUDESTE DE MINAS GERAIS"
+     },
+     {
+      "sigla": "UVA-CE",
+      "nome": "UNIVERSIDADE ESTADUAL VALE DO ACARAÚ"
+     }
+    ]
    },
    "emec": {
     "ok": false,
