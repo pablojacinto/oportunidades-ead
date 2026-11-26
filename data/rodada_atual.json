@@ -1,0 +1,1042 @@
+{
+ "data": "2026-11-26",
+ "tipo": "automática",
+ "instituicoes_na_base": 159,
+ "instituicoes_percorridas": 159,
+ "instituicoes_lidas": 125,
+ "com_pagina_ead_localizada": 72,
+ "paginas_lidas": 421,
+ "inacessiveis": [
+  {
+   "sigla": "CPII",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.cp2.g12.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "IBC",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.gov.br/ibc/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "IFAC",
+   "uf": "AC",
+   "erros": [
+    {
+     "url": "https://www.ifac.edu.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "IFAM",
+   "uf": "AM",
+   "erros": [
+    {
+     "url": "https://www2.ifam.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "IFMA",
+   "uf": "MA",
+   "erros": [
+    {
+     "url": "https://portal.ifma.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "IFNMG",
+   "uf": "MG",
+   "erros": [
+    {
+     "url": "https://www.ifnmg.edu.br/",
+     "erro": "HTTP 405"
+    }
+   ]
+  },
+  {
+   "sigla": "IFPA",
+   "uf": "PA",
+   "erros": [
+    {
+     "url": "https://ifpa.edu.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "IFPI",
+   "uf": "PI",
+   "erros": [
+    {
+     "url": "https://www.ifpi.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "IFRJ",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://portal.ifrj.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "IFSP",
+   "uf": "SP",
+   "erros": [
+    {
+     "url": "https://concursopublico.ifsp.edu.br/",
+     "erro": "HTTP 403"
+    },
+    {
+     "url": "https://www.ifsp.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "INES",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.gov.br/ines/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UEAP",
+   "uf": "AP",
+   "erros": [
+    {
+     "url": "https://www.ueap.edu.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UEFS",
+   "uf": "BA",
+   "erros": [
+    {
+     "url": "https://www.uefs.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UEPA",
+   "uf": "PA",
+   "erros": [
+    {
+     "url": "https://www.uepa.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UERJ",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.uerj.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFCAT",
+   "uf": "GO",
+   "erros": [
+    {
+     "url": "https://ufcat.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "UFCG",
+   "uf": "PB",
+   "erros": [
+    {
+     "url": "https://portal.ufcg.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFDPar",
+   "uf": "PI",
+   "erros": [
+    {
+     "url": "https://ufdpar.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFMT",
+   "uf": "MT",
+   "erros": [
+    {
+     "url": "https://www.ufmt.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFNT",
+   "uf": "TO",
+   "erros": [
+    {
+     "url": "https://www.ufnt.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFOB",
+   "uf": "BA",
+   "erros": [
+    {
+     "url": "https://ufob.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "UFPA",
+   "uf": "PA",
+   "erros": [
+    {
+     "url": "https://www.ufpa.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UFPE",
+   "uf": "PE",
+   "erros": [
+    {
+     "url": "https://www.ufpe.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFR",
+   "uf": "MT",
+   "erros": [
+    {
+     "url": "https://ufr.edu.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "UFRGS",
+   "uf": "RS",
+   "erros": [
+    {
+     "url": "https://www.ufrgs.br/sead/",
+     "erro": "ConnectionError"
+    },
+    {
+     "url": "https://www.ufrgs.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UFRJ",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://ufrj.br/",
+     "erro": "ReadTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UFTM",
+   "uf": "MG",
+   "erros": [
+    {
+     "url": "https://www.uftm.edu.br/",
+     "erro": "HTTP 400"
+    }
+   ]
+  },
+  {
+   "sigla": "UNCISAL",
+   "uf": "AL",
+   "erros": [
+    {
+     "url": "https://www.uncisal.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNEAL",
+   "uf": "AL",
+   "erros": [
+    {
+     "url": "https://www.uneal.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNIFESSPA",
+   "uf": "PA",
+   "erros": [
+    {
+     "url": "https://www.unifesspa.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNIOESTE",
+   "uf": "PR",
+   "erros": [
+    {
+     "url": "https://www.unioeste.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNIR",
+   "uf": "RO",
+   "erros": [
+    {
+     "url": "https://www.unir.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNITAU",
+   "uf": "SP",
+   "erros": [
+    {
+     "url": "https://unitau.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "sigla": "UNIVESP",
+   "uf": "SP",
+   "erros": [
+    {
+     "url": "https://univesp.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  }
+ ],
+ "sem_pagina_ead_localizada": [
+  "CEFET-MG",
+  "FAMEMA",
+  "FAMERP",
+  "FURB",
+  "IF Baiano",
+  "IF Sudeste MG",
+  "IFAP",
+  "IFB",
+  "IFC",
+  "IFES",
+  "IFFar",
+  "IFPR",
+  "IFRN",
+  "IFRS",
+  "IFSULDEMINAS",
+  "IFTM",
+  "UEG",
+  "UEL",
+  "UEMASUL",
+  "UENF",
+  "UEPG",
+  "UERR",
+  "UESB",
+  "UESC",
+  "UESPI",
+  "UFAM",
+  "UFAPE",
+  "UFBA",
+  "UFC",
+  "UFG",
+  "UFJ",
+  "UFJF",
+  "UFLA",
+  "UFMS",
+  "UFOP",
+  "UFOPA",
+  "UFPR",
+  "UFRN",
+  "UFRR",
+  "UFRRJ",
+  "UFS",
+  "UFSB",
+  "UFSC",
+  "UFSJ",
+  "UFT",
+  "UNESPAR",
+  "UNICAMP",
+  "UNIFAL-MG",
+  "UNIFAP",
+  "UNILAB",
+  "UPE",
+  "USP",
+  "UVA"
+ ],
+ "portais": [
+  {
+   "nome": "PCI Concursos",
+   "erro": null,
+   "achados": 0
+  },
+  {
+   "nome": "Concursos no Brasil",
+   "erro": "HTTP 403",
+   "achados": 0
+  },
+  {
+   "nome": "LinkedIn Jobs",
+   "erro": null,
+   "achados": 0
+  },
+  {
+   "nome": "Indeed Brasil",
+   "erro": "HTTP 403",
+   "achados": 0
+  },
+  {
+   "nome": "Encontra Prof's",
+   "erro": null,
+   "achados": 0
+  },
+  {
+   "nome": "PEBSP: tutor EaD",
+   "erro": null,
+   "achados": 8
+  },
+  {
+   "nome": "PEBSP: especializações",
+   "erro": null,
+   "achados": 5
+  },
+  {
+   "nome": "PEBSP: mestrados",
+   "erro": null,
+   "achados": 2
+  },
+  {
+   "nome": "Folha Dirigida / Qconcursos",
+   "erro": "HTTP 403",
+   "achados": 0
+  },
+  {
+   "nome": "Ache Concursos",
+   "erro": null,
+   "achados": 0
+  },
+  {
+   "nome": "JC Concursos",
+   "erro": null,
+   "achados": 0
+  },
+  {
+   "nome": "Conecta Professores",
+   "erro": null,
+   "achados": 2
+  },
+  {
+   "nome": "InfoEducação",
+   "erro": null,
+   "achados": 4
+  },
+  {
+   "nome": "Oportunidades MA",
+   "erro": null,
+   "achados": 0
+  }
+ ],
+ "candidatos": 828,
+ "candidatos_novos": 828,
+ "listas_mestras": {
+  "abruem": {
+   "ok": true,
+   "total_lido": 49,
+   "ausentes_na_base": [
+    "46 universidades afiliadas",
+    "Associação Brasileira de Reitoras e Reitores das Universidades Estaduais e Municipais",
+    "Centro Universitário Municipal de Franca",
+    "Centro Universitário das Faculdades Associadas de Ensino",
+    "Centro Universitário de Adamantina",
+    "Centro Universitário de Goiatuba",
+    "Centro Universitário de Mineiros",
+    "Nenhuma universidade encontrada para a busca.",
+    "Universidade de Rio Verde",
+    "Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes"
+   ]
+  },
+  "capes_uab": {
+   "ok": false,
+   "arquivos": [
+    "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
+    "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
+    "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
+   ],
+   "ies_na_lista": 0,
+   "ausentes_na_base": []
+  },
+  "emec": {
+   "ok": false,
+   "erro": "sem interface de dados aberta estável; conferência manual"
+  }
+ },
+ "paginas_por_instituicao": {
+  "UFPA": [],
+  "UFAM": [],
+  "UFT": [],
+  "UNIFAP": [],
+  "UFOPA": [],
+  "UFOB": [],
+  "UFRR": [],
+  "UFRA": [
+   "https://nead.ufra.edu.br/"
+  ],
+  "UNILAB": [],
+  "UFC": [],
+  "UFPB": [
+   "https://www.sead.ufpb.br/"
+  ],
+  "UFSB": [],
+  "UFRB": [
+   "https://www2.ufrb.edu.br/ead/",
+   "https://www2.ufrb.edu.br/ead/editais?view=connection",
+   "https://www2.ufrb.edu.br/ead/noticias/532-ufrb-abre-selecao-para-vagas-remanescentes-da-especializacao-em-educacao-cultura-e-diversidade-na-modalidade-ead",
+   "https://www2.ufrb.edu.br/ead/mais-selecoes",
+   "https://ufrb.edu.br/ead"
+  ],
+  "UFAL": [
+   "https://ufal.br/ufal/ensino/educacao-a-distancia",
+   "https://ufal.br/ufal/pesquisa-e-inovacao/boletins",
+   "https://ufal.br/estudante/assistencia-estudantil/editais-1",
+   "https://ufal.br/estudante/egressos/oportunidades",
+   "https://ufal.br/servidor/documentos/editais",
+   "https://ufal.br/transparencia/licitacoes/chamada-publica",
+   "https://ufal.br/ufal/ensino/educacao-a-distancia/editais"
+  ],
+  "UFBA": [],
+  "UFAPE": [],
+  "UFRPE": [
+   "https://www.ead.ufrpe.br/"
+  ],
+  "UFAC": [
+   "https://ead.ufac.br/",
+   "https://www.ufac.br/site/unidades/niead"
+  ],
+  "UFPI": [
+   "https://ufpi.br/cead",
+   "https://ufpi.br/editais-cead/70173-edital-33-2025-processo-de-selecao-de-professor-regente-do-curso-de-geografia",
+   "https://ufpi.br/editais-cead/69768-prpg-ufpi-edital-32-2026-selecao-simplificada-para-o-preenchimento-de-vagas-de-orientador-voluntario-de-tcc-para-o-curso-de-especializacao-em-ecologia-ead",
+   "https://ufpi.br/editais-cead/69704-edital-31-2026-processo-de-selecao-professor-regente-do-curso-de-licenciatura-em-computacao-do-cead-ufpi",
+   "https://ufpi.br/editais-ufpi/70164-cead-ufpi-abre-selecao-para-professor-regente-do-curso-de-geografia-edital-n-33-2026"
+  ],
+  "UFCA": [
+   "https://www.ufca.edu.br/cursos/educacao-a-distancia/",
+   "https://www.ufca.edu.br/instituicao/servicos/centro-de-educacao-a-distancia-cead/",
+   "https://www.ufca.edu.br/admissao/graduacao/outros-processos-seletivos/",
+   "https://www.ufca.edu.br/admissao/concursos-e-selecoes/docentes/",
+   "https://www.ufca.edu.br/admissao/concursos-e-selecoes/tecnicos-administrativos/",
+   "https://www.ufca.edu.br/selecoes-de-bolsistas-e-estagiarios/",
+   "https://www.ufca.edu.br/selecao-de-acoes-academicas/"
+  ],
+  "UFERSA": [
+   "https://ufersa.edu.br/cursosead/",
+   "https://licitacao.ufersa.edu.br/https-licitacao-ufersa-edu-br-avisos-de-licitacoes-editais/"
+  ],
+  "UFS": [],
+  "UFMA": [
+   "https://portalpadrao.ufma.br/dted",
+   "https://portalpadrao.ufma.br/dted/colecoes/todos-os-editais?_authenticator=d50e01f37f96243cecba6a9db8798455632bd56a",
+   "https://portalpadrao.ufma.br/dted/noticias/sted-prorroga-prazo-de-inscricoes-de-diversos-processos-seletivos",
+   "https://portalpadrao.ufma.br/dted/noticias/inscricoes-de-processos-seletivos-da-sted-serao-prorrogadas-apos-instabilidade-no-sistema",
+   "https://portalpadrao.ufma.br/dted/editais/edital-no-19-2026-processo-seletivo-para-professor-do-curso-de-especializacao-em-gestao-socioambiental-de-territorios-e-maretorios",
+   "https://portalpadrao.ufma.br/dted/editais/edital-no-18-2026-processo-seletivo-para-mediador-pedagogico-residente-e-nao-residente-dos-cursos-de-graduacao-ead"
+  ],
+  "UFCAT": [],
+  "UFR": [],
+  "UFG": [],
+  "UNIVASF": [
+   "http://portais.univasf.edu.br/sead/cursos",
+   "http://portais.univasf.edu.br/univasf/extensao/programas-e-projetos/ead/projetos-sead",
+   "http://portais.univasf.edu.br/sead",
+   "http://sead.univasf.edu.br/editais",
+   "https://portais.univasf.edu.br/sead/acesso-rapido/editais-pos-jun-2024",
+   "https://www.sistemas.univasf.edu.br/ps/",
+   "https://portais.univasf.edu.br/servicos/processos-seletivos"
+  ],
+  "UFMS": [],
+  "UFJ": [],
+  "UFMG": [
+   "https://www.ufmg.br/dedd/"
+  ],
+  "UnB": [
+   "https://cead.unb.br/"
+  ],
+  "UFJF": [],
+  "UNIR": [],
+  "UFNT": [],
+  "UNIFESSPA": [],
+  "UFLA": [],
+  "UFU": [
+   "https://ufu.br/ead",
+   "https://ufu.br/concursos-e-processos-seletivos"
+  ],
+  "UFTM": [],
+  "UFES": [
+   "https://sead.ufes.br/"
+  ],
+  "UFCG": [],
+  "UNIFAL-MG": [],
+  "UFGD": [
+   "https://portal.ufgd.edu.br/vestibular/letras-libras-ead-licenciatura/psvsletras-libras-2027",
+   "https://portal.ufgd.edu.br/vestibular/psead/index",
+   "https://portal.ufgd.edu.br/vestibular/letras-libras-ead-licenciatura/index",
+   "https://portal.ufgd.edu.br/faculdade/ead/index",
+   "https://selecao.ufgd.edu.br/",
+   "https://selecao-login.app.ufgd.edu.br/login",
+   "https://portal.ufgd.edu.br/coordenadoria/centro-de-selecao/index"
+  ],
+  "UFPE": [],
+  "UFRRJ": [],
+  "UFDPar": [],
+  "UNIRIO": [
+   "https://www.unirio.br/cead/cursos-a-distancia-1",
+   "https://www.unirio.br/cead/editais"
+  ],
+  "UFF": [
+   "https://www.uff.br/polos-uff-na-educacao-a-distancia/",
+   "https://www.uff.br/extensao/oportunidades-de-cursos-e-eventos-de-extensao/",
+   "https://www.uff.br/oportunidades/"
+  ],
+  "UFSCar": [
+   "https://www.sead.ufscar.br/"
+  ],
+  "UFRN": [],
+  "UNIFESP": [
+   "https://site.unifesp.br/uab/"
+  ],
+  "UFPR": [],
+  "UFOP": [],
+  "UTFPR": [
+   "https://www.utfpr.edu.br/cursos/educacao-a-distancia",
+   "https://www.utfpr.edu.br/editais",
+   "https://www.utfpr.edu.br/editais/concursos"
+  ],
+  "UFSC": [],
+  "UNILA": [
+   "https://ead.unila.edu.br/"
+  ],
+  "UFMT": [],
+  "UFABC": [
+   "https://netel.ufabc.edu.br/uab-2/sobre-uab",
+   "https://site.ufabc.edu.br/sobre/editais-de-selecao-de-bolsistas-v2",
+   "https://site.ufabc.edu.br/uab-2/editais-uab",
+   "https://site.ufabc.edu.br/idiomas/bolsas/processos-seletivos",
+   "https://site.ufabc.edu.br/idiomas/cursos/espanhol-cpe/editais-cpe",
+   "https://site.ufabc.edu.br/idiomas/cursos/ingles-clip/editais",
+   "https://site.ufabc.edu.br/idiomas/cursos/frances-cfp/editais"
+  ],
+  "UFFS": [
+   "https://www.uffs.edu.br/uffs/gestao-escolar-uab/apresentacao",
+   "https://www.uffs.edu.br/uffs/universidade-aberta-do-brasil-uab/apresentacao",
+   "https://www.uffs.edu.br/uffs/administracao-publica/editais",
+   "https://www.uffs.edu.br/uffs/ciencias-biologicas/editais",
+   "https://www.uffs.edu.br/uffs/fisica/editais",
+   "https://www.uffs.edu.br/uffs/inteligencia-artificial/editais",
+   "https://www.uffs.edu.br/uffs/letras-portugues-e-espanhol/editais-1",
+   "https://www.uffs.edu.br/uffs/medicina-veterinaria/editais"
+  ],
+  "FURG": [
+   "https://sead.furg.br/editais",
+   "https://www.furg.br/educacao-a-distancia",
+   "https://www.furg.br/editais/editais-bolsas-estagios"
+  ],
+  "UFCSPA": [
+   "https://ufcspa.edu.br/estude-na-ufcspa/educacao-a-distancia",
+   "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia",
+   "https://ufcspa.edu.br/trabalhe-na-ufcspa"
+  ],
+  "UFPel": [
+   "https://wp.ufpel.edu.br/cpted/",
+   "https://wp.ufpel.edu.br/cpted/editais/",
+   "https://wp.ufpel.edu.br/cra/editais-uab/",
+   "https://wp.ufpel.edu.br/cpted/editais/edital-uab-01-2025-noticias/",
+   "https://wp.ufpel.edu.br/cpted/editais/edital-cstf-01-2026-coordenadoria-de-curso/",
+   "https://wp.ufpel.edu.br/cpted/editais/edital-ehd-01-2026-coordenadoria-de-curso/",
+   "https://wp.ufpel.edu.br/nuped",
+   "https://wp.ufpel.edu.br/cra/uab/"
+  ],
+  "UNIPAMPA": [
+   "https://sites.unipampa.edu.br/ead/",
+   "https://unipampa.edu.br/portal/unipampa-recebe-textos-para-e-book-sobre-memorias-e-experiencias-na-educacao-distancia",
+   "https://sites.unipampa.edu.br/ead/editais-e-chamadas-internas/",
+   "https://sites.unipampa.edu.br/ead/2026/09/30/%f0%9f%93%a2-aviso-de-edital-auxilio-financeiro-para-curricularizacao-da-extensao-ead/"
+  ],
+  "IFAP": [],
+  "IF Baiano": [],
+  "UFSJ": [],
+  "UNIFEI": [
+   "https://unifei.edu.br/evento/ead-em-pauta-2026/",
+   "https://proex.unifei.edu.br/editais/",
+   "https://proex.unifei.edu.br/editais/cultura-e-extensao-social/",
+   "https://proex.unifei.edu.br/editais/empreendedorismo-e-inovacao/",
+   "https://proex.unifei.edu.br/editais/extensao-tecnologica-e-empresarial/",
+   "https://prgp.unifei.edu.br/concursos-e-processos-seletivos/",
+   "https://dri.unifei.edu.br/dri/editais/"
+  ],
+  "IFAL": [
+   "https://www2.ifal.edu.br/campus/ead/noticias/ifal-tem-resultado-consolidado-de-selecao-de-professor-regente-para-cursos-uab",
+   "https://www2.ifal.edu.br/campus/ead/editais"
+  ],
+  "UFRJ": [],
+  "IFES": [],
+  "IFMA": [],
+  "IFB": [],
+  "IFNMG": [],
+  "UFVJM": [
+   "https://portal.ufvjm.edu.br/editais/copese/educacao-a-distancia/2026/edital-01-2026",
+   "https://portal.ufvjm.edu.br/editais"
+  ],
+  "IFSULDEMINAS": [],
+  "UFV": [
+   "https://www.cead.ufv.br/site/",
+   "https://www.ufv.br/educacao-a-distancia/"
+  ],
+  "IFCE": [
+   "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/",
+   "https://portal.ifce.edu.br/processos-seletivos/buscar/",
+   "https://portal.ifce.edu.br/processos-seletivos/buscar/?tipo=11",
+   "https://portal.ifce.edu.br/campus/reitoria/trabalhe-no-ifce/selecao-de-mediador-pedagogico/",
+   "https://portal.ifce.edu.br/campus/reitoria/trabalhe-no-ifce/selecao-de-professor-regente-em-educacao-a-distancia/",
+   "https://portal.ifce.edu.br/campus/maranguape/servidores/selecao-para-coordenador-do-curso-de-tecnologia-em-inteligencia-artificial-para-a-universidade-aberta-do-brasil-no-ifce/",
+   "https://portal.ifce.edu.br/institucional/ead/",
+   "https://portal.ifce.edu.br/campus/reitoria/estude-no-ifce/praticas-pedagogicas-inclusivas/"
+  ],
+  "IFTM": [],
+  "UFSM": [
+   "https://www.ufsm.br/educacao-a-distancia/",
+   "https://www.ufsm.br/educacao-a-distancia"
+  ],
+  "IFG": [
+   "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead"
+  ],
+  "IFPB": [
+   "https://www.ifpb.edu.br/ead",
+   "https://www.ifpb.edu.br/ead/processos-seletivos"
+  ],
+  "IFMS": [
+   "https://www.ifms.edu.br/cursos/ead",
+   "https://www.ifms.edu.br/banners/rotativos/cursos-de-idiomas-ead-semipresenciais-2027/view",
+   "https://www.ifms.edu.br/banners/rotativos/cursos-tecnicos-subsequentes-ead-semipresenciais-1o-semestre-de-2027/view",
+   "https://selecao.ifms.edu.br/index",
+   "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2"
+  ],
+  "IFPI": [],
+  "IFPR": [],
+  "IFSertãoPE": [
+   "https://ifsertaope.edu.br/ead/editais/"
+  ],
+  "IFBA": [
+   "https://portal.ifba.edu.br/ead/uab",
+   "https://portal.ifba.edu.br/ead",
+   "https://portal.ifba.edu.br/menu-de-apoio/processos-seletivos",
+   "https://portal.ifba.edu.br/ead/uab/noticias/ifba-oferece-300-vagas-em-selecoes-para-cursos-de-especializacao-a-distancia",
+   "https://portal.ifba.edu.br/ead/uab/noticias/ifba-abre-processos-seletivos-para-cadastro-reserva-de-bolsistas-da-uab",
+   "https://portal.ifba.edu.br/ead/uab/noticias/uab-ifba-abre-selecao-para-cadastro-reserva-de-professores-as-regentes-e-orientadores-as-de-tcc-em-cursos-a-distancia",
+   "https://portal.ifba.edu.br/ead/uab/selecao/estudantes/2026",
+   "https://portal.ifba.edu.br/ead/uab/selecao/estudantes/2025"
+  ],
+  "IF Goiano": [
+   "https://www.ifgoiano.edu.br/home/index.php/component/content/article/551-ultimas-noticias-cerfor/19722-cursos-ead-if-goiano.html",
+   "https://ps.ifgoiano.edu.br/edital/visualizar/350/",
+   "https://www.ifgoiano.edu.br/home/index.php/selecoes-anteriores.html",
+   "https://www.ifgoiano.edu.br/home/index.php/selecoes-anteriores-especializacao.html",
+   "https://www.ifgoiano.edu.br/home/index.php/selecoes-internas.html",
+   "https://suap.ifgoiano.edu.br/documentos/buscar_documento/?csrfmiddlewaretoken=3IJ4gqdLcZD7SQLyPU04uSjz60NzFDuTVOcno7zpK18BzRaNKyySVA07MGKbPAnl&csrfmiddlewaretoken=oBTNMpUZfcQFHf7gIiCnSl8TSD8lEihcgHm6U6gDNel9ogwvDWabj3Pryj5XOfaE&q=&campus=1&data=&categoria=4&subcategoria=&query=&order_by=&order_reverse=&buscadocumento_form=Aguarde...",
+   "https://suap.ifgoiano.edu.br/documentos/buscar_documento/?csrfmiddlewaretoken=ELnpvVoDtwywjU0udLKet6nRLpzWeQ8fwRQIDCKh1y300VpJ8pi2UO4pr5wyoN1H&csrfmiddlewaretoken=MQCwPQZydfQ0q2W4rufntlyHWfA5LzNKEW5PXxlcLhlu73ljm8NbU3ffCVxHVwGc&q=&campus=1&data=&categoria=6&subcategoria=&query=&order_by=&order_reverse=&buscadocumento_form=Aguarde..."
+  ],
+  "IF Sudeste MG": [],
+  "IFMG": [
+   "https://plone.ifmg.edu.br/portal/educacao-a-distancia",
+   "https://plone.ifmg.edu.br/portal/ensino/editais",
+   "https://plone.ifmg.edu.br/portal/extensao/editais",
+   "https://plone.ifmg.edu.br/portal/pesquisa-e-pos-graduacao/editais-gerais",
+   "https://plone.ifmg.edu.br/portal/pesquisa-e-pos-graduacao/editais-2"
+  ],
+  "IFRN": [],
+  "IFPE": [
+   "https://portal.ifpe.edu.br/ead",
+   "https://portal.ifpe.edu.br/ead/ensino/editais/",
+   "https://portal.ifpe.edu.br/ead/pesquisa/pesquisa-editais-2/",
+   "https://portal.ifpe.edu.br/ead/pesquisa/pesquisa-editais/",
+   "https://portal.ifpe.edu.br/ead/extensao/editais/",
+   "https://portal.ifpe.edu.br/ead/selecoes-2/"
+  ],
+  "IFRS": [],
+  "IFFar": [],
+  "IFAC": [],
+  "IFSP": [],
+  "IFSC": [
+   "https://www.ifsc.edu.br/editais-ead",
+   "https://www.ifsc.edu.br/web/guest/ead"
+  ],
+  "IFAM": [],
+  "IFF": [
+   "https://portal1.iff.edu.br/cursos/educacao-a-distancia",
+   "https://selecoes.iff.edu.br/",
+   "https://portal1.iff.edu.br/comunidade/portal-de-selecoes",
+   "https://portal1.iff.edu.br/Acesso-a-Informacao/pagina-sobre-licitacoes-contratos",
+   "http://selecoes.iff.edu.br"
+  ],
+  "IFSul": [
+   "https://www.ifsul.edu.br/programas-institucionais/uab",
+   "http://editais.ifsul.edu.br",
+   "https://www.ifsul.edu.br/departamento-de-selecao",
+   "https://www.ifsul.edu.br/bolsas/discentes-bolsistas"
+  ],
+  "CEFET-MG": [],
+  "CEFET/RJ": [
+   "https://processoseletivo.cefet-rj.br/"
+  ],
+  "IFPA": [],
+  "UEA": [
+   "https://selecao1.uea.edu.br/?area=10&dest=lista",
+   "https://selecao1.uea.edu.br/",
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17307",
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17046",
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17026",
+   "https://selecao1.uea.edu.br/?dest=info&selecao=16826"
+  ],
+  "IFS": [
+   "https://www.ifs.edu.br/reitoria/pro-reitorias/proen/ead",
+   "https://www.ifs.edu.br/reitoria/pro-reitorias/proen/ead.html",
+   "https://www.ifs.edu.br/cursos-ead",
+   "https://www.ifs.edu.br/ultimas-noticias/13061-ifs-realiza-terceira-edicao-do-eaday-com-debates-sobre-inovacao-inteligencia-artificial-e-futuro-da-educacao-a-distancia.html",
+   "https://www.ifs.edu.br/editais-uab.html",
+   "https://www.ifs.edu.br/editais-uab/editais-uab-2026.html",
+   "https://www.ifs.edu.br/editais-uab/editais-uab-2025.html",
+   "https://www.ifs.edu.br/editais-profuncionario.html"
+  ],
+  "UERR": [],
+  "IFRJ": [],
+  "UFRGS": [],
+  "UNEMAT": [
+   "https://dead.unemat.br/portal/"
+  ],
+  "UEG": [],
+  "UNITINS": [
+   "https://www.unitins.br/PortalAluno",
+   "https://www.unitins.br/nPortal/uab",
+   "https://www.unitins.br/nPortal/administracao-publica-uab",
+   "https://www.unitins.br/nPortal/letras-uab",
+   "https://www.unitins.br/nPortal/pedagogia-uab",
+   "https://www.unitins.br/nPortal/portal/noticias/detalhes/8134-2026-4-29-unitins-divulga-edital-para-concessao-de-bolsa-de-produtividade-em-pesquisa-com-inscricoes-ate-junho",
+   "https://www.unitins.br/nPortal/portal/noticias/detalhes/8042-2026-3-25-proex-divulga-edital-do-pibiex-com-bolsas-para-academicos-da-uabunitins",
+   "https://www.unitins.br/nPortal/portal/noticias/detalhes/7978-2026-3-9-editora-unitins-publica-edital-para-selecao-de-livros-digitais"
+  ],
+  "IFC": [],
+  "UNIRG": [
+   "https://www.unirg.edu.br/ead?3",
+   "https://www.unirg.edu.br/ead",
+   "https://www.unirg.edu.br/concursos",
+   "https://www.unirg.edu.br/pesquisa?6"
+  ],
+  "IFTO": [
+   "https://portal.ifto.edu.br/cread",
+   "https://portal.ifto.edu.br/uab",
+   "https://portal.ifto.edu.br/cursos/ead",
+   "https://portal.ifto.edu.br/cread/editais",
+   "https://portal.ifto.edu.br/noticias/ifto-oferta-26-vagas-para-professores-formadores-bolsistas-em-cursos-tecnicos-ead200b",
+   "https://portal.ifto.edu.br/noticias/ifto-abre-selecao-de-professores-formadores-para-atuar-em-curso-tecnico-de-mineracao",
+   "https://portal.ifto.edu.br/uab/editais"
+  ],
+  "UEMASUL": [],
+  "UESPI": [],
+  "UECE": [
+   "https://www.uece.br/sate/",
+   "https://www.uece.br/sate/category/noticias/chamadas-publicas/",
+   "https://www.uece.br/sate/2026/10/19/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-79-2026/",
+   "https://www.uece.br/sate/home/servicos-e-informativos/chamadas-publicas/",
+   "https://www.uece.br/sate/2026/09/10/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-69-2026/",
+   "https://www.uece.br/sate/2026/09/04/comunicado-no-35-2026-adendo-no-01-chamada-publica-no-61-2026/"
+  ],
+  "UEMS": [
+   "https://ead4.uems.br/",
+   "https://www.uems.br/diretoria/ded",
+   "https://www.uems.br/cursos/ead",
+   "https://www.uems.br/cidades/detalhes/agua-clara-ead",
+   "https://www.uems.br/cidades/detalhes/aparecida-do-taboado-ead",
+   "https://www.uems.br/cidades/detalhes/bataguassu-ead",
+   "https://www.uems.br/cidades/detalhes/bela-vista-ead",
+   "https://www.uems.br/diretoria/ded/Setor-de-Operacionalizacao-de-Convenios-e-Contratos/Editais-de-Convocacao-DED-2025"
+  ],
+  "IFRR": [
+   "https://sgc.ifrr.edu.br/",
+   "https://sgc.ifrr.edu.br/edital/visualizar/531/",
+   "https://sgc.ifrr.edu.br/edital/visualizar/530/",
+   "https://sgc.ifrr.edu.br/edital/visualizar/527/"
+  ],
+  "UEMA": [
+   "https://www.uema.br/2026/11/edital-n-o-257-2026-prog-uema/"
+  ],
+  "UVA": [],
+  "CPII": [],
+  "UPE": [],
+  "IFRO": [
+   "https://portal.ifro.edu.br/educacaoadistancia-nav",
+   "https://portal.ifro.edu.br/component/content/article?id=18437",
+   "https://portal.ifro.edu.br/editais-ifro",
+   "https://portal.ifro.edu.br/concursos-e-selecoes",
+   "https://portal.ifro.edu.br/processos-seletivos",
+   "https://portal.ifro.edu.br/editais-externos",
+   "https://portal.ifro.edu.br/editais-internos",
+   "https://portal.ifro.edu.br/oportunidades"
+  ],
+  "UESB": [],
+  "UESC": [],
+  "URCA": [
+   "https://www.urca.br/graduacao-uab-a-distancia/",
+   "https://www.urca.br/uab/",
+   "https://www.urca.br/editais-internos/",
+   "https://www.urca.br/uab/editais-aditivos-e-erratas/",
+   "http://www.urca.br/uab/editais-aditivos-e-erratas/"
+  ],
+  "UNEB": [
+   "https://unead.uneb.br/"
+  ],
+  "UEAP": [],
+  "UEPA": [],
+  "USP": [],
+  "UENF": [],
+  "UNICAMP": [],
+  "UEMG": [
+   "https://www.uemg.br/publicacoes",
+   "https://www.uemg.br/extensao/editais-paex",
+   "https://www.uemg.br/gestao",
+   "https://www.uemg.br/gestao/recrutamento-e-selecao/pss",
+   "https://www.uemg.br/gestao/recrutamento-e-selecao/concursos",
+   "https://www.uemg.br/publicacoes/24776-edital-uemg-ibirite-n-07-2026-rep-docentes-da-camara-dep-do-dep-de-letras-e-linguistica-apuracao-e-resultado-preliminar",
+   "https://www.uemg.br/publicacoes/24774-edital-uab-uemg-53-2026-prof-regente-externo-tec-em-gestao-sust-do-turismo-carangola-retificacao-01",
+   "https://www.uemg.br/graduacao/ead"
+  ],
+  "UNESP": [
+   "https://processoseletivo.ead.unesp.br/"
+  ],
+  "UNIVESP": [],
+  "FAMEMA": [],
+  "UNITAU": [],
+  "UNIMONTES": [
+   "https://unimontes.br/unidades/cead/",
+   "https://unimontes.br/editais/"
+  ],
+  "FAMERP": [],
+  "CECIERJ": [
+   "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/",
+   "https://cecierj.edu.br/a-extensao/trabalhe-conosco/",
+   "https://cecierj.edu.br/rede-ceja/trabalhe-conosco/",
+   "https://cecierj.edu.br/pre-vestibular-social/trabalhe-conosco/",
+   "https://pvs.cecierj.edu.br/selecao/",
+   "https://cecierj.edu.br/divulgacao-cientifica/trabalhe-conosco/"
+  ],
+  "USCS": [
+   "https://uscs.edu.br/cursos-ead/"
+  ],
+  "IFMT": [
+   "https://ifmt.edu.br/estude-no-ifmt/sobre/",
+   "https://ifmt.edu.br/ead/",
+   "https://ifmt.edu.br/painel-de-editais/"
+  ],
+  "UEL": [],
+  "UEPG": [],
+  "UNESPAR": [],
+  "UDESC": [
+   "https://www.udesc.br/cead"
+  ],
+  "UEM": [
+   "https://www.nead.uem.br/",
+   "https://www.uem.br/estude-na-uem/educacao-a-distancia",
+   "https://www.uem.br/estudantes/oportunidades-de-formacao"
+  ],
+  "FURB": [],
+  "UERN": [
+   "https://portal.uern.br/ead/",
+   "https://portal.uern.br/proeg/sisu/psvi-sisu-uern/",
+   "https://portal.uern.br/prae/editais"
+  ],
+  "UNICENTRO": [
+   "https://ead.unicentro.br/editais/",
+   "https://www3.unicentro.br/vestibular/inicio/",
+   "https://www3.unicentro.br/vestibular/"
+  ],
+  "UNCISAL": [],
+  "UEFS": [],
+  "UERJ": [],
+  "UENP": [
+   "https://uenp.edu.br/ead.html",
+   "https://uenp.edu.br/ead",
+   "https://uenp.edu.br/doc-prograd.html",
+   "https://uenp.edu.br/doc-propg.html",
+   "https://uenp.edu.br/doc-proec.html",
+   "https://uenp.edu.br/nae-documentos.html",
+   "https://cri.uenp.edu.br/index.php/documentos-editais",
+   "https://uenp.edu.br/ead-publicacoes.html"
+  ],
+  "UEPB": [
+   "https://proreitorias.uepb.edu.br/proead/",
+   "https://uepb.edu.br/proead/",
+   "https://uepb.edu.br/proead/processos-seletivos/",
+   "https://uepb.edu.br/pro-reitoria-de-ensino-medio-tecnico-e-educacao-a-distancia-abre-selecao-para-docentes-atuarem-nos-cursos-da-secties/",
+   "https://uepb.edu.br/escola-agrotecnica-do-cajueiro-abre-processo-seletivo-com-120-vagas-para-cursos-tecnicos-em-agropecuaria/"
+  ],
+  "UNEAL": [],
+  "INES": [],
+  "IBC": [],
+  "UNIOESTE": [],
+  "UERGS": [
+   "https://www.uergs.edu.br/educacao-a-distancia",
+   "https://www.uergs.edu.br/nead",
+   "https://www.uergs.edu.br/uab",
+   "http://www.uergs.edu.br/uab-editais-2026",
+   "https://www.uergs.edu.br/uergs-abre-selecao-de-professores-regentes-para-o-curso-de-administracao-ead",
+   "https://www.uergs.edu.br/concursos-publicos-e-processos-seletivos-funcionais",
+   "https://www.uergs.edu.br/processos-seletivos-professores-substitutos",
+   "https://www.uergs.edu.br/processos-seletivos-professores-voluntarios"
+  ]
+ }
+}
