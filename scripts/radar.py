@@ -44,7 +44,7 @@ DOCENTE = {
     "formador_regente": r"professor(a)?(es)? (formador|regente)|professores? formadores|professores? regentes",
     "conteudista": r"conteudista",
     "tutor_mediador": r"\btutor(a|es)?\b|mediador(a|es)? pedagogic",
-    "outro": r"bolsistas? (uab|capes)|edital uab|selecao de bolsistas|equipe multidisciplinar|assistente pedagogic",
+    "outro": r"bolsistas? (uab|capes)|edital uab|equipe multidisciplinar|assistente pedagogic",
 }
 ESTUDANTE = {
     "especializacao": r"especializac|pos-graduacao lato|lato sensu|selecao de cursistas|cursistas",
@@ -52,6 +52,16 @@ ESTUDANTE = {
     "mestrado": r"mestrado.*(distancia|ead)|(distancia|ead).*mestrado",
 }
 RE_ANO = re.compile(r"20(2[6-9])")
+RE_ANO_ANTIGO = re.compile(r"\b20(1\d|2[0-5])\b")
+
+
+def antigo_demais(texto: str, href: str) -> bool:
+    """Descarta links que citam só anos anteriores a 2026."""
+    t = texto + " " + href
+    return bool(RE_ANO_ANTIGO.search(t)) and not RE_ANO.search(t)
+
+
+RE_SELECAO = re.compile(r"(edita(l|is)|selecao|seletiv|inscric|chamada|abre |abertas?|cadastro de reserva|convoca|resultado|retifica|bolsistas?)")
 
 # Termos extras editáveis em data/termos.json ampliam a busca sem mexer no código.
 _tp = DATA / "termos.json"
@@ -107,6 +117,8 @@ def classificar(texto: str, href: str):
     for k, pat in DOCENTE.items():
         if re.search(pat, t):
             return "docente", k
+    if re.search(r"coordenador|coordenacao de (curso|polo)", t):
+        return None, None
     for k, pat in ESTUDANTE.items():
         if re.search(pat, t):
             return "estudante", k
@@ -144,7 +156,9 @@ def varrer_instituicao(inst: dict) -> dict:
             elif mesmo and tipo in ("ead", "inicial") and edit_pages < 6 and RE_EDITAIS.search(nt) and (tipo == "ead" or RE_EAD_LINK.search(nt)):
                 fila.append((href, "editais")); edit_pages += 1
             publico, sub = classificar(texto, href)
-            if not publico:
+            if not publico or len(texto) < 18:
+                continue
+            if not RE_SELECAO.search(norm(texto)) or antigo_demais(texto, href):
                 continue
             contexto_ead = tipo in ("ead", "editais") or RE_EAD_LINK.search(nt)
             if not contexto_ead:
@@ -173,7 +187,7 @@ def varrer_portal(p: dict) -> dict:
         if not re.search(r"\b(ead|uab|a distancia|distancia)\b", nt):
             continue
         publico, sub = classificar(texto, href)
-        if publico:
+        if publico and RE_SELECAO.search(nt) and not antigo_demais(texto, href):
             cands.append({"titulo": texto, "url": href, "publico": publico, "categoria": sub})
     uniq = {c["url"]: c for c in cands}
     return {"nome": p["nome"], "url": p["url"], "erro": None, "candidatos": list(uniq.values())[:60]}
@@ -187,7 +201,7 @@ def lista_abruem(base_nomes: set[str]):
     nomes, sites = set(), {}
     for el in soup.find_all(["a", "h2", "h3", "h4", "strong", "li", "p"]):
         t = " ".join(el.get_text(" ").split())
-        if 8 < len(t) < 140 and re.search(r"(universidade|faculdade|centro universitario|fundacao)", norm(t)):
+        if 8 < len(t) < 140 and re.match(r"(universidade|faculdade|centro universitario|fundacao universidade)", norm(t)):
             nomes.add(t)
             a = el if el.name == "a" else el.find("a", href=True)
             if a and a.get("href", "").startswith("http") and "abruem" not in a["href"]:
@@ -215,9 +229,14 @@ def lista_uab(base_siglas: set[str]):
         txt = raw.decode("latin-1", errors="ignore")
         dialect = ";" if txt[:2000].count(";") > txt[:2000].count(",") else ","
         rd = csv.DictReader(io.StringIO(txt), delimiter=dialect)
+        cols = [c for c in (rd.fieldnames or []) if c]
+        up = {c: norm(c).upper() for c in cols}
+        c_sg = next((c for c in cols if ("SG" in up[c] or "SIGLA" in up[c]) and ("IES" in up[c] or "INSTITUI" in up[c] or "ENTIDADE" in up[c])), None)
+        c_nm = next((c for c in cols if ("NM" in up[c] or "NOME" in up[c]) and ("IES" in up[c] or "INSTITUI" in up[c] or "ENTIDADE" in up[c])), None)
+        colunas_vistas = cols[:40]
         for row in rd:
-            sg = next((row[k] for k in row if k and k.upper() in ("SG_IES", "SIGLA_IES", "SG_ENTIDADE_ENSINO")), None)
-            nm = next((row[k] for k in row if k and k.upper() in ("NM_IES", "NOME_IES", "NM_ENTIDADE_ENSINO")), None)
+            sg = row.get(c_sg) if c_sg else None
+            nm = row.get(c_nm) if c_nm else None
             if sg:
                 siglas.add(sg.strip()); nomes[sg.strip()] = (nm or "").strip()
         lidos.append(res.get("name") or url)
@@ -225,7 +244,7 @@ def lista_uab(base_siglas: set[str]):
             break
     base_n = {norm(s) for s in base_siglas}
     ausentes = sorted(s for s in siglas if norm(s) not in base_n)
-    return {"ok": bool(siglas), "arquivos": lidos, "ies_na_lista": len(siglas),
+    return {"ok": bool(siglas), "arquivos": lidos, "ies_na_lista": len(siglas), "colunas": locals().get("colunas_vistas", []),
             "ausentes_na_base": [{"sigla": s, "nome": nomes.get(s, "")} for s in ausentes][:120]}
 
 
