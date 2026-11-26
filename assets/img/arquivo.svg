@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" role="img" aria-labelledby="t"><title id="t">Ilustração: arquivo de gavetas com fichas de editais e lupa</title>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v6" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<rect width="280" height="200" fill="#FAF9F5"/>
+<rect x="60" y="30" width="110" height="140" fill="#FFCC00"/>
+<g fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 170h240"/><rect x="60" y="30" width="110" height="140"/>
+<rect x="72" y="42" width="86" height="34" fill="#fff"/><rect x="72" y="86" width="86" height="34" fill="#fff"/><rect x="72" y="130" width="86" height="30" fill="url(#h)"/>
+<path d="M104 59h22M104 103h22"/>
+<path d="M150 22h-40v24h40z" fill="#fff"/><path d="M118 30h24M118 38h16"/>
+<circle cx="208" cy="112" r="26" fill="#fff"/><path d="M226 130l24 24"/><path d="M196 104h24M196 114h18M196 124h22"/>
+</g></svg>

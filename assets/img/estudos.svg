@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" role="img" aria-labelledby="t"><title id="t">Ilustração: pilha de livros com capelo de formatura e tela de curso a distância</title>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v6" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<rect width="280" height="200" fill="#FAF9F5"/>
+<rect x="150" y="40" width="104" height="70" fill="#FFCC00"/>
+<g fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 172h240"/>
+<rect x="40" y="148" width="120" height="24" fill="#fff"/><path d="M48 148v24M152 148v24"/>
+<rect x="50" y="126" width="104" height="22" fill="url(#h)"/>
+<rect x="44" y="106" width="112" height="20" fill="#fff"/><path d="M58 116h70"/>
+<path d="M100 72l46 16-46 16-46-16z" fill="#fff"/><path d="M72 94v10c14 9 42 9 56 0V94"/><path d="M146 88v22"/><circle cx="146" cy="112" r="3" fill="#000"/>
+<rect x="150" y="40" width="104" height="70"/><path d="M164 56h52M164 68h70M164 80h40"/><path d="M190 110l-6 18h40l-6-18"/>
+</g></svg>

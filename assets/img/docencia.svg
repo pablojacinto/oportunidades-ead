@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" role="img" aria-labelledby="t"><title id="t">Ilustração: mesa de orientação com laptop, pilha de trabalhos e antena de polo de educação a distância</title>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v6" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<rect width="280" height="200" fill="#FAF9F5"/>
+<circle cx="214" cy="54" r="30" fill="#FFCC00"/>
+<g fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 168h240"/><path d="M40 168v-40h150v40"/><rect x="40" y="128" width="150" height="10" fill="url(#h)"/>
+<path d="M70 128l8-46h70l8 46z" fill="#fff"/><path d="M84 90h56M82 100h60M80 110h64"/>
+<path d="M160 128v-6h36v6" /><path d="M164 122v-6h28v6"/><path d="M167 116v-6h22v6"/>
+<path d="M214 168V96"/><path d="M214 96l-18-22M214 96l18-22M214 110l-11-7M214 110l11-7"/>
+<path d="M202 70a16 16 0 0 1 24 0M195 62a26 26 0 0 1 38 0"/>
+</g></svg>

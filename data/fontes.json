@@ -1,0 +1,1356 @@
+{
+ "listas_mestras": [
+  {
+   "nome": "Cadastro e-MEC",
+   "url": "https://emec.mec.gov.br/",
+   "uso": "Diretório oficial de instituições e cursos credenciados. Sem interface de dados aberta estável: conferência manual."
+  },
+  {
+   "nome": "Dados UAB (CAPES)",
+   "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/dados-uab",
+   "uso": "Relação de instituições e polos do Sistema UAB."
+  },
+  {
+   "nome": "Dados abertos CAPES: Programa UAB 2023 a 2025",
+   "url": "https://dadosabertos.capes.gov.br/dataset/2023-a-2025-programa-universidade-aberta-do-brasil-uab",
+   "uso": "Conjunto de dados lido automaticamente pelo robô semanal."
+  },
+  {
+   "nome": "ABRUEM: afiliadas",
+   "url": "https://abruem.org.br/afiliadas/",
+   "uso": "Lista vigente de universidades estaduais e municipais; o robô compara com a base a cada rodada."
+  }
+ ],
+ "portais": [
+  {
+   "nome": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/vagas/professor-m"
+  },
+  {
+   "nome": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/"
+  },
+  {
+   "nome": "LinkedIn Jobs",
+   "url": "https://br.linkedin.com/jobs/professor-ead-vagas"
+  },
+  {
+   "nome": "Indeed Brasil",
+   "url": "https://br.indeed.com/jobs?q=professor+ead"
+  },
+  {
+   "nome": "Encontra Prof's",
+   "url": "https://encontraprofs.com.br/vagas"
+  },
+  {
+   "nome": "PEBSP: tutor EaD",
+   "url": "https://www.pebsp.com/processo-seletivo/tutor-ead/"
+  },
+  {
+   "nome": "PEBSP: especializações",
+   "url": "https://www.pebsp.com/cursos/especializacao/"
+  },
+  {
+   "nome": "PEBSP: mestrados",
+   "url": "https://www.pebsp.com/cursos/mestrado/"
+  },
+  {
+   "nome": "Folha Dirigida / Qconcursos",
+   "url": "https://folha.qconcursos.com/"
+  },
+  {
+   "nome": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/"
+  },
+  {
+   "nome": "JC Concursos",
+   "url": "https://jcconcursos.com.br/"
+  },
+  {
+   "nome": "Conecta Professores",
+   "url": "https://conectaprofessores.com/"
+  },
+  {
+   "nome": "InfoEducação",
+   "url": "https://infoeducacao.com.br/"
+  },
+  {
+   "nome": "Oportunidades MA",
+   "url": "https://oportunidadesma.com.br/"
+  }
+ ],
+ "instituicoes": [
+  {
+   "sigla": "UFAC",
+   "nome": "Universidade Federal do Acre",
+   "categoria": "Universidade federal",
+   "uf": "AC",
+   "url": "https://www.ufac.br/",
+   "ead_url": "https://ead.ufac.br/"
+  },
+  {
+   "sigla": "UNIFAP",
+   "nome": "Universidade Federal do Amapá",
+   "categoria": "Universidade federal",
+   "uf": "AP",
+   "url": "https://www.unifap.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFAM",
+   "nome": "Universidade Federal do Amazonas",
+   "categoria": "Universidade federal",
+   "uf": "AM",
+   "url": "https://www.ufam.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFPA",
+   "nome": "Universidade Federal do Pará",
+   "categoria": "Universidade federal",
+   "uf": "PA",
+   "url": "https://www.ufpa.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFOPA",
+   "nome": "Universidade Federal do Oeste do Pará",
+   "categoria": "Universidade federal",
+   "uf": "PA",
+   "url": "https://www.ufopa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIFESSPA",
+   "nome": "Universidade Federal do Sul e Sudeste do Pará",
+   "categoria": "Universidade federal",
+   "uf": "PA",
+   "url": "https://www.unifesspa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRA",
+   "nome": "Universidade Federal Rural da Amazônia",
+   "categoria": "Universidade federal",
+   "uf": "PA",
+   "url": "https://novo.ufra.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIR",
+   "nome": "Universidade Federal de Rondônia",
+   "categoria": "Universidade federal",
+   "uf": "RO",
+   "url": "https://www.unir.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRR",
+   "nome": "Universidade Federal de Roraima",
+   "categoria": "Universidade federal",
+   "uf": "RR",
+   "url": "https://ufrr.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFT",
+   "nome": "Universidade Federal do Tocantins",
+   "categoria": "Universidade federal",
+   "uf": "TO",
+   "url": "https://www.uft.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFNT",
+   "nome": "Universidade Federal do Norte do Tocantins",
+   "categoria": "Universidade federal",
+   "uf": "TO",
+   "url": "https://www.ufnt.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFAL",
+   "nome": "Universidade Federal de Alagoas",
+   "categoria": "Universidade federal",
+   "uf": "AL",
+   "url": "https://ufal.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFBA",
+   "nome": "Universidade Federal da Bahia",
+   "categoria": "Universidade federal",
+   "uf": "BA",
+   "url": "https://www.ufba.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRB",
+   "nome": "Universidade Federal do Recôncavo da Bahia",
+   "categoria": "Universidade federal",
+   "uf": "BA",
+   "url": "https://www.ufrb.edu.br/",
+   "ead_url": "https://www2.ufrb.edu.br/ead/"
+  },
+  {
+   "sigla": "UFSB",
+   "nome": "Universidade Federal do Sul da Bahia",
+   "categoria": "Universidade federal",
+   "uf": "BA",
+   "url": "https://ufsb.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFOB",
+   "nome": "Universidade Federal do Oeste da Bahia",
+   "categoria": "Universidade federal",
+   "uf": "BA",
+   "url": "https://ufob.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNILAB",
+   "nome": "Universidade da Integração Internacional da Lusofonia Afro-Brasileira",
+   "categoria": "Universidade federal",
+   "uf": "CE",
+   "url": "https://unilab.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFC",
+   "nome": "Universidade Federal do Ceará",
+   "categoria": "Universidade federal",
+   "uf": "CE",
+   "url": "https://www.ufc.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFCA",
+   "nome": "Universidade Federal do Cariri",
+   "categoria": "Universidade federal",
+   "uf": "CE",
+   "url": "https://www.ufca.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFMA",
+   "nome": "Universidade Federal do Maranhão",
+   "categoria": "Universidade federal",
+   "uf": "MA",
+   "url": "https://portalpadrao.ufma.br/",
+   "ead_url": "https://portalpadrao.ufma.br/dted"
+  },
+  {
+   "sigla": "UFPB",
+   "nome": "Universidade Federal da Paraíba",
+   "categoria": "Universidade federal",
+   "uf": "PB",
+   "url": "https://www.ufpb.br/",
+   "ead_url": "https://www.sead.ufpb.br/"
+  },
+  {
+   "sigla": "UFCG",
+   "nome": "Universidade Federal de Campina Grande",
+   "categoria": "Universidade federal",
+   "uf": "PB",
+   "url": "https://portal.ufcg.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFPE",
+   "nome": "Universidade Federal de Pernambuco",
+   "categoria": "Universidade federal",
+   "uf": "PE",
+   "url": "https://www.ufpe.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRPE",
+   "nome": "Universidade Federal Rural de Pernambuco",
+   "categoria": "Universidade federal",
+   "uf": "PE",
+   "url": "https://www.ufrpe.br/",
+   "ead_url": "https://www.ead.ufrpe.br/"
+  },
+  {
+   "sigla": "UFAPE",
+   "nome": "Universidade Federal do Agreste de Pernambuco",
+   "categoria": "Universidade federal",
+   "uf": "PE",
+   "url": "https://ufape.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIVASF",
+   "nome": "Universidade Federal do Vale do São Francisco",
+   "categoria": "Universidade federal",
+   "uf": "PE",
+   "url": "https://portais.univasf.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFPI",
+   "nome": "Universidade Federal do Piauí",
+   "categoria": "Universidade federal",
+   "uf": "PI",
+   "url": "https://ufpi.br/",
+   "ead_url": "https://ufpi.br/cead"
+  },
+  {
+   "sigla": "UFDPar",
+   "nome": "Universidade Federal do Delta do Parnaíba",
+   "categoria": "Universidade federal",
+   "uf": "PI",
+   "url": "https://ufdpar.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRN",
+   "nome": "Universidade Federal do Rio Grande do Norte",
+   "categoria": "Universidade federal",
+   "uf": "RN",
+   "url": "https://www.ufrn.br/",
+   "ead_url": "https://sedis.ufrn.br/"
+  },
+  {
+   "sigla": "UFERSA",
+   "nome": "Universidade Federal Rural do Semi-Árido",
+   "categoria": "Universidade federal",
+   "uf": "RN",
+   "url": "https://ufersa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFS",
+   "nome": "Universidade Federal de Sergipe",
+   "categoria": "Universidade federal",
+   "uf": "SE",
+   "url": "https://www.ufs.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFG",
+   "nome": "Universidade Federal de Goiás",
+   "categoria": "Universidade federal",
+   "uf": "GO",
+   "url": "https://ufg.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFJ",
+   "nome": "Universidade Federal de Jataí",
+   "categoria": "Universidade federal",
+   "uf": "GO",
+   "url": "https://portalufj.jatai.ufg.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFCAT",
+   "nome": "Universidade Federal de Catalão",
+   "categoria": "Universidade federal",
+   "uf": "GO",
+   "url": "https://ufcat.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFMT",
+   "nome": "Universidade Federal de Mato Grosso",
+   "categoria": "Universidade federal",
+   "uf": "MT",
+   "url": "https://www.ufmt.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFR",
+   "nome": "Universidade Federal de Rondonópolis",
+   "categoria": "Universidade federal",
+   "uf": "MT",
+   "url": "https://ufr.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFMS",
+   "nome": "Universidade Federal de Mato Grosso do Sul",
+   "categoria": "Universidade federal",
+   "uf": "MS",
+   "url": "https://www.ufms.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFGD",
+   "nome": "Universidade Federal da Grande Dourados",
+   "categoria": "Universidade federal",
+   "uf": "MS",
+   "url": "https://portal.ufgd.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UnB",
+   "nome": "Universidade de Brasília",
+   "categoria": "Universidade federal",
+   "uf": "DF",
+   "url": "https://www.unb.br/",
+   "ead_url": "https://cead.unb.br/"
+  },
+  {
+   "sigla": "UFES",
+   "nome": "Universidade Federal do Espírito Santo",
+   "categoria": "Universidade federal",
+   "uf": "ES",
+   "url": "https://www.ufes.br/",
+   "ead_url": "https://sead.ufes.br/"
+  },
+  {
+   "sigla": "UFMG",
+   "nome": "Universidade Federal de Minas Gerais",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://ufmg.br/",
+   "ead_url": "https://www.ufmg.br/dedd/"
+  },
+  {
+   "sigla": "UFOP",
+   "nome": "Universidade Federal de Ouro Preto",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://ufop.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFJF",
+   "nome": "Universidade Federal de Juiz de Fora",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://www2.ufjf.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFLA",
+   "nome": "Universidade Federal de Lavras",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://ufla.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFV",
+   "nome": "Universidade Federal de Viçosa",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://www.ufv.br/",
+   "ead_url": "https://www.cead.ufv.br/site/"
+  },
+  {
+   "sigla": "UFU",
+   "nome": "Universidade Federal de Uberlândia",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://ufu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFTM",
+   "nome": "Universidade Federal do Triângulo Mineiro",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://www.uftm.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFSJ",
+   "nome": "Universidade Federal de São João del-Rei",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://ufsj.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIFAL-MG",
+   "nome": "Universidade Federal de Alfenas",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://www.unifal-mg.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIFEI",
+   "nome": "Universidade Federal de Itajubá",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://unifei.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFVJM",
+   "nome": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+   "categoria": "Universidade federal",
+   "uf": "MG",
+   "url": "https://portal.ufvjm.edu.br/",
+   "ead_url": "https://www.ead.ufvjm.edu.br/"
+  },
+  {
+   "sigla": "UFRJ",
+   "nome": "Universidade Federal do Rio de Janeiro",
+   "categoria": "Universidade federal",
+   "uf": "RJ",
+   "url": "https://ufrj.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFF",
+   "nome": "Universidade Federal Fluminense",
+   "categoria": "Universidade federal",
+   "uf": "RJ",
+   "url": "https://www.uff.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRRJ",
+   "nome": "Universidade Federal Rural do Rio de Janeiro",
+   "categoria": "Universidade federal",
+   "uf": "RJ",
+   "url": "https://portal.ufrrj.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIRIO",
+   "nome": "Universidade Federal do Estado do Rio de Janeiro",
+   "categoria": "Universidade federal",
+   "uf": "RJ",
+   "url": "https://www.unirio.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIFESP",
+   "nome": "Universidade Federal de São Paulo",
+   "categoria": "Universidade federal",
+   "uf": "SP",
+   "url": "https://www.unifesp.br/",
+   "ead_url": "https://site.unifesp.br/uab/"
+  },
+  {
+   "sigla": "UFSCar",
+   "nome": "Universidade Federal de São Carlos",
+   "categoria": "Universidade federal",
+   "uf": "SP",
+   "url": "https://www.ufscar.br/",
+   "ead_url": "https://www.sead.ufscar.br/"
+  },
+  {
+   "sigla": "UFABC",
+   "nome": "Universidade Federal do ABC",
+   "categoria": "Universidade federal",
+   "uf": "SP",
+   "url": "https://www.ufabc.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFPR",
+   "nome": "Universidade Federal do Paraná",
+   "categoria": "Universidade federal",
+   "uf": "PR",
+   "url": "https://ufpr.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UTFPR",
+   "nome": "Universidade Tecnológica Federal do Paraná",
+   "categoria": "Universidade federal",
+   "uf": "PR",
+   "url": "https://www.utfpr.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNILA",
+   "nome": "Universidade Federal da Integração Latino-Americana",
+   "categoria": "Universidade federal",
+   "uf": "PR",
+   "url": "https://portal.unila.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFSC",
+   "nome": "Universidade Federal de Santa Catarina",
+   "categoria": "Universidade federal",
+   "uf": "SC",
+   "url": "https://ufsc.br/",
+   "ead_url": "https://uab.ufsc.br/"
+  },
+  {
+   "sigla": "UFFS",
+   "nome": "Universidade Federal da Fronteira Sul",
+   "categoria": "Universidade federal",
+   "uf": "SC",
+   "url": "https://www.uffs.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFRGS",
+   "nome": "Universidade Federal do Rio Grande do Sul",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://www.ufrgs.br/",
+   "ead_url": "https://www.ufrgs.br/sead/"
+  },
+  {
+   "sigla": "UFSM",
+   "nome": "Universidade Federal de Santa Maria",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://www.ufsm.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFPel",
+   "nome": "Universidade Federal de Pelotas",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://portal.ufpel.edu.br/",
+   "ead_url": "https://wp.ufpel.edu.br/cpted/"
+  },
+  {
+   "sigla": "FURG",
+   "nome": "Universidade Federal do Rio Grande",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://www.furg.br/",
+   "ead_url": "https://sead.furg.br/editais"
+  },
+  {
+   "sigla": "UNIPAMPA",
+   "nome": "Universidade Federal do Pampa",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://unipampa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UFCSPA",
+   "nome": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+   "categoria": "Universidade federal",
+   "uf": "RS",
+   "url": "https://ufcspa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFAC",
+   "nome": "Instituto Federal do Acre",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "AC",
+   "url": "https://www.ifac.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFAL",
+   "nome": "Instituto Federal de Alagoas",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "AL",
+   "url": "https://www2.ifal.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFAP",
+   "nome": "Instituto Federal do Amapá",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "AP",
+   "url": "https://portal.ifap.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFAM",
+   "nome": "Instituto Federal do Amazonas",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "AM",
+   "url": "https://www2.ifam.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFBA",
+   "nome": "Instituto Federal da Bahia",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "BA",
+   "url": "https://portal.ifba.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IF Baiano",
+   "nome": "Instituto Federal Baiano",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "BA",
+   "url": "https://ifbaiano.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFCE",
+   "nome": "Instituto Federal do Ceará",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "CE",
+   "url": "https://ifce.edu.br/",
+   "ead_url": "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/"
+  },
+  {
+   "sigla": "IFB",
+   "nome": "Instituto Federal de Brasília",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "DF",
+   "url": "https://www.ifb.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFES",
+   "nome": "Instituto Federal do Espírito Santo",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "ES",
+   "url": "https://www.ifes.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFG",
+   "nome": "Instituto Federal de Goiás",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "GO",
+   "url": "https://www.ifg.edu.br/",
+   "ead_url": "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead"
+  },
+  {
+   "sigla": "IF Goiano",
+   "nome": "Instituto Federal Goiano",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "GO",
+   "url": "https://www.ifgoiano.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFMA",
+   "nome": "Instituto Federal do Maranhão",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MA",
+   "url": "https://portal.ifma.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFMG",
+   "nome": "Instituto Federal de Minas Gerais",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://www.ifmg.edu.br/",
+   "ead_url": "https://plone.ifmg.edu.br/portal/educacao-a-distancia"
+  },
+  {
+   "sigla": "IFNMG",
+   "nome": "Instituto Federal do Norte de Minas Gerais",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://www.ifnmg.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFSULDEMINAS",
+   "nome": "Instituto Federal do Sul de Minas Gerais",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://portal.ifsuldeminas.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IF Sudeste MG",
+   "nome": "Instituto Federal do Sudeste de Minas Gerais",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://www.ifsudestemg.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFTM",
+   "nome": "Instituto Federal do Triângulo Mineiro",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://iftm.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFMT",
+   "nome": "Instituto Federal de Mato Grosso",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MT",
+   "url": "https://ifmt.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFMS",
+   "nome": "Instituto Federal de Mato Grosso do Sul",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MS",
+   "url": "https://www.ifms.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFPA",
+   "nome": "Instituto Federal do Pará",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PA",
+   "url": "https://ifpa.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFPB",
+   "nome": "Instituto Federal da Paraíba",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PB",
+   "url": "https://www.ifpb.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFPE",
+   "nome": "Instituto Federal de Pernambuco",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PE",
+   "url": "https://www.ifpe.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFSertãoPE",
+   "nome": "Instituto Federal do Sertão Pernambucano",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PE",
+   "url": "https://ifsertaope.edu.br/",
+   "ead_url": "https://ifsertaope.edu.br/ead/editais/"
+  },
+  {
+   "sigla": "IFPI",
+   "nome": "Instituto Federal do Piauí",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PI",
+   "url": "https://www.ifpi.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFPR",
+   "nome": "Instituto Federal do Paraná",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "PR",
+   "url": "https://ifpr.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFRJ",
+   "nome": "Instituto Federal do Rio de Janeiro",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RJ",
+   "url": "https://portal.ifrj.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFF",
+   "nome": "Instituto Federal Fluminense",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RJ",
+   "url": "https://portal1.iff.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFRN",
+   "nome": "Instituto Federal do Rio Grande do Norte",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RN",
+   "url": "https://portal.ifrn.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFRS",
+   "nome": "Instituto Federal do Rio Grande do Sul",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RS",
+   "url": "https://ifrs.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFFar",
+   "nome": "Instituto Federal Farroupilha",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RS",
+   "url": "https://www.iffarroupilha.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFSul",
+   "nome": "Instituto Federal Sul-rio-grandense",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RS",
+   "url": "https://www.ifsul.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFRO",
+   "nome": "Instituto Federal de Rondônia",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RO",
+   "url": "https://portal.ifro.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFRR",
+   "nome": "Instituto Federal de Roraima",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RR",
+   "url": "https://www.ifrr.edu.br/",
+   "ead_url": "https://sgc.ifrr.edu.br/"
+  },
+  {
+   "sigla": "IFSC",
+   "nome": "Instituto Federal de Santa Catarina",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "SC",
+   "url": "https://www.ifsc.edu.br/",
+   "ead_url": "https://www.ifsc.edu.br/editais-ead"
+  },
+  {
+   "sigla": "IFC",
+   "nome": "Instituto Federal Catarinense",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "SC",
+   "url": "https://ifc.edu.br/",
+   "ead_url": "https://editais.ifc.edu.br/"
+  },
+  {
+   "sigla": "IFSP",
+   "nome": "Instituto Federal de São Paulo",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "SP",
+   "url": "https://www.ifsp.edu.br/",
+   "ead_url": "https://concursopublico.ifsp.edu.br/"
+  },
+  {
+   "sigla": "IFS",
+   "nome": "Instituto Federal de Sergipe",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "SE",
+   "url": "https://www.ifs.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IFTO",
+   "nome": "Instituto Federal do Tocantins",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "TO",
+   "url": "https://portal.ifto.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "CEFET-MG",
+   "nome": "Centro Federal de Educação Tecnológica de Minas Gerais",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "MG",
+   "url": "https://www.cefetmg.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "CEFET/RJ",
+   "nome": "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RJ",
+   "url": "https://www.cefet-rj.br/",
+   "ead_url": "https://processoseletivo.cefet-rj.br/"
+  },
+  {
+   "sigla": "CPII",
+   "nome": "Colégio Pedro II",
+   "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
+   "uf": "RJ",
+   "url": "https://www.cp2.g12.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEA",
+   "nome": "Universidade do Estado do Amazonas",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "AM",
+   "url": "https://www1.uea.edu.br/",
+   "ead_url": "https://selecao1.uea.edu.br/?area=10&dest=lista"
+  },
+  {
+   "sigla": "UERR",
+   "nome": "Universidade Estadual de Roraima",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RR",
+   "url": "https://www.uerr.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEAP",
+   "nome": "Universidade do Estado do Amapá",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "AP",
+   "url": "https://www.ueap.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEPA",
+   "nome": "Universidade do Estado do Pará",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PA",
+   "url": "https://www.uepa.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNITINS",
+   "nome": "Universidade Estadual do Tocantins",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "TO",
+   "url": "https://www.unitins.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIRG",
+   "nome": "Universidade de Gurupi (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "TO",
+   "url": "https://www.unirg.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNEMAT",
+   "nome": "Universidade do Estado de Mato Grosso",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MT",
+   "url": "https://unemat.br/",
+   "ead_url": "https://dead.unemat.br/portal/"
+  },
+  {
+   "sigla": "UEMS",
+   "nome": "Universidade Estadual de Mato Grosso do Sul",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MS",
+   "url": "https://www.uems.br/",
+   "ead_url": "https://ead4.uems.br/"
+  },
+  {
+   "sigla": "UEG",
+   "nome": "Universidade Estadual de Goiás",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "GO",
+   "url": "https://www.ueg.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEMA",
+   "nome": "Universidade Estadual do Maranhão",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MA",
+   "url": "https://www.uema.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEMASUL",
+   "nome": "Universidade Estadual da Região Tocantina do Maranhão",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MA",
+   "url": "https://www.uemasul.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UESPI",
+   "nome": "Universidade Estadual do Piauí",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PI",
+   "url": "https://www.uespi.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UECE",
+   "nome": "Universidade Estadual do Ceará",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "CE",
+   "url": "https://www.uece.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UVA",
+   "nome": "Universidade Estadual Vale do Acaraú",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "CE",
+   "url": "https://www.uvanet.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "URCA",
+   "nome": "Universidade Regional do Cariri",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "CE",
+   "url": "https://www.urca.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UERN",
+   "nome": "Universidade do Estado do Rio Grande do Norte",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RN",
+   "url": "https://portal.uern.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEPB",
+   "nome": "Universidade Estadual da Paraíba",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PB",
+   "url": "https://uepb.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UPE",
+   "nome": "Universidade de Pernambuco",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PE",
+   "url": "https://www.upe.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNCISAL",
+   "nome": "Universidade Estadual de Ciências da Saúde de Alagoas",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "AL",
+   "url": "https://www.uncisal.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNEAL",
+   "nome": "Universidade Estadual de Alagoas",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "AL",
+   "url": "https://www.uneal.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNEB",
+   "nome": "Universidade do Estado da Bahia",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "BA",
+   "url": "https://portal.uneb.br/",
+   "ead_url": "https://unead.uneb.br/"
+  },
+  {
+   "sigla": "UEFS",
+   "nome": "Universidade Estadual de Feira de Santana",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "BA",
+   "url": "https://www.uefs.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UESB",
+   "nome": "Universidade Estadual do Sudoeste da Bahia",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "BA",
+   "url": "https://www.uesb.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UESC",
+   "nome": "Universidade Estadual de Santa Cruz",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "BA",
+   "url": "https://www.uesc.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEMG",
+   "nome": "Universidade do Estado de Minas Gerais",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MG",
+   "url": "https://www.uemg.br/",
+   "ead_url": "https://www.uemg.br/publicacoes"
+  },
+  {
+   "sigla": "UNIMONTES",
+   "nome": "Universidade Estadual de Montes Claros",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "MG",
+   "url": "https://unimontes.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UERJ",
+   "nome": "Universidade do Estado do Rio de Janeiro",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RJ",
+   "url": "https://www.uerj.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UENF",
+   "nome": "Universidade Estadual do Norte Fluminense Darcy Ribeiro",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RJ",
+   "url": "https://uenf.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "CECIERJ",
+   "nome": "Fundação CECIERJ / Consórcio CEDERJ",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RJ",
+   "url": "https://www.cecierj.edu.br/",
+   "ead_url": "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/"
+  },
+  {
+   "sigla": "USP",
+   "nome": "Universidade de São Paulo",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www5.usp.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNESP",
+   "nome": "Universidade Estadual Paulista",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.unesp.br/",
+   "ead_url": "https://processoseletivo.ead.unesp.br/"
+  },
+  {
+   "sigla": "UNICAMP",
+   "nome": "Universidade Estadual de Campinas",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://unicamp.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNIVESP",
+   "nome": "Universidade Virtual do Estado de São Paulo",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://univesp.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "FAMERP",
+   "nome": "Faculdade de Medicina de São José do Rio Preto",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.famerp.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "FAMEMA",
+   "nome": "Faculdade de Medicina de Marília",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.famema.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "USCS",
+   "nome": "Universidade Municipal de São Caetano do Sul",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://www.uscs.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNITAU",
+   "nome": "Universidade de Taubaté (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SP",
+   "url": "https://unitau.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UEL",
+   "nome": "Universidade Estadual de Londrina",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://portal.uel.br/",
+   "ead_url": "https://sites.uel.br/nead/editais/"
+  },
+  {
+   "sigla": "UEM",
+   "nome": "Universidade Estadual de Maringá",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://www.uem.br/",
+   "ead_url": "https://www.nead.uem.br/"
+  },
+  {
+   "sigla": "UEPG",
+   "nome": "Universidade Estadual de Ponta Grossa",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://www.uepg.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNICENTRO",
+   "nome": "Universidade Estadual do Centro-Oeste",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://www3.unicentro.br/",
+   "ead_url": "https://ead.unicentro.br/editais/"
+  },
+  {
+   "sigla": "UNIOESTE",
+   "nome": "Universidade Estadual do Oeste do Paraná",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://www.unioeste.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UENP",
+   "nome": "Universidade Estadual do Norte do Paraná",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://uenp.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UNESPAR",
+   "nome": "Universidade Estadual do Paraná",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "PR",
+   "url": "https://unespar.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UDESC",
+   "nome": "Universidade do Estado de Santa Catarina",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SC",
+   "url": "https://www.udesc.br/",
+   "ead_url": "https://www.udesc.br/cead"
+  },
+  {
+   "sigla": "FURB",
+   "nome": "Universidade Regional de Blumenau (municipal)",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "SC",
+   "url": "https://www.furb.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "UERGS",
+   "nome": "Universidade Estadual do Rio Grande do Sul",
+   "categoria": "Universidade estadual ou municipal",
+   "uf": "RS",
+   "url": "https://www.uergs.edu.br/",
+   "ead_url": null
+  },
+  {
+   "sigla": "IBC",
+   "nome": "Instituto Benjamin Constant",
+   "categoria": "Outra instituição pública da UAB",
+   "uf": "RJ",
+   "url": "https://www.gov.br/ibc/",
+   "ead_url": null
+  },
+  {
+   "sigla": "INES",
+   "nome": "Instituto Nacional de Educação de Surdos",
+   "categoria": "Outra instituição pública da UAB",
+   "uf": "RJ",
+   "url": "https://www.gov.br/ines/",
+   "ead_url": null
+  }
+ ]
+}
