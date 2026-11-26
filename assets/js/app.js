@@ -20,7 +20,7 @@
   const NIVEIS = {especializacao:'Especialização EaD', graduacao:'Graduação EaD', mestrado:'Mestrado EaD'};
   const VINC = {uab:'Bolsa UAB/CAPES', outro:'Outro programa'};
 
-  const D = {docentes: [], estudantes: [], fontes: null, radar: null, rodadas: [], rodada: null, meta: {}, mapa: null};
+  const D = {descobertas: [], docentes: [], estudantes: [], fontes: null, radar: null, rodadas: [], rodada: null, meta: {}, mapa: null};
   const F = {q:'', uf:'', reg:'', inst:'', mod:'', vinc:'', sit:'ativos', bolsa:'', taxa:'', soConf:false, aberto:false};
 
   /* ---------- situação ---------- */
@@ -44,14 +44,16 @@
   /* ---------- carga ---------- */
   async function j(p) { try { const r = await fetch(p, {cache:'no-cache'}); return r.ok ? r.json() : null; } catch { return null; } }
   async function carregar() {
-    const [doc, est, fon, rad, rods, rod, meta, svg] = await Promise.all([
+    const [doc, est, fon, rad, rods, rod, meta, desc, svg] = await Promise.all([
       j('data/docentes.json'), j('data/estudantes.json'), j('data/fontes.json'), j('data/radar.json'),
-      j('data/rodadas.json'), j('data/rodada_atual.json'), j('data/meta.json'),
+      j('data/rodadas.json'), j('data/rodada_atual.json'), j('data/meta.json'), j('data/fontes_descobertas.json'),
       fetch('assets/img/brasil.svg').then(r => r.text()).catch(() => '')]);
-    Object.assign(D, {docentes: doc || [], estudantes: est || [], fontes: fon, radar: rad, rodadas: rods || [], rodada: rod, meta: meta || {}});
+    Object.assign(D, {docentes: doc || [], estudantes: est || [], fontes: fon, radar: rad, rodadas: rods || [], rodada: rod, meta: meta || {}, descobertas: desc || []});
     D.mapa = [...svg.matchAll(/<path\s+id="(\w+)"\s+aria-label="([^"]+)"\s+d="([^"]+)"/g)].map(m => ({uf: m[1].toUpperCase(), nome: m[2], d: m[3]}));
     const conf = D.meta.ultima_conferencia_manual, auto = D.meta.ultima_rodada_automatica;
-    $('#issue-date').innerHTML = `Última conferência dos editais: <b>${fmtLongo(conf) || '—'}</b>. Robô de varredura: ${auto ? `<b>${fmtLongo(auto)}</b>` : 'primeira rodada programada para segunda-feira, 8h'}`;
+    D.ultima = [conf, auto].filter(Boolean).sort().pop();
+    $('#issue-date').innerHTML = `<b>Atualizado em ${fmtLongo(D.ultima) || '—'}</b>. Conferência dos editais: ${fmtLongo(conf) || '—'}; varredura automática: ${auto ? fmtLongo(auto) : 'primeira rodada pendente'}`;
+    $('#foot-date').textContent = `Última atualização dos dados: ${fmtLongo(D.ultima)}${D.meta.ultima_atualizacao && D.meta.ultima_atualizacao.startsWith(D.ultima) ? ', às ' + D.meta.ultima_atualizacao.slice(11) : ''}. Próxima varredura automática: segunda-feira, 8h (horário de Brasília).`;
   }
 
   /* ---------- filtros ---------- */
@@ -207,6 +209,7 @@
           </div>
         </section>
         <section class="listcol" aria-labelledby="h2">
+          <p class="upd"><span>Atualizado em</span> <b>${fmtLongo(D.ultima)}</b><small>Conferência dos editais em ${fmt(D.meta.ultima_conferencia_manual)}${D.meta.ultima_rodada_automatica ? `; varredura automática em ${fmt(D.meta.ultima_rodada_automatica)}` : ''}. <a href="#/metodo">Como verificamos</a></small></p>
           <div class="st"><h2 id="h2">${F.uf ? UFS[F.uf] : 'Brasil'}</h2><span aria-live="polite">${lista.length} ${lista.length === 1 ? 'registro' : 'registros'}, ${abertas} com inscrições abertas</span>${F.uf ? '<button type="button" data-act="todo-brasil">ver o Brasil todo</button>' : ''}</div>
           <div class="filters"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="${doc ? 'Área, disciplina, curso, função ou instituição' : 'Curso, área ou instituição'}" value="${esc(F.q)}">
             <button type="button" class="toggle" aria-expanded="${F.aberto}" aria-controls="mais">Filtros${nFiltros ? ` (${nFiltros})` : ''}</button></div>
@@ -270,7 +273,11 @@
       <div class="page-head"><div><h1>Fontes consultadas</h1><p>Diretórios institucionais e listas-mestras não são editais: servem para saber onde procurar. Os portais de divulgação ajudam a descobrir chamadas, mas a confirmação é sempre feita no edital ou na página oficial da instituição.</p></div><img src="assets/img/docencia.svg" alt="Ilustração: mesa de orientação com laptop, pilha de trabalhos e antena de polo EaD"></div>
       <h2>Listas-mestras nacionais</h2><ul>${f.listas_mestras.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nome)}</a>: ${esc(l.uso)}</li>`).join('')}</ul>
       <h2>Lacunas da última rodada</h2>${lacunas}
-      <h2>Instituições acompanhadas (${f.instituicoes.length})</h2>
+      <h2>Ampliação automática da busca</h2>
+      <p>A cada rodada o robô acrescenta à varredura, sem esperar edição manual: instituições que aparecem na lista da ABRUEM ou nos dados abertos da CAPES/UAB e ainda não estão na base; domínios de instituições citados como link oficial em matérias dos portais de divulgação; e páginas de EaD, editais e seleções que ele localiza dentro de cada site, que passam a ser lidas diretamente nas rodadas seguintes (e saem da lista depois de três falhas seguidas). Termos de busca extras podem ser acrescentados no arquivo <code>data/termos.json</code>.</p>
+      ${rod?.ampliacao ? `<p class="in">Na última rodada: ${rod.ampliacao.instituicoes_novas.length} instituições novas, ${rod.ampliacao.paginas_novas_aprendidas} páginas novas aprendidas; ${rod.ampliacao.paginas_conhecidas_total} páginas conhecidas no total.</p>` : '<p class="in">Os números aparecem após a primeira rodada automática.</p>'}
+      ${D.descobertas.length ? `<h3>Instituições incorporadas pelo robô (${D.descobertas.length})</h3><div class="tbl-wrap"><table><thead><tr><th>Sigla</th><th>Nome</th><th>Site</th><th>Origem</th><th>Desde</th><th>Última rodada</th></tr></thead><tbody>${D.descobertas.map(d => `<tr><td>${esc(d.sigla)}</td><td>${esc(d.nome)}</td><td><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.url.replace(/^https:\/\//, ''))}</a></td><td>${esc(d.origem)}</td><td>${fmt(d.descoberta_em)}</td><td>${status(d.sigla)}</td></tr>`).join('')}</tbody></table></div><p class="d">Incorporação automática: a pertinência de cada instituição é revista na conferência.</p>` : ''}
+      <h2>Instituições acompanhadas (${f.instituicoes.length + D.descobertas.length})</h2>
       <p>Em cada instituição o robô procura o núcleo de EaD/UAB e suas variações de nome (NEaD, CEAD, SEaD, DEAD, CREAD, CEFOR, campus virtual, coordenação UAB), além das páginas de editais e processos seletivos. Em institutos federais, as chamadas de campus nem sempre aparecem na página da reitoria.</p>
       ${grupo('Universidade federal', 'Universidades federais')}${grupo('Universidade estadual ou municipal', 'Universidades estaduais e municipais')}${grupo('Instituto Federal, CEFET ou Colégio Pedro II', 'Institutos Federais, CEFETs e Colégio Pedro II')}${grupo('Outra instituição pública da UAB', 'Demais participantes da UAB')}
       <h2>Portais complementares de descoberta</h2><p>Usados só para descobrir chamadas. Quando um registro vem daqui, o link oficial é o principal e o portal aparece como referência secundária identificada.</p>
@@ -288,6 +295,8 @@
       <li>Os links com termos como “orientador de TCC”, “professor formador”, “professor regente”, “conteudista”, “tutor”, “mediador pedagógico”, “bolsa UAB”, “edital UAB”, “especialização EaD” e “seleção de cursistas” vão para a seção de achados não conferidos.</li>
       <li>Na conferência, o edital e as retificações são lidos; prazos, vagas, bolsa e requisitos são copiados do documento, e o registro passa à lista principal.</li>
       <li>Seleções encerradas vão para o arquivo; nada é apagado.</li></ol>
+      <h2>Como a busca se amplia sozinha</h2>
+      <p>Novas instituições e novas páginas surgem com o tempo. Por isso o robô não depende de uma lista fixa: a cada segunda-feira incorpora as IES que aparecem na ABRUEM ou nos dados da CAPES/UAB e faltam na base, os domínios de instituições citados como link oficial em matérias de divulgação, e as páginas de EaD e editais que encontra navegando em cada site. Essas páginas passam a ser visitadas diretamente nas rodadas seguintes. O que foi acrescentado em cada rodada aparece na página <a href="#/fontes">Fontes</a>.</p>
       <h2>Situações</h2>
       <ul><li><b>Inscrições abertas</b>: a data de início já passou (ou a fonte atestou a abertura) e a data final não.</li>
       <li><b>Prazo a confirmar</b>: as inscrições ainda não começaram (aparece “abre em”), ou o cronograma não foi conferido.</li>

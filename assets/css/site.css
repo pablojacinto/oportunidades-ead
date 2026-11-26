@@ -81,6 +81,14 @@ h1{font:600 40px/1.1 var(--serif);margin:0 0 12px;letter-spacing:-.015em;max-wid
 .actions{display:flex;gap:14px;align-items:center;margin:0 0 6px;font-size:14px;color:var(--gray);flex-wrap:wrap}
 .actions button{font:600 15px var(--sans);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0;color:var(--k)}
 
+/* selo de atualização */
+.upd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 14px;padding:8px 12px;background:var(--k);color:#fff;font:500 15px var(--cond)}
+.upd b{color:var(--y);font:700 20px var(--cond)}
+.upd small{flex-basis:100%;font:400 13px var(--sans);color:#ddd}
+.upd small a{color:#fff}
+code{font-size:.9em;background:#EDECE6;padding:1px 5px}
+.d{color:var(--gray)}
+
 /* registros */
 .list{list-style:none;margin:0;padding:0}
 .row{display:grid;grid-template-columns:96px 1fr auto;gap:18px;padding:16px 0;border-top:1px solid var(--line);align-items:start}

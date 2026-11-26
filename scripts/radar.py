@@ -53,6 +53,16 @@ ESTUDANTE = {
 }
 RE_ANO = re.compile(r"20(2[6-9])")
 
+# Termos extras editáveis em data/termos.json ampliam a busca sem mexer no código.
+_tp = DATA / "termos.json"
+if _tp.exists():
+    _t = json.loads(_tp.read_text())
+    for _grupo, _alvo in (("docente", DOCENTE), ("estudante", ESTUDANTE)):
+        for _cat, _lista in (_t.get(_grupo) or {}).items():
+            _extra = "|".join(re.escape(norm(x)) for x in _lista if x.strip())
+            if _extra:
+                _alvo[_cat] = f"{_alvo[_cat]}|{_extra}" if _alvo.get(_cat) else _extra
+
 
 def get(url: str, timeout=20):
     try:
@@ -75,7 +85,7 @@ def get(url: str, timeout=20):
 
 def dominio_base(host: str) -> str:
     parts = host.lower().split(".")
-    if parts[-1] == "br" and len(parts) >= 3:
+    if parts[-1] == "br" and len(parts) >= 3 and parts[-2] in ("edu", "gov", "org", "com", "net", "g12", "art", "jus", "leg", "mil"):
         return ".".join(parts[-3:])
     return ".".join(parts[-2:])
 
@@ -108,10 +118,12 @@ def varrer_instituicao(inst: dict) -> dict:
            "erros": [], "candidatos": []}
     base_dom = dominio_base(urlparse(inst["url"]).hostname or "")
     fila = [(inst["url"], "inicial")]
+    for u in reversed(inst.get("_conhecidas", [])[:8]):
+        fila.insert(0, (u, "ead"))
     if inst.get("ead_url"):
         fila.insert(0, (inst["ead_url"], "ead"))
     vistos, ead_pages, edit_pages = set(), 0, 0
-    while fila and len(res["paginas_lidas"]) < 14:
+    while fila and len(res["paginas_lidas"]) < 18:
         url, tipo = fila.pop(0)
         if url in vistos:
             continue
@@ -172,13 +184,17 @@ def lista_abruem(base_nomes: set[str]):
     if err:
         return {"ok": False, "erro": err}
     soup = BeautifulSoup(r.text, "html.parser")
-    nomes = set()
+    nomes, sites = set(), {}
     for el in soup.find_all(["a", "h2", "h3", "h4", "strong", "li", "p"]):
         t = " ".join(el.get_text(" ").split())
         if 8 < len(t) < 140 and re.search(r"(universidade|faculdade|centro universitario|fundacao)", norm(t)):
             nomes.add(t)
+            a = el if el.name == "a" else el.find("a", href=True)
+            if a and a.get("href", "").startswith("http") and "abruem" not in a["href"]:
+                sites[t] = a["href"]
     ausentes = sorted(n for n in nomes if not any(norm(b) in norm(n) or norm(n) in norm(b) for b in base_nomes))
-    return {"ok": True, "total_lido": len(nomes), "ausentes_na_base": ausentes[:80]}
+    return {"ok": True, "total_lido": len(nomes), "ausentes_na_base": ausentes[:80],
+            "_sites": {n: sites.get(n) for n in ausentes}}
 
 
 def lista_uab(base_siglas: set[str]):
@@ -213,13 +229,109 @@ def lista_uab(base_siglas: set[str]):
             "ausentes_na_base": [{"sigla": s, "nome": nomes.get(s, "")} for s in ausentes][:120]}
 
 
+def inferir_site(sigla: str, nome: str):
+    """Tenta achar o site de uma IES que só aparece por sigla (dados CAPES/UAB)."""
+    s = re.sub(r"[^a-z0-9-]", "", norm(sigla).replace(" ", ""))
+    if not s:
+        return None
+    palavras = [w for w in norm(nome).split() if len(w) > 4][:4]
+    for u in (f"https://www.{s}.edu.br/", f"https://{s}.edu.br/", f"https://www.{s}.br/", f"https://portal.{s}.edu.br/"):
+        r, err = get(u, timeout=12)
+        if err:
+            continue
+        t = norm(BeautifulSoup(r.text[:60000], "html.parser").title.get_text() if "<title" in r.text[:60000].lower() else "")
+        if s in t or any(w in t for w in palavras):
+            return r.url
+    return None
+
+
+DOM_IGNORAR = ("gov.br/pt-br", "www.gov.br/mec", "facebook", "instagram", "youtube", "whatsapp", "twitter", "linkedin", "google")
+
+
+def dominios_oficiais_em(url: str, bases_conhecidas: set[str]):
+    """Abre uma matéria de portal e devolve links oficiais (.edu.br/.br de IES) que apontam para domínios fora da base."""
+    r, err = get(url, timeout=15)
+    if err:
+        return None, []
+    oficial, novos = None, []
+    for texto, href in links(r.text, r.url):
+        host = (urlparse(href).hostname or "").lower()
+        if not host or any(x in href for x in DOM_IGNORAR):
+            continue
+        if not (host.endswith(".edu.br") or re.search(r"\.(u[a-z]+|if[a-z]+|cefet[a-z-]*)\.br$", host)):
+            continue
+        if oficial is None and re.search(r"(edital|\.pdf|selec|processo|inscri)", norm(texto + " " + href)):
+            oficial = href
+        b = dominio_base(host)
+        if b not in bases_conhecidas:
+            novos.append((b, href))
+    return oficial, novos
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int, default=0)
     a = ap.parse_args()
     fontes = json.loads((DATA / "fontes.json").read_text())
-    insts = fontes["instituicoes"][: a.limite or None]
+    desc_p = DATA / "fontes_descobertas.json"
+    descobertas = json.loads(desc_p.read_text()) if desc_p.exists() else []
+    pag_p = DATA / "paginas_conhecidas.json"
+    conhecidas = json.loads(pag_p.read_text()) if pag_p.exists() else {}
 
+    todas = fontes["instituicoes"] + [d for d in descobertas if d.get("url")]
+    bases = {dominio_base(urlparse(i["url"]).hostname or "") for i in todas}
+    nomes_base = {i["nome"] for i in todas}
+    siglas_base = {i["sigla"] for i in todas}
+    novas_inst = []
+
+    def registrar(sigla, nome, url, origem, uf=""):
+        if not url:
+            return
+        b = dominio_base(urlparse(url).hostname or "")
+        if b in bases or sigla in siglas_base:
+            return
+        bases.add(b); siglas_base.add(sigla)
+        d = {"sigla": sigla, "nome": nome, "categoria": "Descoberta pelo robô", "uf": uf,
+             "url": f"https://{urlparse(url).hostname}/", "ead_url": None, "origem": origem, "descoberta_em": HOJE}
+        descobertas.append(d); novas_inst.append(d)
+
+    # 1. listas-mestras: o que estiver nelas e faltar na base entra para a varredura
+    abruem = lista_abruem(nomes_base)
+    for nome, site in (abruem.pop("_sites", None) or {}).items():
+        sig = "".join(w[0] for w in nome.split() if w[:1].isupper())[:10] or nome[:10]
+        registrar(sig, nome, site, "lista ABRUEM")
+    uab = lista_uab(siglas_base)
+    tentativas = 0
+    for x in uab.get("ausentes_na_base", []):
+        if tentativas >= 40:
+            break
+        tentativas += 1
+        registrar(x["sigla"], x["nome"] or x["sigla"], inferir_site(x["sigla"], x["nome"]), "dados abertos CAPES/UAB (site inferido)")
+
+    # 2. portais de descoberta; matérias novas são abertas para achar o link oficial e domínios novos
+    antigo = {}
+    p = DATA / "radar.json"
+    if p.exists():
+        for c in json.loads(p.read_text()).get("candidatos", []):
+            antigo[c["url"]] = c
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        portais = list(ex.map(varrer_portal, fontes["portais"]))
+    abrir = [c for pr in portais for c in pr["candidatos"] if c["url"] not in antigo][:50]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        achados = list(ex.map(lambda c: dominios_oficiais_em(c["url"], set(bases)), abrir))
+    for c, (oficial, novos) in zip(abrir, achados):
+        if oficial:
+            c["link_oficial"] = oficial
+        for b, href in novos[:2]:
+            registrar(b.split(".")[0].upper(), b, href, "link oficial citado em portal de divulgação")
+    for c in (x for pr in portais for x in pr["candidatos"] if x["url"] in antigo):
+        if antigo[c["url"]].get("link_oficial"):
+            c["link_oficial"] = antigo[c["url"]]["link_oficial"]
+
+    # 3. varredura instituição por instituição (base + descobertas), começando pelas páginas já aprendidas
+    insts = (fontes["instituicoes"] + [d for d in descobertas if d.get("url")])[: a.limite or None]
+    for i in insts:
+        i["_conhecidas"] = [u for u in conhecidas.get(i["sigla"], {}).get("paginas", [])]
     resultados = []
     with ThreadPoolExecutor(max_workers=12) as ex:
         futs = {ex.submit(varrer_instituicao, i): i for i in insts}
@@ -230,44 +342,47 @@ def main():
             except Exception as e:  # noqa: BLE001
                 resultados.append({"sigla": i["sigla"], "uf": i["uf"], "paginas_lidas": [], "paginas_ead": [],
                                    "erros": [{"url": i["url"], "erro": type(e).__name__}], "candidatos": []})
-            print(f"  {i['sigla']}: ok", file=sys.stderr)
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        portais = list(ex.map(varrer_portal, fontes["portais"]))
 
-    abruem = lista_abruem({i["nome"] for i in fontes["instituicoes"]})
-    uab = lista_uab({i["sigla"] for i in fontes["instituicoes"]})
+    # 4. aprende páginas: guarda as de EaD/editais localizadas; descarta as que falham 3 rodadas seguidas
+    paginas_novas = 0
+    for r in resultados:
+        reg = conhecidas.setdefault(r["sigla"], {"paginas": [], "falhas": {}})
+        falhou = {e["url"] for e in r["erros"]}
+        for u in r["paginas_ead"]:
+            if u not in reg["paginas"]:
+                reg["paginas"].append(u); paginas_novas += 1
+            reg["falhas"].pop(u, None)
+        for u in list(reg["paginas"]):
+            if u in falhou:
+                reg["falhas"][u] = reg["falhas"].get(u, 0) + 1
+                if reg["falhas"][u] >= 3:
+                    reg["paginas"].remove(u); reg["falhas"].pop(u)
+        reg["paginas"] = reg["paginas"][:20]
+    pag_p.write_text(json.dumps(conhecidas, ensure_ascii=False, indent=1))
+    desc_p.write_text(json.dumps(descobertas, ensure_ascii=False, indent=1))
 
-    # histórico de candidatos: preserva a primeira data em que apareceu
-    antigo = {}
-    p = DATA / "radar.json"
-    if p.exists():
-        for c in json.loads(p.read_text()).get("candidatos", []):
-            antigo[c["url"]] = c
-    nomes = {i["sigla"]: i["nome"] for i in fontes["instituicoes"]}
+    nomes = {i["sigla"]: i["nome"] for i in insts}
     cands, novos = [], 0
     for r in resultados:
         for c in r["candidatos"]:
             prev = antigo.get(c["url"])
-            if not prev:
-                novos += 1
+            novos += 0 if prev else 1
             cands.append({**c, "sigla": r["sigla"], "instituicao": nomes.get(r["sigla"]), "uf": r["uf"],
                           "origem": "instituicao", "primeira_vez": prev["primeira_vez"] if prev else HOJE, "ultima_vez": HOJE})
     for pr in portais:
         for c in pr["candidatos"]:
             prev = antigo.get(c["url"])
-            if not prev:
-                novos += 1
+            novos += 0 if prev else 1
             cands.append({**c, "sigla": None, "instituicao": None, "uf": None, "origem": "portal:" + pr["nome"],
                           "primeira_vez": prev["primeira_vez"] if prev else HOJE, "ultima_vez": HOJE})
     cands.sort(key=lambda c: (c["primeira_vez"], c.get("sigla") or ""), reverse=True)
-
     (DATA / "radar.json").write_text(json.dumps({"gerado_em": HOJE, "candidatos": cands}, ensure_ascii=False, indent=1))
 
     inacess = [{"sigla": r["sigla"], "uf": r["uf"], "erros": r["erros"][:3]} for r in resultados if not r["paginas_lidas"]]
     sem_ead = [r["sigla"] for r in resultados if r["paginas_lidas"] and not r["paginas_ead"]]
     rodada = {
         "data": HOJE, "tipo": "automática",
-        "instituicoes_na_base": len(fontes["instituicoes"]), "instituicoes_percorridas": len(resultados),
+        "instituicoes_na_base": len(insts), "instituicoes_percorridas": len(resultados),
         "instituicoes_lidas": sum(1 for r in resultados if r["paginas_lidas"]),
         "com_pagina_ead_localizada": sum(1 for r in resultados if r["paginas_ead"]),
         "paginas_lidas": sum(len(r["paginas_lidas"]) for r in resultados),
@@ -275,23 +390,28 @@ def main():
         "sem_pagina_ead_localizada": sorted(sem_ead),
         "portais": [{"nome": p["nome"], "erro": p["erro"], "achados": len(p["candidatos"])} for p in portais],
         "candidatos": len(cands), "candidatos_novos": novos,
+        "ampliacao": {"instituicoes_novas": [{"sigla": d["sigla"], "nome": d["nome"], "url": d["url"], "origem": d["origem"]} for d in novas_inst],
+                      "instituicoes_descobertas_total": len(descobertas),
+                      "paginas_novas_aprendidas": paginas_novas,
+                      "paginas_conhecidas_total": sum(len(v["paginas"]) for v in conhecidas.values())},
         "listas_mestras": {"abruem": abruem, "capes_uab": uab,
                            "emec": {"ok": False, "erro": "sem interface de dados aberta estável; conferência manual"}},
-        "paginas_por_instituicao": {r["sigla"]: r["paginas_ead"][:8] for r in resultados},
+        "paginas_por_instituicao": {k: v["paginas"][:8] for k, v in conhecidas.items()},
     }
     hist_p = DATA / "rodadas.json"
     hist = json.loads(hist_p.read_text()) if hist_p.exists() else []
     hist = [h for h in hist if not (h.get("data") == HOJE and h.get("tipo") == "automática")]
-    resumo = {k: v for k, v in rodada.items() if k != "paginas_por_instituicao"}
-    hist.insert(0, resumo)
+    hist.insert(0, {k: v for k, v in rodada.items() if k != "paginas_por_instituicao"})
     hist_p.write_text(json.dumps(hist[:60], ensure_ascii=False, indent=1))
     (DATA / "rodada_atual.json").write_text(json.dumps(rodada, ensure_ascii=False, indent=1))
 
     meta_p = DATA / "meta.json"
     meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
     meta["ultima_rodada_automatica"] = HOJE
+    meta["ultima_atualizacao"] = dt.datetime.now(TZ).strftime("%Y-%m-%dT%H:%M")
     meta_p.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-    print(f"{rodada['instituicoes_lidas']}/{len(resultados)} instituições lidas; {len(cands)} candidatos ({novos} novos)")
+    print(f"{rodada['instituicoes_lidas']}/{len(resultados)} instituições lidas; {len(cands)} candidatos ({novos} novos); "
+          f"{len(novas_inst)} IES novas; {paginas_novas} páginas novas")
 
 
 if __name__ == "__main__":

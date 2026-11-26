@@ -1,0 +1,5 @@
+{
+ "_leia": "Termos extras que o robô semanal também procura nos links. Acrescente expressões em minúsculas, sem acento, em cada lista. Ex.: \"docente bolsista\", \"professor pesquisador\".",
+ "docente": {"orientador_tcc": [], "formador_regente": ["professor pesquisador"], "conteudista": [], "tutor_mediador": [], "outro": ["docente bolsista", "professor bolsista"]},
+ "estudante": {"especializacao": [], "graduacao": ["vestibular a distancia", "cederj"], "mestrado": ["mestrado profissional ead"]}
+}
