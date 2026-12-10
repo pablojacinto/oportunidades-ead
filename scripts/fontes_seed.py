@@ -212,6 +212,10 @@ PORTAIS = [
     ("Conecta Professores", "https://conectaprofessores.com/"),
     ("InfoEducação", "https://infoeducacao.com.br/"),
     ("Oportunidades MA", "https://oportunidadesma.com.br/"),
+    ("Oportunidades Docentes", "https://www.oportunidadesdocentes.com/"),
+    ("Oportunidades Docentes: processos seletivos", "https://www.oportunidadesdocentes.com/processos-seletivos"),
+    ("Blog Veja História (fonte do Oportunidades Docentes)", "https://vejahistoria1.blogspot.com/feeds/posts/default?alt=rss&max-results=50"),
+    ("Instagram @editais_brasil (só consulta manual)", "https://www.instagram.com/editais_brasil/"),
 ]
 
 

@@ -13,7 +13,7 @@
   {
    "nome": "Dados abertos CAPES: Programa UAB 2023 a 2025",
    "url": "https://dadosabertos.capes.gov.br/dataset/2023-a-2025-programa-universidade-aberta-do-brasil-uab",
-   "uso": "Conjunto de dados lido automaticamente pelo robô semanal."
+   "uso": "Conjunto de dados lido automaticamente pelo robô quinzenal."
   },
   {
    "nome": "ABRUEM: afiliadas",
@@ -77,6 +77,22 @@
   {
    "nome": "Oportunidades MA",
    "url": "https://oportunidadesma.com.br/"
+  },
+  {
+   "nome": "Oportunidades Docentes",
+   "url": "https://www.oportunidadesdocentes.com/"
+  },
+  {
+   "nome": "Oportunidades Docentes: processos seletivos",
+   "url": "https://www.oportunidadesdocentes.com/processos-seletivos"
+  },
+  {
+   "nome": "Blog Veja História (fonte do Oportunidades Docentes)",
+   "url": "https://vejahistoria1.blogspot.com/feeds/posts/default?alt=rss&max-results=50"
+  },
+  {
+   "nome": "Instagram @editais_brasil (só consulta manual)",
+   "url": "https://www.instagram.com/editais_brasil/"
   }
  ],
  "instituicoes": [

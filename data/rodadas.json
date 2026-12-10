@@ -1,6 +1,11 @@
 [
  {
   "data": "2026-12-10",
+  "tipo": "conferência manual",
+  "observacoes": "Atualização extraordinária: 10 registros novos para docentes e 8 para estudantes; IFSULDEMINAS 228 e 229 confirmados na página oficial; novas fontes: Oportunidades Docentes, blog Veja História (RSS) e Instagram @editais_brasil (só consulta manual)."
+ },
+ {
+  "data": "2026-12-10",
   "tipo": "automática",
   "instituicoes_na_base": 167,
   "instituicoes_percorridas": 167,

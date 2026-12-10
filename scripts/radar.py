@@ -180,7 +180,12 @@ def varrer_portal(p: dict) -> dict:
     if err:
         return {"nome": p["nome"], "url": p["url"], "erro": err, "candidatos": []}
     cands = []
-    for texto, href in links(r.text, r.url):
+    pares = links(r.text, r.url)
+    if "<item" in r.text[:5000] or "<rss" in r.text[:500]:
+        # feed RSS (ex.: Blogger): título e link de cada item
+        itens = re.findall(r"<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>", r.text, re.S)
+        pares = [(re.sub(r"<!\[CDATA\[|\]\]>", "", t).strip(), u.strip()) for t, u in itens]
+    for texto, href in pares:
         if len(texto) < 25:
             continue
         nt = norm(texto)
@@ -340,7 +345,7 @@ def main():
         for c in json.loads(p.read_text()).get("candidatos", []):
             antigo[c["url"]] = c
     with ThreadPoolExecutor(max_workers=6) as ex:
-        portais = list(ex.map(varrer_portal, fontes["portais"]))
+        portais = list(ex.map(varrer_portal, [p for p in fontes["portais"] if "instagram.com" not in p["url"]]))
     abrir = [c for pr in portais for c in pr["candidatos"] if c["url"] not in antigo][:50]
     with ThreadPoolExecutor(max_workers=8) as ex:
         achados = list(ex.map(lambda c: dominios_oficiais_em(c["url"], set(bases)), abrir))
