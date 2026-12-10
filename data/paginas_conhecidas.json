@@ -92,13 +92,7 @@
    "https://www2.ufrb.edu.br/ead/mais-selecoes",
    "https://ufrb.edu.br/ead"
   ],
-  "falhas": {
-   "https://www2.ufrb.edu.br/ead/": 1,
-   "https://www2.ufrb.edu.br/ead/editais?view=connection": 1,
-   "https://www2.ufrb.edu.br/ead/noticias/532-ufrb-abre-selecao-para-vagas-remanescentes-da-especializacao-em-educacao-cultura-e-diversidade-na-modalidade-ead": 1,
-   "https://www2.ufrb.edu.br/ead/mais-selecoes": 1,
-   "https://ufrb.edu.br/ead": 1
-  }
+  "falhas": {}
  },
  "UFAPE": {
   "paginas": [],
@@ -254,7 +248,7 @@
    "https://www.ufms.br/referencia-nacional-educacao-a-distancia-alcanca-as-cinco-regioes-brasileiras/"
   ],
   "falhas": {
-   "https://www.ufms.br/referencia-nacional-educacao-a-distancia-da-ufms-alcanca-as-cinco-regioes-brasileiras/": 1
+   "https://www.ufms.br/referencia-nacional-educacao-a-distancia-da-ufms-alcanca-as-cinco-regioes-brasileiras/": 2
   }
  },
  "UnB": {
@@ -323,14 +317,8 @@
   "falhas": {}
  },
  "UNIFESP": {
-  "paginas": [
-   "https://site.unifesp.br/uab/",
-   "https://site.unifesp.br/uab/editais"
-  ],
-  "falhas": {
-   "https://site.unifesp.br/uab/": 2,
-   "https://site.unifesp.br/uab/editais": 2
-  }
+  "paginas": [],
+  "falhas": {}
  },
  "UFRPE": {
   "paginas": [
@@ -343,9 +331,7 @@
    "https://www.ead.ufrpe.br/pt-br/node/1258",
    "https://www.ead.ufrpe.br/pt-br/node/1315"
   ],
-  "falhas": {
-   "https://www.ead.ufrpe.br/": 1
-  }
+  "falhas": {}
  },
  "UNILA": {
   "paginas": [
@@ -383,7 +369,9 @@
    "https://uab.ufsc.br/blog/2026/11/25/edital-no-20-uab-propg-ufsc-2026-processo-seletivo-para-mediador-pedagogico/",
    "https://uab.ufsc.br/blog/2026/11/18/edital-no-19-uab-propg-ufsc-2026-processo-seletivo-para-tutor-presencial-curso-de-letras-portugues/"
   ],
-  "falhas": {}
+  "falhas": {
+   "http://www.sead.ufsc.br/educacao-a-distancia/": 1
+  }
  },
  "UFPR": {
   "paginas": [
@@ -450,7 +438,8 @@
    "https://portal.ifap.edu.br/campus/reitoria/noticias/ifap-oferta-150-vagas-para-curso-de-pos-graduacao-em-governanca-projetos-e-planejamento/",
    "https://portal.ifap.edu.br/cursos/tecnicos/tecnico-subsequente/administracao-ead/",
    "https://portal.ifap.edu.br/processos-seletivos/buscar/",
-   "https://ifap.edu.br/institucional/pro-reitorias/pro-reitoria-de-pesquisa-pos-graduacao-e-inovacao/editais/2026/68945-000/"
+   "https://ifap.edu.br/institucional/pro-reitorias/pro-reitoria-de-pesquisa-pos-graduacao-e-inovacao/editais/2026/68945-000/",
+   "https://portal.ifap.edu.br/cursos/pos-graduacao/especializacao/educacao-a-distancia-na-educacao-profissional-e-tecnologica/"
   ],
   "falhas": {}
  },
@@ -462,7 +451,8 @@
    "https://proex.unifei.edu.br/editais/empreendedorismo-e-inovacao/",
    "https://proex.unifei.edu.br/editais/extensao-tecnologica-e-empresarial/",
    "https://prgp.unifei.edu.br/concursos-e-processos-seletivos/",
-   "https://dri.unifei.edu.br/dri/editais/"
+   "https://dri.unifei.edu.br/dri/editais/",
+   "https://unifei.edu.br/unifei-promove-ead-em-pauta-em-celebracao-ao-dia-nacional-da-educacao-a-distancia-e-aos-20-anos-da-uab/"
   ],
   "falhas": {}
  },
@@ -486,7 +476,8 @@
    "https://wp.ufpel.edu.br/cpted/editais/edital-ehd-01-2026-coordenadoria-de-curso/",
    "https://wp.ufpel.edu.br/nuped",
    "https://wp.ufpel.edu.br/cra/uab/",
-   "https://wp.ufpel.edu.br/cpted/editais/edital-pgceb-04-2026-mediador-pedagogico-a-distancia/"
+   "https://wp.ufpel.edu.br/cpted/editais/edital-pgceb-04-2026-mediador-pedagogico-a-distancia/",
+   "https://wp.ufpel.edu.br/cpted/noticias/prorrogacao-do-prazo-de-validade-do-edital-para-professor-formador-da-especializacao-em-artes-ead/"
   ],
   "falhas": {}
  },
@@ -509,7 +500,11 @@
   "falhas": {}
  },
  "IF Baiano": {
-  "paginas": [],
+  "paginas": [
+   "https://ifbaiano.edu.br/portal/if-baiano-abre-inscricoes-para-cursos-tecnicos-ead-do-campus-ribeira-do-pombal/",
+   "https://ifbaiano.edu.br/portal/concursos/",
+   "https://ingresso.ifbaiano.edu.br/"
+  ],
   "falhas": {}
  },
  "IFAL": {
@@ -585,7 +580,8 @@
    "https://portal.ifce.edu.br/campus/reitoria/trabalhe-no-ifce/selecao-de-professor-regente-em-educacao-a-distancia/",
    "https://portal.ifce.edu.br/campus/maranguape/servidores/selecao-para-coordenador-do-curso-de-tecnologia-em-inteligencia-artificial-para-a-universidade-aberta-do-brasil-no-ifce/",
    "https://portal.ifce.edu.br/institucional/ead/",
-   "https://portal.ifce.edu.br/campus/reitoria/estude-no-ifce/praticas-pedagogicas-inclusivas/"
+   "https://portal.ifce.edu.br/campus/reitoria/estude-no-ifce/praticas-pedagogicas-inclusivas/",
+   "https://portal.ifce.edu.br/processos-seletivos/baturite-selecao-de-orientador-para-tcc/"
   ],
   "falhas": {}
  },
@@ -714,7 +710,8 @@
    "https://portal.ifto.edu.br/cread/editais",
    "https://portal.ifto.edu.br/noticias/ifto-oferta-26-vagas-para-professores-formadores-bolsistas-em-cursos-tecnicos-ead200b",
    "https://portal.ifto.edu.br/noticias/ifto-abre-selecao-de-professores-formadores-para-atuar-em-curso-tecnico-de-mineracao",
-   "https://portal.ifto.edu.br/uab/editais"
+   "https://portal.ifto.edu.br/uab/editais",
+   "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead"
   ],
   "falhas": {}
  },
@@ -731,9 +728,7 @@
    "https://editais.ifsul.edu.br/index.php?c=categoria&a=listar&id=1894",
    "https://editais.ifsul.edu.br/index.php?c=categoria&a=listar&id=2736"
   ],
-  "falhas": {
-   "https://www.ifsul.edu.br/programas-institucionais/uab": 1
-  }
+  "falhas": {}
  },
  "CEFET-MG": {
   "paginas": [],
@@ -795,7 +790,16 @@
    "https://selecao1.uea.edu.br/?dest=info&selecao=17886",
    "https://selecao1.uea.edu.br/?dest=info&selecao=17866"
   ],
-  "falhas": {}
+  "falhas": {
+   "https://selecao1.uea.edu.br/?area=10&dest=lista": 1,
+   "https://selecao1.uea.edu.br/": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17307": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17046": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17026": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=16826": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17886": 1,
+   "https://selecao1.uea.edu.br/?dest=info&selecao=17866": 1
+  }
  },
  "UERR": {
   "paginas": [],
@@ -893,7 +897,9 @@
    "https://www.ifrr.edu.br/eventos/semana-de-graduacao-dos-cursos-de-licenciatura-ead/",
    "https://www.ifrr.edu.br/programas/uab/",
    "https://www.ifrr.edu.br/noticias/curso-de-gestao-publica-em-ead-do-ifrr-conquista-nota-4-em-avaliacao-do-inep/",
-   "https://sgc.ifrr.edu.br/edital/visualizar/533/"
+   "https://sgc.ifrr.edu.br/edital/visualizar/533/",
+   "https://sgc.ifrr.edu.br/edital/visualizar/532/",
+   "https://sgc.ifrr.edu.br/edital/visualizar/514/"
   ],
   "falhas": {}
  },
@@ -1012,14 +1018,14 @@
    "https://www.uemg.br/publicacoes/24809-contratacao-temp-de-professores-47-2026-diamantina-lista-de-inscritos"
   ],
   "falhas": {
-   "https://www.uemg.br/publicacoes": 1,
-   "https://www.uemg.br/extensao/editais-paex": 1,
-   "https://www.uemg.br/gestao": 1,
-   "https://www.uemg.br/gestao/recrutamento-e-selecao/pss": 1,
-   "https://www.uemg.br/gestao/recrutamento-e-selecao/concursos": 1,
-   "https://www.uemg.br/publicacoes/24776-edital-uemg-ibirite-n-07-2026-rep-docentes-da-camara-dep-do-dep-de-letras-e-linguistica-apuracao-e-resultado-preliminar": 1,
-   "https://www.uemg.br/publicacoes/24774-edital-uab-uemg-53-2026-prof-regente-externo-tec-em-gestao-sust-do-turismo-carangola-retificacao-01": 1,
-   "https://www.uemg.br/graduacao/ead": 1
+   "https://www.uemg.br/publicacoes": 2,
+   "https://www.uemg.br/extensao/editais-paex": 2,
+   "https://www.uemg.br/gestao": 2,
+   "https://www.uemg.br/gestao/recrutamento-e-selecao/pss": 2,
+   "https://www.uemg.br/gestao/recrutamento-e-selecao/concursos": 2,
+   "https://www.uemg.br/publicacoes/24776-edital-uemg-ibirite-n-07-2026-rep-docentes-da-camara-dep-do-dep-de-letras-e-linguistica-apuracao-e-resultado-preliminar": 2,
+   "https://www.uemg.br/publicacoes/24774-edital-uab-uemg-53-2026-prof-regente-externo-tec-em-gestao-sust-do-turismo-carangola-retificacao-01": 2,
+   "https://www.uemg.br/graduacao/ead": 2
   }
  },
  "UENF": {
@@ -1057,7 +1063,14 @@
   "falhas": {}
  },
  "UEL": {
-  "paginas": [],
+  "paginas": [
+   "https://sites.uel.br/nead/editais/",
+   "https://sites.uel.br/nead/editais-por-curso/",
+   "https://sites.uel.br/nead/editais-anos-anteriores/",
+   "http://portal.uel.br/oportunidades/",
+   "https://sites.uel.br/nead/",
+   "https://operobal.uel.br/ultimas/2026/12/09/mostra-pesquisas-cientificas-alunos-das-especializacoes-ead-da-uel/"
+  ],
   "falhas": {}
  },
  "UNCISAL": {
@@ -1117,7 +1130,10 @@
    "https://uespi.br/resultado-final-da-selecao-para-o-programa-inclusao-social-em-enfermagem-campus-torquato-neto-edital-no-106-2026/",
    "https://uespi.br/cronograma-de-entrevistas-para-estagio-em-letras-libras-no-departamento-de-linguas-edital-prex-daec-see-no-96-2026/",
    "https://uespi.br/termo-aditivo-no-01-selecao-de-estagio-em-jornalismo-na-ascom-edital-prex-daec-see-no-94-2026/",
-   "https://uespi.br/resultado-final-da-analise-de-pre-projetos-literatura-e-cultura-edital-ppgl-prop-uespi-no-028-2026/"
+   "https://uespi.br/resultado-final-da-analise-de-pre-projetos-literatura-e-cultura-edital-ppgl-prop-uespi-no-028-2026/",
+   "https://uespi.br/homologacao-das-inscricoes-da-selecao-de-estagio-em-direito-na-comissao-permanente-de-licitacao-em-teresina-edital-prex-daec-see-no-89-2026/",
+   "https://uespi.br/retificacao-do-cronograma-para-preenchimento-de-vagas-remanescentes-edital-uespi-tech-iii-no-014-2026/",
+   "https://uespi.br/cronograma-de-entrevistas-da-selecao-de-estagio-em-pedagogia-na-brinquedoteca-do-cceca-em-teresina-edital-prex-daec-see-no-86-2026/"
   ],
   "falhas": {}
  },
@@ -1135,9 +1151,13 @@
    "https://www.uem.br/estudantes/oportunidades-de-formacao",
    "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=261",
    "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=264",
-   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=263"
+   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=263",
+   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=266",
+   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=265"
   ],
-  "falhas": {}
+  "falhas": {
+   "https://cpr.uem.br/international/index.php/br/ensino/ensino-a-distancia": 1
+  }
  },
  "UERJ": {
   "paginas": [],
@@ -1271,8 +1291,6 @@
    "https://fiocruz.br/chamada-publica-para-apoio-acoes-emergenciais-junto-populacoes-vulneraveis-2021",
    "https://fiocruz.br/chamada-publica-do-plano-integrado-de-saude-nas-favelas-do-rio-de-janeiro"
   ],
-  "falhas": {
-   "https://fiocruz.br/editais-com-versoes-acessiveis": 1
-  }
+  "falhas": {}
  }
 }

@@ -1,11 +1,11 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-10",
  "tipo": "automática",
  "instituicoes_na_base": 167,
  "instituicoes_percorridas": 167,
  "instituicoes_lidas": 132,
- "com_pagina_ead_localizada": 82,
- "paginas_lidas": 595,
+ "com_pagina_ead_localizada": 84,
+ "paginas_lidas": 607,
  "inacessiveis": [
   {
    "sigla": "CPII",
@@ -112,6 +112,24 @@
    ]
   },
   {
+   "sigla": "UEA",
+   "uf": "AM",
+   "erros": [
+    {
+     "url": "https://selecao1.uea.edu.br/?area=10&dest=lista",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://selecao1.uea.edu.br/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://selecao1.uea.edu.br/?dest=info&selecao=17307",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
    "sigla": "UEAP",
    "uf": "AP",
    "erros": [
@@ -160,6 +178,26 @@
    ]
   },
   {
+   "sigla": "UERJ",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.uerj.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UFBA",
+   "uf": "BA",
+   "erros": [
+    {
+     "url": "https://www.ufba.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
    "sigla": "UFCG",
    "uf": "PB",
    "erros": [
@@ -176,16 +214,6 @@
     {
      "url": "https://ufdpar.edu.br/",
      "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
-   "sigla": "UFJF",
-   "uf": "MG",
-   "erros": [
-    {
-     "url": "https://www2.ufjf.br/",
-     "erro": "ReadTimeout"
     }
    ]
   },
@@ -250,24 +278,6 @@
    ]
   },
   {
-   "sigla": "UFRB",
-   "uf": "BA",
-   "erros": [
-    {
-     "url": "https://www2.ufrb.edu.br/ead/",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://www2.ufrb.edu.br/ead/editais?view=connection",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://www2.ufrb.edu.br/ead/noticias/532-ufrb-abre-selecao-para-vagas-remanescentes-da-especializacao-em-educacao-cultura-e-diversidade-na-modalidade-ead",
-     "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
    "sigla": "UFRGS",
    "uf": "RS",
    "erros": [
@@ -278,16 +288,6 @@
     {
      "url": "https://www.ufrgs.br/",
      "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "UFTM",
-   "uf": "MG",
-   "erros": [
-    {
-     "url": "https://www.uftm.edu.br/",
-     "erro": "HTTP 400"
     }
    ]
   },
@@ -395,7 +395,6 @@
   "FAMEMA",
   "FAMERP",
   "FURB",
-  "IF Baiano",
   "IF Sudeste MG",
   "IFAM",
   "IFB",
@@ -407,17 +406,15 @@
   "IFRS",
   "IFSULDEMINAS",
   "IFTM",
-  "UEL",
   "UEMASUL",
   "UENF",
-  "UERJ",
   "UERR",
   "UFAM",
   "UFAPE",
-  "UFBA",
   "UFC",
   "UFCAT",
   "UFJ",
+  "UFJF",
   "UFLA",
   "UFOPA",
   "UFRJ",
@@ -428,6 +425,7 @@
   "UFSB",
   "UFSJ",
   "UFT",
+  "UFTM",
   "UNESPAR",
   "UNICAMP",
   "UNICERRADO",
@@ -455,7 +453,7 @@
   },
   {
    "nome": "LinkedIn Jobs",
-   "erro": null,
+   "erro": "HTTP 429",
    "achados": 0
   },
   {
@@ -471,17 +469,17 @@
   {
    "nome": "PEBSP: tutor EaD",
    "erro": null,
-   "achados": 7
+   "achados": 5
   },
   {
    "nome": "PEBSP: especializações",
    "erro": null,
-   "achados": 7
+   "achados": 1
   },
   {
    "nome": "PEBSP: mestrados",
    "erro": null,
-   "achados": 4
+   "achados": 1
   },
   {
    "nome": "Folha Dirigida / Qconcursos",
@@ -501,12 +499,12 @@
   {
    "nome": "Conecta Professores",
    "erro": null,
-   "achados": 2
+   "achados": 1
   },
   {
    "nome": "InfoEducação",
    "erro": null,
-   "achados": 1
+   "achados": 0
   },
   {
    "nome": "Oportunidades MA",
@@ -514,14 +512,14 @@
    "achados": 0
   }
  ],
- "candidatos": 587,
- "candidatos_novos": 102,
+ "candidatos": 619,
+ "candidatos_novos": 127,
  "ampliacao": {
   "instituicoes_novas": [],
   "sem_site_localizado": [],
   "instituicoes_descobertas_total": 0,
-  "paginas_novas_aprendidas": 35,
-  "paginas_conhecidas_total": 497
+  "paginas_novas_aprendidas": 22,
+  "paginas_conhecidas_total": 516
  },
  "listas_mestras": {
   "abruem": {
@@ -749,10 +747,7 @@
    "https://www.sead.ufscar.br/pt-br/news/ufscar-abre-novo-processo-seletivo-para-o-curso-de-aperfeicoamento-em-formacao-para-docencia-e-gestao-para-a-educacao-das-relacoes-etnico-raciais-e-quilombolas",
    "https://www.sead.ufscar.br/pt-br/news/ufscar-abre-novo-processo-seletivo-para-a-vaga-de-professor-formador-no-curso-de-graduacao-em-pedagogia-1"
   ],
-  "UNIFESP": [
-   "https://site.unifesp.br/uab/",
-   "https://site.unifesp.br/uab/editais"
-  ],
+  "UNIFESP": [],
   "UFRPE": [
    "https://www.ead.ufrpe.br/",
    "https://www.ead.ufrpe.br/pt-br",
@@ -831,7 +826,8 @@
    "https://portal.ifap.edu.br/campus/reitoria/noticias/ifap-oferta-150-vagas-para-curso-de-pos-graduacao-em-governanca-projetos-e-planejamento/",
    "https://portal.ifap.edu.br/cursos/tecnicos/tecnico-subsequente/administracao-ead/",
    "https://portal.ifap.edu.br/processos-seletivos/buscar/",
-   "https://ifap.edu.br/institucional/pro-reitorias/pro-reitoria-de-pesquisa-pos-graduacao-e-inovacao/editais/2026/68945-000/"
+   "https://ifap.edu.br/institucional/pro-reitorias/pro-reitoria-de-pesquisa-pos-graduacao-e-inovacao/editais/2026/68945-000/",
+   "https://portal.ifap.edu.br/cursos/pos-graduacao/especializacao/educacao-a-distancia-na-educacao-profissional-e-tecnologica/"
   ],
   "UNIFEI": [
    "https://unifei.edu.br/evento/ead-em-pauta-2026/",
@@ -840,7 +836,8 @@
    "https://proex.unifei.edu.br/editais/empreendedorismo-e-inovacao/",
    "https://proex.unifei.edu.br/editais/extensao-tecnologica-e-empresarial/",
    "https://prgp.unifei.edu.br/concursos-e-processos-seletivos/",
-   "https://dri.unifei.edu.br/dri/editais/"
+   "https://dri.unifei.edu.br/dri/editais/",
+   "https://unifei.edu.br/unifei-promove-ead-em-pauta-em-celebracao-ao-dia-nacional-da-educacao-a-distancia-e-aos-20-anos-da-uab/"
   ],
   "UFCSPA": [
    "https://ufcspa.edu.br/estude-na-ufcspa/educacao-a-distancia",
@@ -871,7 +868,11 @@
    "https://sites.unipampa.edu.br/ead/2026/11/26/retificacao-do-edital-novo-prazo-para-submissao-de-textos/",
    "https://unipampa.edu.br/portal/participe-do-e-book-vozes-da-ead-inscricoes-prorrogadas-ate-7-de-dezembro"
   ],
-  "IF Baiano": [],
+  "IF Baiano": [
+   "https://ifbaiano.edu.br/portal/if-baiano-abre-inscricoes-para-cursos-tecnicos-ead-do-campus-ribeira-do-pombal/",
+   "https://ifbaiano.edu.br/portal/concursos/",
+   "https://ingresso.ifbaiano.edu.br/"
+  ],
   "IFAL": [
    "https://www2.ifal.edu.br/campus/ead/noticias/ifal-tem-resultado-consolidado-de-selecao-de-professor-regente-para-cursos-uab",
    "https://www2.ifal.edu.br/campus/ead/editais"
@@ -986,7 +987,8 @@
    "https://portal.ifto.edu.br/cread/editais",
    "https://portal.ifto.edu.br/noticias/ifto-oferta-26-vagas-para-professores-formadores-bolsistas-em-cursos-tecnicos-ead200b",
    "https://portal.ifto.edu.br/noticias/ifto-abre-selecao-de-professores-formadores-para-atuar-em-curso-tecnico-de-mineracao",
-   "https://portal.ifto.edu.br/uab/editais"
+   "https://portal.ifto.edu.br/uab/editais",
+   "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead"
   ],
   "IFSul": [
    "https://www.ifsul.edu.br/programas-institucionais/uab",
@@ -1176,7 +1178,14 @@
   ],
   "UNITAU": [],
   "FAMERP": [],
-  "UEL": [],
+  "UEL": [
+   "https://sites.uel.br/nead/editais/",
+   "https://sites.uel.br/nead/editais-por-curso/",
+   "https://sites.uel.br/nead/editais-anos-anteriores/",
+   "http://portal.uel.br/oportunidades/",
+   "https://sites.uel.br/nead/",
+   "https://operobal.uel.br/ultimas/2026/12/09/mostra-pesquisas-cientificas-alunos-das-especializacoes-ead-da-uel/"
+  ],
   "UNCISAL": [],
   "USCS": [
    "https://uscs.edu.br/cursos-ead/"
