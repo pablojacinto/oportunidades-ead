@@ -1,4 +1,4 @@
-"""Lista inicial de fontes. O robô semanal (scripts/radar.py) cruza esta lista
+"""Lista inicial de fontes. O robô quinzenal (scripts/radar.py) cruza esta lista
 com as listas-mestras (ABRUEM e CAPES/UAB) e registra o que faltar.
 Formato de cada linha: sigla | nome | UF | domínio | página EaD conhecida (opcional)
 """
@@ -193,7 +193,7 @@ ALIASES = {"CEFET/RJ": ["CEFET-RJ"], "UFPI": ["FUFPI"], "IFF": ["IF FLUMINENSE"]
 LISTAS = [
     {"nome": "Cadastro e-MEC", "url": "https://emec.mec.gov.br/", "uso": "Diretório oficial de instituições e cursos credenciados. Sem interface de dados aberta estável: conferência manual."},
     {"nome": "Dados UAB (CAPES)", "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/dados-uab", "uso": "Relação de instituições e polos do Sistema UAB."},
-    {"nome": "Dados abertos CAPES: Programa UAB 2023 a 2025", "url": "https://dadosabertos.capes.gov.br/dataset/2023-a-2025-programa-universidade-aberta-do-brasil-uab", "uso": "Conjunto de dados lido automaticamente pelo robô semanal."},
+    {"nome": "Dados abertos CAPES: Programa UAB 2023 a 2025", "url": "https://dadosabertos.capes.gov.br/dataset/2023-a-2025-programa-universidade-aberta-do-brasil-uab", "uso": "Conjunto de dados lido automaticamente pelo robô quinzenal."},
     {"nome": "ABRUEM: afiliadas", "url": "https://abruem.org.br/afiliadas/", "uso": "Lista vigente de universidades estaduais e municipais; o robô compara com a base a cada rodada."},
 ]
 

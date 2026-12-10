@@ -1,4 +1,4 @@
-"""Robô semanal do Orienta EAD.
+"""Robô quinzenal do Orienta EAD (dias 1 e 15 de cada mês).
 
 Percorre, uma a uma, as instituições de data/fontes.json: abre a página
 inicial, localiza o núcleo de EaD/UAB (NEaD, CEAD, SEaD, DEAD, CREAD, CEFOR,
@@ -27,7 +27,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 TZ = dt.timezone(dt.timedelta(hours=-3))
 HOJE = dt.datetime.now(TZ).date().isoformat()
-UA = "OrientaEAD-radar/1.0 (+https://pablojacinto.github.io/oportunidades-ead/; leitura semanal de editais públicos)"
+UA = "OrientaEAD-radar/1.0 (+https://pablojacinto.github.io/oportunidades-ead/; leitura quinzenal de editais públicos)"
 S = requests.Session()
 S.headers.update({"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9"})
 

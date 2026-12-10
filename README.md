@@ -16,7 +16,7 @@ Site: https://pablojacinto.github.io/oportunidades-ead/
 | `data/radar.json` | Achados automáticos ainda não conferidos. |
 | `data/rodadas.json`, `data/rodada_atual.json` | Registro de cada rodada: instituições lidas, inacessíveis, lacunas, cruzamento com ABRUEM, CAPES/UAB e e-MEC. |
 
-A rotina `.github/workflows/radar-semanal.yml` roda toda segunda-feira às 8h (America/Sao_Paulo) e executa `scripts/radar.py`, que percorre cada instituição, procura o núcleo de EaD/UAB e as páginas de editais, lê os portais de descoberta e as listas-mestras e grava o resultado em `data/`. Também pode ser disparada manualmente na aba *Actions*.
+A rotina `.github/workflows/radar-semanal.yml` roda a cada quinze dias, nos dias 1 e 15 de cada mês, às 8h (America/Sao_Paulo) e executa `scripts/radar.py`, que percorre cada instituição, procura o núcleo de EaD/UAB e as páginas de editais, lê os portais de descoberta e as listas-mestras e grava o resultado em `data/`. Também pode ser disparada manualmente na aba *Actions*.
 
 A situação de cada seleção (inscrições abertas, prazo a confirmar, encerrada) é calculada no navegador pela data do dia.
 

@@ -10,6 +10,7 @@
   const fmtLongo = iso => { if (!iso) return ''; const [y,m,d] = iso.split('-'); return `${+d} ${MESES[+m-1]} ${y}`; };
   const dias = iso => Math.round((Date.parse(iso + 'T12:00:00') - Date.parse(HOJE + 'T12:00:00')) / 864e5);
   const NV = 'não verificado nesta rodada';
+  const proxRodada = () => { const [y,m,d] = HOJE.split('-').map(Number); const p = n => String(n).padStart(2,'0'); if (d < 15) return `${y}-${p(m)}-15`; return m === 12 ? `${y+1}-01-01` : `${y}-${p(m+1)}-01`; };
   const vagasTxt = v => { if (!v) return ''; if (/vaga/i.test(v)) return v; const m = v.match(/^([\d.]+)(.*)$/); return m ? `${m[1]} vagas${m[2]}` : v; };
   const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -53,7 +54,7 @@
     const conf = D.meta.ultima_conferencia_manual, auto = D.meta.ultima_rodada_automatica;
     D.ultima = [conf, auto].filter(Boolean).sort().pop();
     $('#issue-date').innerHTML = `<b>Atualizado em ${fmtLongo(D.ultima) || '—'}</b>. Conferência dos editais: ${fmtLongo(conf) || '—'}; varredura automática: ${auto ? fmtLongo(auto) : 'primeira rodada pendente'}`;
-    $('#foot-date').textContent = `Última atualização dos dados: ${fmtLongo(D.ultima)}${D.meta.ultima_atualizacao && D.meta.ultima_atualizacao.startsWith(D.ultima) ? ', às ' + D.meta.ultima_atualizacao.slice(11) : ''}. Próxima varredura automática: segunda-feira, 8h (horário de Brasília).`;
+    $('#foot-date').textContent = `Última atualização dos dados: ${fmtLongo(D.ultima)}${D.meta.ultima_atualizacao && D.meta.ultima_atualizacao.startsWith(D.ultima) ? ', às ' + D.meta.ultima_atualizacao.slice(11) : ''}. Próxima varredura automática: ${fmtLongo(proxRodada())}, a partir das 8h (horário de Brasília). Atualização quinzenal, nos dias 1 e 15 de cada mês.`;
   }
 
   /* ---------- filtros ---------- */
@@ -225,7 +226,7 @@
   function vistaRadar(publico, sub) {
     const rad = D.radar;
     const head = `<section class="radar" aria-labelledby="rh"><h2 id="rh">Achados do robô, ainda não conferidos</h2>`;
-    if (!rad) return head + `<p class="d">A varredura automática percorre os sites das instituições e os portais de divulgação toda segunda-feira, às 8h (horário de Brasília). A primeira rodada ainda não rodou; os achados aparecerão aqui, separados dos registros conferidos.</p></section>`;
+    if (!rad) return head + `<p class="d">A varredura automática percorre os sites das instituições e os portais de divulgação a cada quinze dias (dias 1 e 15 de cada mês, às 8h, horário de Brasília). A primeira rodada ainda não rodou; os achados aparecerão aqui, separados dos registros conferidos.</p></section>`;
     const okCat = c => publico === 'docente' ? (!sub || c.categoria === sub) : c.categoria === (sub || 'especializacao');
     const lst = rad.candidatos.filter(c => c.publico === publico && okCat(c) && (!F.uf || c.uf === F.uf || !c.uf));
     const inst = lst.filter(c => c.origem === 'instituicao').slice(0, 25), port = lst.filter(c => c.origem !== 'instituicao').slice(0, 15);
@@ -268,7 +269,7 @@
       <li>CAPES/UAB: ${lm?.capes_uab?.ok ? `${lm.capes_uab.ies_na_lista} instituições nos dados abertos; ${lm.capes_uab.ausentes_na_base.length} siglas sem correspondência direta na base` : 'dados abertos não puderam ser lidos (' + esc(lm?.capes_uab?.erro || '') + ')'}.</li>
       <li>e-MEC: ${esc(lm?.emec?.erro || '')}.</li>
       <li>Portais de divulgação com erro: ${rod.portais.filter(p => p.erro).map(p => esc(p.nome)).join(', ') || 'nenhum'}.</li></ul>`
-      : `<p>A base inicial foi montada em ${fmt(D.meta.ultima_conferencia_manual)} por buscas na web, em sites oficiais e portais de divulgação. Nessa rodada os sites institucionais não foram percorridos um a um, e as listas da ABRUEM, da CAPES/UAB e do e-MEC ainda não foram cruzadas com a base. Essas tarefas cabem ao robô semanal, cuja primeira rodada vai preencher esta seção. A cobertura nacional, portanto, ainda não está completa.</p>`;
+      : `<p>A base inicial foi montada em ${fmt(D.meta.ultima_conferencia_manual)} por buscas na web, em sites oficiais e portais de divulgação. Nessa rodada os sites institucionais não foram percorridos um a um, e as listas da ABRUEM, da CAPES/UAB e do e-MEC ainda não foram cruzadas com a base. Essas tarefas cabem ao robô quinzenal, cuja primeira rodada vai preencher esta seção. A cobertura nacional, portanto, ainda não está completa.</p>`;
     $('#conteudo').innerHTML = `<div class="page">
       <div class="page-head"><div><h1>Fontes consultadas</h1><p>Diretórios institucionais e listas-mestras não são editais: servem para saber onde procurar. Os portais de divulgação ajudam a descobrir chamadas, mas a confirmação é sempre feita no edital ou na página oficial da instituição.</p></div><img src="assets/img/docencia.svg" alt="Ilustração: mesa de orientação com laptop, pilha de trabalhos e antena de polo EaD"></div>
       <h2>Listas-mestras nacionais</h2><ul>${f.listas_mestras.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nome)}</a>: ${esc(l.uso)}</li>`).join('')}</ul>
@@ -289,14 +290,14 @@
     const hist = D.rodadas;
     $('#conteudo').innerHTML = `<div class="page">
       <div class="page-head"><div><h1>Como as seleções são encontradas e conferidas</h1><p>O site separa o que foi lido no edital oficial do que só foi visto em divulgação. Cada registro mostra a data da última verificação.</p></div><img src="assets/img/estudos.svg" alt="Ilustração: pilha de livros com capelo de formatura e tela de curso a distância"></div>
-      <h2>Rotina semanal</h2>
-      <ol><li>Toda segunda-feira, às 8h (horário de Brasília), uma rotina automática no GitHub Actions percorre as instituições da página Fontes, uma a uma, e os portais de divulgação.</li>
+      <h2>Rotina quinzenal</h2>
+      <ol><li>Nos dias 1 e 15 de cada mês, a partir das 8h (horário de Brasília), uma rotina automática no GitHub Actions percorre as instituições da página Fontes, uma a uma, e os portais de divulgação.</li>
       <li>Ela lê as listas da ABRUEM e os dados abertos da CAPES/UAB e aponta instituições que ainda não estão na base.</li>
       <li>Os links com termos como “orientador de TCC”, “professor formador”, “professor regente”, “conteudista”, “tutor”, “mediador pedagógico”, “bolsa UAB”, “edital UAB”, “especialização EaD” e “seleção de cursistas” vão para a seção de achados não conferidos.</li>
       <li>Na conferência, o edital e as retificações são lidos; prazos, vagas, bolsa e requisitos são copiados do documento, e o registro passa à lista principal.</li>
       <li>Seleções encerradas vão para o arquivo; nada é apagado.</li></ol>
       <h2>Como a busca se amplia sozinha</h2>
-      <p>Novas instituições e novas páginas surgem com o tempo. Por isso o robô não depende de uma lista fixa: a cada segunda-feira incorpora as IES que aparecem na ABRUEM ou nos dados da CAPES/UAB e faltam na base, os domínios de instituições citados como link oficial em matérias de divulgação, e as páginas de EaD e editais que encontra navegando em cada site. Essas páginas passam a ser visitadas diretamente nas rodadas seguintes. O que foi acrescentado em cada rodada aparece na página <a href="#/fontes">Fontes</a>.</p>
+      <p>Novas instituições e novas páginas surgem com o tempo. Por isso o robô não depende de uma lista fixa: a cada rodada quinzenal incorpora as IES que aparecem na ABRUEM ou nos dados da CAPES/UAB e faltam na base, os domínios de instituições citados como link oficial em matérias de divulgação, e as páginas de EaD e editais que encontra navegando em cada site. Essas páginas passam a ser visitadas diretamente nas rodadas seguintes. O que foi acrescentado em cada rodada aparece na página <a href="#/fontes">Fontes</a>.</p>
       <h2>Situações</h2>
       <ul><li><b>Inscrições abertas</b>: a data de início já passou (ou a fonte atestou a abertura) e a data final não.</li>
       <li><b>Prazo a confirmar</b>: as inscrições ainda não começaram (aparece “abre em”), ou o cronograma não foi conferido.</li>
