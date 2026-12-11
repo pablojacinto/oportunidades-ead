@@ -200,6 +200,7 @@ FIOCRUZ-CV|Campus Virtual Fiocruz|RJ|campusvirtual.fiocruz.br|
 # portais de seleção e faculdades/campi que publicam editais de EaD). Endereços confirmados em editais
 # publicados; o robô lê todas e descarta, depois de 3 falhas seguidas, as que deixarem de responder.
 UNIDADES = {
+    "CECIERJ": ["https://extensao.cecierj.edu.br/trabalhe-conosco/", "https://www.cecierj.edu.br/consorcio-cederj/trabalhe-conosco/diretoria-de-material-didatico/"],
     "UNIFAP": ["https://www2.unifap.br/ead/"],
     "UFAM": ["https://ced.ufam.edu.br/", "https://www.fic.ufam.edu.br/"],
     "UFPA": ["https://aedi.ufpa.br/", "https://nitae.ufpa.br/"],
@@ -211,14 +212,14 @@ UNIDADES = {
     "UFBA": ["https://sead.ufba.br/"],
     "UNILAB": ["https://unilab.edu.br/iead/", "https://iead.unilab.edu.br/"],
     "UFC": ["https://virtual.ufc.br/"],
-    "UFPE": ["https://www.ufpe.br/ead/editais", "https://www.ufpe.br/ead"],
-    "UFPB": ["https://www.sead.ufpb.br/sead/", "https://www.ccsa.ufpb.br/bap/", "https://www.cchla.ufpb.br/libras/"],
+    "UFPE": ["https://www.ufpe.br/ead/editais", "https://www.ufpe.br/ead", "https://ead.ufpe.br/"],
+    "UFPB": ["https://www.sead.ufpb.br/sead/", "https://cchsa.ufpb.br/", "https://www.ctdr.ufpb.br/sead/", "https://www.ccsa.ufpb.br/bap/", "https://www.cchla.ufpb.br/libras/"],
     "UNIVASF": ["https://portais.univasf.edu.br/sead", "https://ps.univasf.edu.br/"],
     "UFS": ["https://sitecesad.ufs.br/", "https://cesad.ufs.br/"],
     "UFG": ["https://ciar.ufg.br/"],
     "UFMT": ["https://setec.ufmt.br/uab/selecaobolsauab/", "https://setec.ufmt.br/"],
     "UFGD": ["https://portal.faead.ufgd.edu.br/"],
-    "UFMS": ["https://sead.ufms.br/"],
+    "UFMS": ["https://sead.ufms.br/", "https://agead.ufms.br/"],
     "UFJF": ["https://www.cead.ufjf.br/"],
     "UFOP": ["https://cead.ufop.br/"],
     "UFU": ["https://fagen.ufu.br/", "https://faces.ufu.br/"],
@@ -236,7 +237,7 @@ UNIDADES = {
     "UFPel": ["https://wp.ufpel.edu.br/egpuab/"],
     "IFAM": ["https://ead.ifam.edu.br/", "https://ead2.ifam.edu.br/"],
     "IFAL": ["https://www2.ifal.edu.br/o-ifal/ensino/editais"],
-    "IFPE": ["https://selecoes.ead.ifpe.edu.br/", "https://ead.ifpe.edu.br/"],
+    "IFPE": ["https://selecoes.ead.ifpe.edu.br/", "https://portal.ifpe.edu.br/ead/"],
     "IFG": ["https://selecao.ifg.edu.br/"],
     "IF Baiano": ["https://concurso.ifbaiano.edu.br/"],
     "IFES": ["https://cefor.ifes.edu.br/"],
@@ -253,6 +254,10 @@ UNIDADES = {
     "UNIOESTE": ["https://www.unioeste.br/portal/neaduni"],
     "UNIMONTES": ["https://www.cead.unimontes.br/"],
     "UEG": ["https://www.ueg.br/cear"],
+    "UEMS": ["https://ead4.uems.br/"],
+    "UNITINS": ["https://www.unitins.br/concursos/publico"],
+    "UESC": ["https://nead.uesc.br/", "https://uesc.br/selecao_ead/"],
+    "UESB": ["https://www.uesb.br/cead/", "https://www.uesb.br/editais/"],
 }
 
 # Siglas usadas pela CAPES/UAB ou pela ABRUEM que correspondem a instituições já na base

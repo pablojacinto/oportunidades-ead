@@ -342,6 +342,8 @@
    "unidades_ead": [
     "https://www.sead.ufpb.br/",
     "https://www.sead.ufpb.br/sead/",
+    "https://cchsa.ufpb.br/",
+    "https://www.ctdr.ufpb.br/sead/",
     "https://www.ccsa.ufpb.br/bap/",
     "https://www.cchla.ufpb.br/libras/"
    ]
@@ -366,7 +368,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ufpe.br/ead/editais",
-    "https://www.ufpe.br/ead"
+    "https://www.ufpe.br/ead",
+    "https://ead.ufpe.br/"
    ]
   },
   {
@@ -527,7 +530,8 @@
    "ead_url": "https://sead.ufms.br/",
    "aliases": [],
    "unidades_ead": [
-    "https://sead.ufms.br/"
+    "https://sead.ufms.br/",
+    "https://agead.ufms.br/"
    ]
   },
   {
@@ -1149,7 +1153,7 @@
    "aliases": [],
    "unidades_ead": [
     "https://selecoes.ead.ifpe.edu.br/",
-    "https://ead.ifpe.edu.br/"
+    "https://portal.ifpe.edu.br/ead/"
    ]
   },
   {
@@ -1420,9 +1424,11 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "TO",
    "url": "https://www.unitins.br/",
-   "ead_url": null,
+   "ead_url": "https://www.unitins.br/concursos/publico",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.unitins.br/concursos/publico"
+   ]
   },
   {
    "sigla": "UNIRG",
@@ -1618,9 +1624,12 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://www.uesb.br/",
-   "ead_url": null,
+   "ead_url": "https://www.uesb.br/cead/",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.uesb.br/cead/",
+    "https://www.uesb.br/editais/"
+   ]
   },
   {
    "sigla": "UESC",
@@ -1628,9 +1637,12 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "BA",
    "url": "https://www.uesc.br/",
-   "ead_url": null,
+   "ead_url": "https://nead.uesc.br/",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://nead.uesc.br/",
+    "https://uesc.br/selecao_ead/"
+   ]
   },
   {
    "sigla": "UEMG",
@@ -1685,7 +1697,9 @@
    "ead_url": "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/",
    "aliases": [],
    "unidades_ead": [
-    "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/"
+    "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/",
+    "https://extensao.cecierj.edu.br/trabalhe-conosco/",
+    "https://www.cecierj.edu.br/consorcio-cederj/trabalhe-conosco/diretoria-de-material-didatico/"
    ]
   },
   {
