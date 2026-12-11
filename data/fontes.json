@@ -959,9 +959,11 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "BA",
    "url": "https://portal.ifba.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://portal.ifba.edu.br/prpgi/editais",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://portal.ifba.edu.br/prpgi/editais"
+   ]
   },
   {
    "sigla": "IF Baiano",
@@ -974,7 +976,8 @@
     "IFBAIANO"
    ],
    "unidades_ead": [
-    "https://concurso.ifbaiano.edu.br/"
+    "https://concurso.ifbaiano.edu.br/",
+    "https://ifbaiano.edu.br/portal/concursos/"
    ]
   },
   {
@@ -995,9 +998,11 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "DF",
    "url": "https://www.ifb.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://www.ifb.edu.br/ead",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.ifb.edu.br/ead"
+   ]
   },
   {
    "sigla": "IFES",
@@ -1139,9 +1144,12 @@
    "categoria": "Instituto Federal, CEFET ou Colégio Pedro II",
    "uf": "PB",
    "url": "https://www.ifpb.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://www.ifpb.edu.br/ead/processos-seletivos/editais-uab",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.ifpb.edu.br/ead/processos-seletivos/editais-uab",
+    "https://www.ifpb.edu.br/ead"
+   ]
   },
   {
    "sigla": "IFPE",
@@ -1592,9 +1600,11 @@
    "categoria": "Universidade estadual ou municipal",
    "uf": "AL",
    "url": "https://www.uneal.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://www.uneal.edu.br/nead",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.uneal.edu.br/nead"
+   ]
   },
   {
    "sigla": "UNEB",
@@ -1829,7 +1839,8 @@
    "ead_url": "https://ead.unicentro.br/editais/",
    "aliases": [],
    "unidades_ead": [
-    "https://ead.unicentro.br/editais/"
+    "https://ead.unicentro.br/editais/",
+    "https://www3.unicentro.br/"
    ]
   },
   {
@@ -1974,9 +1985,11 @@
    "categoria": "Outra instituição pública da UAB",
    "uf": "RJ",
    "url": "https://www.gov.br/ibc/",
-   "ead_url": null,
+   "ead_url": "https://www.gov.br/ibc/pt-br/selecoes-e-concursos/processos-seletivos",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.gov.br/ibc/pt-br/selecoes-e-concursos/processos-seletivos"
+   ]
   },
   {
    "sigla": "INES",
