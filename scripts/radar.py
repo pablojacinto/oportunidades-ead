@@ -146,7 +146,13 @@ def sondar_unidades(inst: dict) -> list[str]:
         if err:
             return None
         final = r.url.rstrip("/")
-        if dominio_base(urlparse(final).hostname or "") != base or final == home:
+        pf = urlparse(final)
+        chave = lambda u: (urlparse(u).hostname or "").removeprefix("www.") + urlparse(u).path.rstrip("/")
+        if dominio_base(pf.hostname or "") != base or chave(final) == chave(home) or not pf.path.strip("/") and (pf.hostname or "").removeprefix("www.") == host.removeprefix("www."):
+            return None
+        segs = [x for x in pf.path.split("/") if x]
+        # descarta notícias, logins e páginas internas profundas que respondem no lugar de uma unidade
+        if re.search(r"/(19|20)\d\d/|login|credentials|noticia|news", final, re.I) or len(segs) > 3 or any(len(x) > 40 for x in segs):
             return None
         soup = BeautifulSoup(r.text[:200000], "html.parser")
         cab = " ".join(x.get_text(" ") for x in soup.find_all(["title", "h1", "h2"])[:8])
@@ -154,7 +160,7 @@ def sondar_unidades(inst: dict) -> list[str]:
             return r.url
         return None
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=2) as ex:
         achados = [x for x in ex.map(teste, alvos) if x]
     uniq = []
     for u in achados:
@@ -170,14 +176,10 @@ def varrer_instituicao(inst: dict) -> dict:
     fila = [(inst["url"], "inicial")]
     for u in reversed(inst.get("_conhecidas", [])[:8]):
         fila.insert(0, (u, "ead"))
-    if inst.get("_sondar"):
-        res["sondadas"] = sondar_unidades(inst)
-        for u in reversed(res["sondadas"]):
-            fila.insert(0, (u, "ead"))
     unidades = inst.get("unidades_ead") or ([inst["ead_url"]] if inst.get("ead_url") else [])
     for u in reversed(unidades):
         fila.insert(0, (u, "ead"))
-    limite = 18 + 4 * len(unidades) + 3 * len(res.get("sondadas", []))
+    limite = 18 + 4 * len(unidades)
     vistos, ead_pages, edit_pages = set(), 0, 0
     while fila and len(res["paginas_lidas"]) < min(limite, 45):
         url, tipo = fila.pop(0)
@@ -211,6 +213,21 @@ def varrer_instituicao(inst: dict) -> dict:
                 continue
             res["candidatos"].append({"titulo": texto, "url": href, "pagina": r.url,
                                       "publico": publico, "categoria": sub})
+    # sondagem de endereços típicos (no fim, com poucas conexões simultâneas)
+    if inst.get("_sondar") and res["paginas_lidas"]:
+        res["sondadas"] = sondar_unidades(inst)
+        for u in res["sondadas"][:4]:
+            if u in vistos:
+                continue
+            vistos.add(u)
+            r, err = get(u)
+            if err:
+                continue
+            res["paginas_lidas"].append(u); res["paginas_ead"].append(u)
+            for texto, href in links(r.text, r.url):
+                publico, sub = classificar(texto, href)
+                if publico and len(texto) >= 18 and RE_SELECAO.search(norm(texto)) and not antigo_demais(texto, href):
+                    res["candidatos"].append({"titulo": texto, "url": href, "pagina": r.url, "publico": publico, "categoria": sub})
     # remove duplicados
     uniq = {}
     for c in res["candidatos"]:

@@ -16,7 +16,6 @@
    "https://www.ppgcimes.propesp.ufpa.br/index.php/br/processos-seletivos/selecao-de-discente/selecao-atual"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://aedi.ufpa.br/"
   ]
@@ -29,14 +28,12 @@
    "https://www.fic.ufam.edu.br/ultimas-noticias/372-monitoria-na-fic-edital-abre-oportunidades-para-estudantes-em-2027-1.html"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFRR": {
   "paginas": [
    "https://ensino.nead.ufrr.br/",
    "https://ufrr.br/nead/",
-   "https://ufrr.br/nead/wp-login.php",
    "https://ufrr.br/nead",
    "https://ufrr.br/nead/o-que-e-a-uab/",
    "https://ufrr.br/nead/sobre-a-uab-na-ufrr/",
@@ -54,7 +51,6 @@
    "https://ufrr.br/nead/noticias/divulgada-a-classificacao-final-do-edital-no-10-2025/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufrr.br/nead/"
   ]
@@ -70,7 +66,6 @@
    "https://www.uft.edu.br/ead/equipe-multidisciplinar-ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.uft.edu.br/ead",
    "https://www.uft.edu.br/ead/"
@@ -87,28 +82,23 @@
    "https://oriximina.ufopa.edu.br/oriximina/academico/editais/externos-1/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFOB": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFBA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNILAB": {
   "paginas": [
    "https://unilab.edu.br/iead/",
    "https://virtual.unilab.edu.br/",
-   "https://unilab.edu.br/2013/02/01/cead-da-orientacoes-para-matriculas-de-aprovados-em-cursos-ead/",
    "https://unilab.edu.br/uab-em-numeros/",
-   "https://unilab.edu.br/2019/07/08/educacao-a-distancia-recebe-nota-4-em-avaliacao-do-mec/",
    "https://unilab.edu.br/iead/adm-publica-ead/",
    "https://unilab.edu.br/iead/cursos-iead/",
    "https://unilab.edu.br/especializacao-em-saude-da-familia/",
@@ -122,12 +112,9 @@
    "https://unilab.edu.br/editais-unilab/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://virtual.unilab.edu.br/",
-   "https://unilab.edu.br/2013/02/01/cead-da-orientacoes-para-matriculas-de-aprovados-em-cursos-ead/",
-   "https://unilab.edu.br/uab-em-numeros/",
-   "https://unilab.edu.br/2019/07/08/educacao-a-distancia-recebe-nota-4-em-avaliacao-do-mec/"
+   "https://unilab.edu.br/uab-em-numeros/"
   ]
  },
  "UFRA": {
@@ -135,7 +122,6 @@
    "https://nead.ufra.edu.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFC": {
@@ -145,7 +131,6 @@
    "https://virtual.ufc.br/index.php/noticias/6988/instituto-ufc-virtual-realiza-primeira-avaliacao-presencial-em-adequacao-ao-novo-marco-regulatorio-da-ead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://virtual.ufc.br/"
   ]
@@ -153,8 +138,6 @@
  "UFAL": {
   "paginas": [
    "https://ufal.br/ufal/ensino/educacao-a-distancia",
-   "https://noticias.ufal.br/servidor/noticias/2026/11/pesquisadores-da-cied-participam-de-evento-sobre-ead-em-florianopolis",
-   "https://noticias.ufal.br/servidor/noticias/2026/11/professores-da-ufal-participam-de-coletanea-sobre-os-20-anos-da-uab-no-brasil",
    "https://ufal.br/ufal/pesquisa-e-inovacao/boletins",
    "https://ufal.br/estudante/assistencia-estudantil/editais-1",
    "https://ufal.br/estudante/egressos/oportunidades",
@@ -169,7 +152,6 @@
    "https://ufal.br/ufal/ensino/educacao-a-distancia/noticias-ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufal.br/ufal/ensino/educacao-a-distancia"
   ]
@@ -177,7 +159,6 @@
  "UFSB": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFPB": {
@@ -204,7 +185,6 @@
    "https://www.sead.ufpb.br/sead/contents/menu/calendario"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.sead.ufpb.br/"
   ]
@@ -223,7 +203,6 @@
    "https://www.ufca.edu.br/cursos/graduacao/banco-de-dados/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFRB": {
@@ -240,7 +219,6 @@
    "https://www2.ufrb.edu.br/ead/mais-selecoes": 1,
    "https://ufrb.edu.br/ead": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://avaead.ufrb.edu.br/",
    "https://www2.ufrb.edu.br/ead/"
@@ -249,7 +227,6 @@
  "UFAPE": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFPI": {
@@ -269,7 +246,6 @@
    "https://ufpi.br/editais-cead/66972-edital-113-2025-processo-de-selecao-apoio-administrativo-do-cead-ufpi"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufpi.br/cead"
   ]
@@ -277,19 +253,16 @@
  "UNIR": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFNT": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFESSPA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIVASF": {
@@ -316,7 +289,6 @@
    "https://ps.univasf.edu.br/processo-seletivo/1638"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portais.univasf.edu.br/sead",
    "https://portais.univasf.edu.br/educacao-a-distancia"
@@ -331,7 +303,6 @@
    "https://ead.ufac.br/tv-niead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ufac.br/"
   ]
@@ -352,7 +323,6 @@
    "https://www2.unifap.br/ead/ps2025/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.unifap.br/dead-unifap-abre-inscricao-para-curso-de-especializacao-em-audiodescricao/",
    "https://www.unifap.br/uab-e-unifap-ofertam-especializacoes-para-professores-da-rede-publica/",
@@ -362,7 +332,6 @@
  "UFCAT": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFS": {
@@ -380,7 +349,6 @@
    "https://sitecesad.ufs.br/conteudo/80686-ufs-lanca-plataforma-que-usa-inteligencia-artificial-para-reunir-editais-de-fomento-a-pesquisa"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://sead.ufs.br/pagina/9158"
   ]
@@ -388,7 +356,6 @@
  "UFR": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFERSA": {
@@ -399,14 +366,9 @@
    "https://nead.ufersa.edu.br",
    "https://portal.nead.ufersa.edu.br/",
    "https://portal.nead.ufersa.edu.br/sysnead",
-   "http://nead.ufersa.edu.br",
-   "https://nead.ufersa.edu.br/2026/12/04/edital-013-2026-processo-seletivo-para-formacao-de-cadastro-de-reserva-de-bolsista-para-atuacao-como-coordenadora-de-polo-de-apoio-presencial-polo-serra-de-sao-bento/",
-   "https://nead.ufersa.edu.br/2026/10/23/edital-012-2026-equipe-multidisciplinar/",
-   "https://nead.ufersa.edu.br/2026/10/16/edital-011-2026-processo-seletivo-para-professores-regentes-dos-cursos-de-licenciatura-do-nead-ufersa-cadastro-de-reserva/",
-   "https://nead.ufersa.edu.br/2026/07/31/edital-010-2026-processo-seletivo-simplificado-complementar-de-alunos-para-ingresso-no-curso-de-especializacao-em-gestao-publica-na-modalidade-a-distancia-sistema-universidade-aberta-do-bra/"
+   "http://nead.ufersa.edu.br"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://nead.ufersa.edu.br/"
   ]
@@ -414,25 +376,21 @@
  "UFCG": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFJ": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFPE": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFDPar": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFG": {
@@ -448,7 +406,6 @@
    "https://ciar.ufg.br/n/159560-instituicoes-parceiras-apresentam-experiencias-com-ead-em-coloquio-na-ufg"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFES": {
@@ -466,7 +423,6 @@
    "https://sead.ufes.br/editais/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ufes.br/",
    "https://sead.ufes.br/",
@@ -479,12 +435,9 @@
    "https://uab.ufjf.br/",
    "https://www.cead.ufjf.br",
    "https://www.cead.ufjf.br/institucional/",
-   "https://www.cead.ufjf.br/editais/",
-   "https://www.cead.ufjf.br/2026/12/10/divulgado-resultado-final-da-primeira-etapa-e-parcial-da-segunda-etapa-da-selecao-de-bolsista-visando-composicao-da-equipe-multidisciplinar-do-cead/",
-   "https://www.cead.ufjf.br/2026/12/04/confira-aqui-o-resultado-da-primeira-etapa-do-edital-no-19-2026-para-atuar-na-equipe-multidisciplinar-do-centro-de-educacao-a-distancia-cead/"
+   "https://www.cead.ufjf.br/editais/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.cead.ufjf.br/",
    "https://uab.ufjf.br/"
@@ -510,11 +463,9 @@
    "https://fagen.ufu.br/editais/2026-09-oportunidade-de-estagio-garantia-e-servicos",
    "https://cead.ufu.br/institucional/universidade-aberta-do-brasil",
    "https://cead.ufu.br/institucional/equipe/coordenacao-uab",
-   "https://cead.ufu.br/insight/3%C2%BA-programa-insight-radioweb-cead",
-   "https://cead.ufu.br/cead-em-imagens/2025/05/cuidados-e-inclus%C3%A3o-de-pessoas-cegas-e-com-baixa-vis%C3%A3o"
+   "https://cead.ufu.br/insight/3%C2%BA-programa-insight-radioweb-cead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cead.ufu.br/",
    "https://ufu.br/ead",
@@ -527,7 +478,6 @@
    "https://ead.uftm.edu.br"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.uftm.edu.br/"
   ]
@@ -549,7 +499,6 @@
    "https://www.ufmg.br/comunicacao/noticias/formas-de-ingresso/provas-do-seriado-ufmg-serao-aplicadas-no-fim-de-semana-em-10-cidades-mineiras/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ufmg.br"
   ]
@@ -578,7 +527,6 @@
    "https://portalpadrao.ufma.br/dted/editais/edital-no17-2026-prorrogacao-da-validade-do-resultado-do-processo-seletivo-regido-pelo-edital-no-36-2023-especializacao-em-gestao-estrategica-de-pessoas-na-era-digital"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFMS": {
@@ -605,7 +553,6 @@
    "https://agead.ufms.br/edital-agead-no-114-de-22-de-maio-de-2026/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://agead.ufms.br/",
    "https://www.ufms.br/educacao-a-distancia-abre-oportunidades-para-professores-e-supervisor/"
@@ -631,7 +578,6 @@
    "https://unb.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://unb.br",
    "https://unb.br/educacao-a-distancia"
@@ -640,7 +586,6 @@
  "UFLA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFAL-MG": {
@@ -651,7 +596,6 @@
    "https://www.unifal-mg.edu.br/portal/noticias/editais_com_inscricoes_abertas/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.unifal-mg.edu.br/cead/"
   ]
@@ -663,7 +607,6 @@
    "https://portal.ufgd.edu.br/vestibular/letras-libras-ead-licenciatura/index",
    "https://portal.ufgd.edu.br/faculdade/ead/index",
    "https://selecao.ufgd.edu.br/",
-   "https://selecao-login.app.ufgd.edu.br/login",
    "https://portal.ufgd.edu.br/coordenadoria/centro-de-selecao/index",
    "https://portal.ufgd.edu.br/noticias/estao-abertas-as-inscricoes-de-propostas-para-bolsa-monitoria-de-cursos-presenciais-e-ead",
    "https://portal.faead.ufgd.edu.br/",
@@ -678,7 +621,6 @@
    "https://portal.faead.ufgd.edu.br/edital-de-convocacao-para-matricula-coesce-no-06-de-10-de-novembro-de-2026-ensino-de-portugues-como-segunda-lingua-para-surdos-indigenas-e-imigrantes/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFRRJ": {
@@ -690,7 +632,6 @@
    "https://cead.ufrrj.br/inscricoes-prorrogadas-para-cursos-de-extensao-em-educacao-especial-inclusiva/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cead.ufrrj.br/"
   ]
@@ -707,7 +648,6 @@
   "falhas": {
    "https://www.uff.br/polos-uff-na-educacao-a-distancia/": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.uff.br/01-02-2007/educacao-a-distancia-realiza-aula-inaugural-em-pirai/"
   ]
@@ -715,7 +655,6 @@
  "UFRN": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFMT": {
@@ -724,16 +663,13 @@
    "https://setec.ufmt.br/",
    "https://setec.ufmt.br",
    "https://setec.ufmt.br/uab/selecaobolsauab",
-   "https://setec.ufmt.br/uab/selecaobolsauab/login",
    "https://setec.ufmt.br/uab/selecaobolsauab/register",
    "https://setec.ufmt.br/uab/selecaobolsauab/edital/265",
    "https://setec.ufmt.br/uab/selecaobolsauab/edital/263",
    "https://setec.ufmt.br/uab/selecaobolsauab/edital/264",
-   "https://setec.ufmt.br/processos.php",
-   "https://setec.ufmt.br/uab/projetos/login"
+   "https://setec.ufmt.br/processos.php"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://setec.ufmt.br",
    "https://setec.ufmt.br/"
@@ -753,13 +689,11 @@
    "https://www.sead.ufscar.br/pt-br/processo-seletivo/processo-seletivo-2025"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFESP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFRPE": {
@@ -784,23 +718,17 @@
    "https://www.ead.ufrpe.br/pt-br/node/1096"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ufrpe.br/pt-br"
   ]
  },
  "UNILA": {
   "paginas": [
-   "https://ead.unila.edu.br/",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/reitoria/areas/departamento-de-ead",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/despublicadas/nead"
+   "https://ead.unila.edu.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
-   "https://ead.unila.edu.br/",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/reitoria/areas/departamento-de-ead",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/despublicadas/nead"
+   "https://ead.unila.edu.br/"
   ]
  },
  "UTFPR": {
@@ -820,7 +748,6 @@
    "http://ead.utfpr.edu.br/moodle3"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.utfpr.edu.br/moodle3/",
    "https://www.utfpr.edu.br/ead",
@@ -849,7 +776,6 @@
    "https://site.ufabc.edu.br/uab-2/editais-uab/iv-coloquio-uab"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFSC": {
@@ -859,17 +785,11 @@
    "https://uab.ufsc.br/orientacoes-gerais-para-novos-bolsistas-uab/",
    "https://uab.ufsc.br/blog/category/editais/",
    "https://uab.ufsc.br/editais/",
-   "https://uab.ufsc.br/blog/2026/11/25/edital-no-20-uab-propg-ufsc-2026-processo-seletivo-para-mediador-pedagogico/",
-   "https://uab.ufsc.br/blog/2026/11/18/edital-no-19-uab-propg-ufsc-2026-processo-seletivo-para-tutor-presencial-curso-de-letras-portugues/",
-   "https://uab.ufsc.br/polos-uab/",
-   "https://uab.ufsc.br/blog/2026/11/12/edital-no-18-uab-propg-ufsc-2026-processo-seletivo-para-professor-formador-curso-de-ciencias-biologicas/",
-   "https://uab.ufsc.br/blog/2026/11/11/edital-no-17-uab-propg-ufsc-2026-processo-seletivo-para-professor-formador-curso-de-historia/",
-   "https://uab.ufsc.br/blog/2026/11/06/edital-no-16-uab-propg-ufsc-2026-processo-seletivo-para-professor-formador-curso-de-filosofia/"
+   "https://uab.ufsc.br/polos-uab/"
   ],
   "falhas": {
    "http://www.sead.ufsc.br/educacao-a-distancia/": 2
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://uab.ufsc.br/"
   ]
@@ -893,7 +813,6 @@
    "https://ufpr.br/seadip/uab/polos/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufpr.br/seadip/",
    "https://ufpr.br/nead-amplia-quadro-de-colaboradores/",
@@ -904,7 +823,6 @@
  "UFRJ": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFFS": {
@@ -922,7 +840,6 @@
    "https://www.uffs.edu.br/uffs/administracao-publica/editais": 1,
    "https://www.uffs.edu.br/uffs/medicina-veterinaria/editais": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "FURG": {
@@ -940,7 +857,6 @@
    "https://sead.furg.br/editais/edital-n-38-2026-furg-sead-selecao-de-professor-regente-uab-capes-para-o-curso-de-especializacao-em-educacao-infantil-ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://sead.furg.br/",
    "https://www.furg.br/educacao-a-distancia"
@@ -970,7 +886,6 @@
    "https://cead.ufop.br/area-bolsistas/documentos-bolsistas"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cead.ufop.br/",
    "https://virtual.ufop.br/",
@@ -990,12 +905,9 @@
    "https://www.ufsm.br/pro-reitorias/prograd/cte/legislacao-ead",
    "https://www.ufsm.br/pro-reitorias/prograd/cte/documentos-uab/",
    "https://www.ufsm.br/pro-reitorias/prograd/cte/selecao-de-tutores/",
-   "https://www.ufsm.br/pro-reitorias/prograd/cte/busca/?q=&sites%5B%5D=358&area=editais&orderby=modified&order=DESC",
-   "https://www.ufsm.br/pro-reitorias/prograd/cte/2026/10/02/edital-fluxo-continuo",
-   "https://www.ufsm.br/pro-reitorias/prograd/cte/2020/12/04/informacoes-que-estudantes-ead-precisam-conhecer-sobre-o-nte"
+   "https://www.ufsm.br/pro-reitorias/prograd/cte/busca/?q=&sites%5B%5D=358&area=editais&orderby=modified&order=DESC"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ufsm.br/pro-reitorias/prograd/cte",
    "https://www.ufsm.br/educacao-a-distancia"
@@ -1008,7 +920,6 @@
    "https://ufsj.edu.br/vestibular/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufsj.edu.br/uab/"
   ]
@@ -1022,7 +933,6 @@
    "https://portal.ifap.edu.br/cursos/pos-graduacao/especializacao/educacao-a-distancia-na-educacao-profissional-e-tecnologica/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFEI": {
@@ -1041,7 +951,6 @@
    "https://unifei.edu.br/educacao-a-distancia-da-unifei-realiza-aula-inaugural-para-turmas-de-2009/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://uab.unifei.edu.br/",
    "https://unifei.edu.br/nead-comemora-dia-nacional-da-educacao-a-distancia-na-unifei/",
@@ -1063,7 +972,6 @@
    "https://ufcspa.edu.br/component/tags/tag/selecao": 1,
    "https://ufcspa.edu.br/component/tags/tag/edital": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia"
   ]
@@ -1091,7 +999,6 @@
    "https://wp.ufpel.edu.br/nuped": 1,
    "https://wp.ufpel.edu.br/cra/uab/": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIRIO": {
@@ -1100,11 +1007,9 @@
    "https://www.unirio.br/cead/editais",
    "https://www.unirio.br/cead/",
    "https://www.unirio.br/cead",
-   "https://www.unirio.br/cead/login",
    "https://www.unirio.br/cead/sitemap"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.unirio.br/cead"
   ]
@@ -1114,8 +1019,6 @@
    "https://sites.unipampa.edu.br/ead/",
    "https://unipampa.edu.br/portal/unipampa-recebe-textos-para-e-book-sobre-memorias-e-experiencias-na-educacao-distancia",
    "https://sites.unipampa.edu.br/ead/editais-e-chamadas-internas/",
-   "https://sites.unipampa.edu.br/ead/2026/09/30/%f0%9f%93%a2-aviso-de-edital-auxilio-financeiro-para-curricularizacao-da-extensao-ead/",
-   "https://sites.unipampa.edu.br/ead/2026/11/26/retificacao-do-edital-novo-prazo-para-submissao-de-textos/",
    "https://unipampa.edu.br/portal/participe-do-e-book-vozes-da-ead-inscricoes-prorrogadas-ate-7-de-dezembro",
    "https://sites.unipampa.edu.br/",
    "https://unipampa.edu.br/portal/",
@@ -1126,7 +1029,6 @@
    "https://sites.unipampa.edu.br/ead/mapadosite/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://sites.unipampa.edu.br/",
    "https://sites.unipampa.edu.br/ead/",
@@ -1146,7 +1048,6 @@
    "https://ifbaiano.edu.br/portal/ingresso-de-estudantes-2017/forma-subsequente-modalidade-educacao-a-distancia-ead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://diretorias.ifbaiano.edu.br/portal/ead/",
    "https://ifbaiano.edu.br/portal/ead-matriculas-abertas-para-o-tecnico-em-vendas/"
@@ -1164,7 +1065,6 @@
    "https://www2.ifal.edu.br/campus/ead/noticias/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www2.ifal.edu.br/campus/ead/"
   ]
@@ -1184,7 +1084,6 @@
    "https://cefor.ifes.edu.br/index.php/component/banners/click/95"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cefor.ifes.edu.br/"
   ]
@@ -1192,13 +1091,11 @@
  "IFMA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFB": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ifb.edu.br/ead",
    "https://www.ifb.edu.br/ead/"
@@ -1221,7 +1118,6 @@
    "https://www.cead.ufv.br/site/noticias/selecao-de-bolsista-uab-na-funcao-de-professoraregente-orientadora-de-trabalho-de-conclusao-de-curso-tcc-do-curso-de-especializacao-em-educacao-a-distancia-na-educacao-profissional-e-tecnolo/?page_id=157"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.cead.ufv.br/site/",
    "https://www.ufv.br/educacao-a-distancia/"
@@ -1230,13 +1126,11 @@
  "IFNMG": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFSULDEMINAS": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portal.ifsuldeminas.edu.br/ead",
    "https://portal.ifsuldeminas.edu.br/ead/"
@@ -1249,7 +1143,6 @@
   "falhas": {
    "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ifg.edu.br/ead",
    "https://www.ifg.edu.br/ead/",
@@ -1259,13 +1152,11 @@
  "IFTM": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IF Sudeste MG": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFMS": {
@@ -1278,7 +1169,6 @@
    "https://ead.ifms.edu.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ifms.edu.br/",
    "https://www.ifms.edu.br/cursos/ead"
@@ -1299,7 +1189,6 @@
    "https://portal.ifce.edu.br/campus/pecem/editais/especializacao-em-hidrogenio-verde/edital-n-42026-creadgabrreitoria-ifce/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portal.ifce.edu.br/"
   ]
@@ -1311,7 +1200,6 @@
   "falhas": {
    "https://ifsertaope.edu.br/ead/editais/": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ifsertaope.edu.br/ead/"
   ]
@@ -1332,7 +1220,6 @@
    "https://ps.ifgoiano.edu.br/edital/pesquisar/?pesquisa=ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ifgoiano.edu.br/"
   ]
@@ -1340,13 +1227,11 @@
  "IFPI": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFPR": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFPE": {
@@ -1369,7 +1254,6 @@
    "https://portal.ifpe.edu.br/noticias/ifpe-lanca-selecao-de-tutora-para-polos-da-uab-em-2026/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portal.ifpe.edu.br"
   ]
@@ -1389,7 +1273,6 @@
    "https://www.ifpb.edu.br/ead/noticias/noticias-gerais/vi-eead-teve-266-inscritos-em-atividades-presenciais-e-remotas"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ifpb.edu.br/ead/",
    "https://www.ifpb.edu.br/ead",
@@ -1408,7 +1291,6 @@
    "https://ead.ifrn.edu.br/edital-51-2026-dg-zl-re-ifrn"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ifrn.edu.br/"
   ]
@@ -1418,7 +1300,6 @@
    "https://ead.ifrs.edu.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFBA": {
@@ -1431,23 +1312,14 @@
    "https://portal.ifba.edu.br/ead/uab/noticias/uab-ifba-abre-selecao-para-cadastro-reserva-de-professores-as-regentes-e-orientadores-as-de-tcc-em-cursos-a-distancia",
    "https://portal.ifba.edu.br/ead/uab/selecao/estudantes/2026",
    "https://portal.ifba.edu.br/ead/uab/selecao/estudantes/2025",
-   "https://portal.ifba.edu.br/noticias/2026/ifba-vai-sediar-i-forum-baiano-de-educacao-digital-e-inovacao-na-educacao-a-distancia",
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/ead",
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/ead/",
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/institucional2/ead"
+   "https://portal.ifba.edu.br/noticias/2026/ifba-vai-sediar-i-forum-baiano-de-educacao-digital-e-inovacao-na-educacao-a-distancia"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
-  "unidades_sondadas": [
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/ead",
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/ead/",
-   "https://portal.ifba.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.ifba.edu.br/institucional2/ead"
-  ]
+  "unidades_sondadas": []
  },
  "IFAC": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFMG": {
@@ -1466,7 +1338,6 @@
    "https://plone.ifmg.edu.br/portal/noticias/profuncionario-abre-processo-seletivo-para-docentes-formadores"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFFar": {
@@ -1482,7 +1353,6 @@
    "http://iffarroupilha.edu.br/editais?format=feed"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.iffarroupilha.edu.br/ead",
    "https://www.iffarroupilha.edu.br/ead/",
@@ -1504,7 +1374,6 @@
    "https://portal.ufvjm.edu.br/dead/pos-graduacao"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portal.ufvjm.edu.br/dead"
   ]
@@ -1512,13 +1381,11 @@
  "IFSP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFAM": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFSC": {
@@ -1531,7 +1398,6 @@
    "https://www2.ifsc.edu.br/ead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ifsc.edu.br/ead",
    "https://www.ifsc.edu.br/ead/",
@@ -1560,7 +1426,6 @@
    "https://portal.ifto.edu.br/uab/editais": 1,
    "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFSul": {
@@ -1587,7 +1452,6 @@
    "https://ead.ifsul.edu.br/index.php/apresenta-uab"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.ifsul.edu.br/",
    "https://www.ifsul.edu.br/ead",
@@ -1614,7 +1478,6 @@
    "https://www.segep.cefetmg.br/selecao-de-professor-substituto/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.nead.cefetmg.br/",
    "https://www.cefetmg.br/noticias/educacao-a-distancia-e-tema-do-argumento-cefet-mg-em-dialogo/",
@@ -1642,7 +1505,6 @@
    "https://www.cefet-rj.br/index.php/educacao-a-distancia/divulgacao-resultado-do-processo-seletivo-ead-2014"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.cefet-rj.br/educacao-a-distancia"
   ]
@@ -1653,29 +1515,19 @@
    "https://selecoes.iff.edu.br/",
    "https://portal1.iff.edu.br/comunidade/portal-de-selecoes",
    "https://portal1.iff.edu.br/Acesso-a-Informacao/pagina-sobre-licitacoes-contratos",
-   "http://selecoes.iff.edu.br",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead/",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/portal/ead"
+   "http://selecoes.iff.edu.br"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
-  "unidades_sondadas": [
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead/",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/portal/ead"
-  ]
+  "unidades_sondadas": []
  },
  "IFPA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UFRGS": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFS": {
@@ -1699,7 +1551,6 @@
    "https://www.ifs.edu.br/orgaos-colegiados/conselho-superior/chamada-publica-consup.html"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ifs.edu.br/nead",
    "https://www.ifs.edu.br/sead",
@@ -1730,7 +1581,6 @@
    "https://selecao1.uea.edu.br/?dest=info&selecao=14644"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UERR": {
@@ -1748,7 +1598,6 @@
    "https://uerr.edu.br/retificacao-do-edital-69-da-homologacao-final-das-inscricoes-para-professor-visitante/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.uerr.edu.br/",
    "https://nead.uerr.edu.br/",
@@ -1760,7 +1609,6 @@
  "IFRJ": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNEMAT": {
@@ -1785,7 +1633,6 @@
    "https://dead.unemat.br/portal/Dead/SAPG/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cead.unemat.br/",
    "https://dead.unemat.br/portal/"
@@ -1794,7 +1641,6 @@
  "IFC": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNITINS": {
@@ -1821,7 +1667,6 @@
    "https://www.unitins.br/nPortal/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UEMS": {
@@ -1840,7 +1685,6 @@
    "https://www.uems.br/cursos/ead/coordenadoria-do-curso-de-pedagogia-ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.uems.br/moodle/"
   ]
@@ -1853,47 +1697,31 @@
    "https://www.unirg.edu.br/pesquisa?6"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.unirg.edu.br/ead"
   ]
  },
  "UEMA": {
   "paginas": [
-   "https://www.uema.br/2026/11/edital-n-o-257-2026-prog-uema/",
    "https://uemanet.uema.br/",
-   "https://www.uema.br/2018/04/ead-uema-20-anos-formando-cidadaos/",
-   "https://www.uema.br/2017/01/educacao-a-distancia-reitor-da-uema-reune-se-com-prefeitos-e-secretarios-de-educacao-de-22-cidades-do-maranhao/",
-   "https://uemanet.uema.br/editais/",
-   "https://uemanet.uema.br/2026/12/01/da-formacao-a-sala-de-aula-trajetoria-de-egresso-da-uema-destaca-o-papel-da-ead-na-construcao-de-novos-caminhos-profissionais/",
-   "https://uemanet.uema.br/2026/11/16/uemanet-abre-selecao-para-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-com-bolsa-mensal-de-r-1-100/"
+   "https://uemanet.uema.br/editais/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
-  "unidades_sondadas": [
-   "https://www.uema.br/2018/04/ead-uema-20-anos-formando-cidadaos/",
-   "https://www.uema.br/2017/01/educacao-a-distancia-reitor-da-uema-reune-se-com-prefeitos-e-secretarios-de-educacao-de-22-cidades-do-maranhao/"
-  ]
+  "unidades_sondadas": []
  },
  "UEMASUL": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UECE": {
   "paginas": [
    "https://www.uece.br/sate/",
    "https://www.uece.br/sate/category/noticias/chamadas-publicas/",
-   "https://www.uece.br/sate/2026/10/19/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-79-2026/",
    "https://www.uece.br/sate/home/servicos-e-informativos/chamadas-publicas/",
-   "https://www.uece.br/sate/2026/09/10/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-69-2026/",
-   "https://www.uece.br/sate/2026/09/04/comunicado-no-35-2026-adendo-no-01-chamada-publica-no-61-2026/",
-   "https://www.uece.br/sate",
-   "https://www.uece.br/sate/2026/08/10/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-61-2026/"
+   "https://www.uece.br/sate"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFRR": {
@@ -1921,13 +1749,11 @@
    "https://www.ifrr.edu.br/unidades/zona-oeste/ead/": 1,
    "https://www.ifrr.edu.br/eventos/semana-de-graduacao-dos-cursos-de-licenciatura-ead/": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "CPII": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFRO": {
@@ -1949,7 +1775,6 @@
    "http://selecao.ifro.edu.br"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://portal.ifro.edu.br/nead",
    "https://portal.ifro.edu.br/sead",
@@ -1981,7 +1806,6 @@
    "http://www.ueg.br//exec/edital/origem/9"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ueg.br/ead",
    "https://www.ueg.br/ead/",
@@ -1994,32 +1818,26 @@
  "UEAP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UVA": {
   "paginas": [
    "https://ead.uvanet.br/",
-   "https://uab2.uvanet.br/login/index.php",
    "https://uab2.uvanet.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
-   "https://ead.uvanet.br/",
-   "https://uab2.uvanet.br/login/index.php"
+   "https://ead.uvanet.br/"
   ]
  },
  "UEPA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UPE": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UESB": {
@@ -2038,7 +1856,6 @@
    "https://www.uesb.br/editais/edital-299-selecao-para-mediador-pedagogico-a-distancia-para-formacao-de-cadastro-reserva-do-curso-de-analise-e-desenvolvimento-de-sistemas-ou-no-curso-de-tecnologias-em-gestao-publica/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://cead.uesb.br/",
    "https://www.uesb.br/noticias/cead-divulga-resultado-da-selecao-para-mediador-pedagogico-de-cursos-tecnologos/",
@@ -2055,12 +1872,9 @@
    "https://www.urca.br/uab/editais-aditivos-e-erratas/",
    "http://www.urca.br/uab/editais-aditivos-e-erratas/",
    "https://www.urca.br/uab",
-   "http://www.urca.br/uab",
-   "https://www.urca.br/uab/2025/12/09/processo-seletivo-para-coordenacao-de-cursos-da-universidade-aberta-do-brasil-uab/",
-   "https://www.urca.br/uab/2025/08/01/uab-abre-selecao-para-professores-formadores/"
+   "http://www.urca.br/uab"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://uab.urca.br/",
    "https://www.urca.br/uab/"
@@ -2089,7 +1903,6 @@
    "https://dead.uern.br/selecoes-2019/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://dead.uern.br/",
    "https://portal.uern.br/ead/"
@@ -2108,7 +1921,6 @@
    "https://nead.uesc.br/institucional/index.php?item=apresentacao.php"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://nead.uesc.br/"
   ]
@@ -2121,7 +1933,6 @@
    "http://unead.uneb.br/uab/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "IFMT": {
@@ -2137,7 +1948,6 @@
    "https://ifmt.edu.br/politica-de-ingresso-e-selecoes/acoes-afirmativas/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ifmt.edu.br/ead/"
   ]
@@ -2152,37 +1962,31 @@
    "https://www.uemg.br/publicacoes/24809-contratacao-temp-de-professores-47-2026-diamantina-lista-de-inscritos"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UENF": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "USP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIVESP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNICAMP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "FAMEMA": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNESP": {
@@ -2190,7 +1994,6 @@
    "https://processoseletivo.ead.unesp.br/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNITAU": {
@@ -2199,7 +2002,6 @@
    "https://ead.unitau.br"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.unitau.br/"
   ]
@@ -2207,7 +2009,6 @@
  "FAMERP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UEL": {
@@ -2217,13 +2018,11 @@
    "https://sites.uel.br/nead/editais-anos-anteriores/",
    "http://portal.uel.br/oportunidades/",
    "https://sites.uel.br/nead/",
-   "https://operobal.uel.br/ultimas/2026/12/09/mostra-pesquisas-cientificas-alunos-das-especializacoes-ead-da-uel/",
    "https://ead.uel.br/",
    "https://sites.uel.br/nead/sobre/",
    "https://sites.uel.br/nead/legislacao-nead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.uel.br/"
   ]
@@ -2231,7 +2030,6 @@
  "UNCISAL": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "USCS": {
@@ -2239,13 +2037,11 @@
    "https://uscs.edu.br/cursos-ead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNEAL": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "CECIERJ": {
@@ -2263,7 +2059,6 @@
    "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.cecierj.edu.br/",
    "https://cecierj.edu.br/cederj/ead-ajuda-o-professor/"
@@ -2272,13 +2067,11 @@
  "UEFS": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNESPAR": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UDESC": {
@@ -2286,7 +2079,6 @@
    "https://www.udesc.br/cead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UESPI": {
@@ -2313,7 +2105,6 @@
    "https://uespi.br/cronograma-de-entrevistas-da-selecao-de-estagio-em-pedagogia-na-brinquedoteca-do-cceca-em-teresina-edital-prex-daec-see-no-86-2026/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://uespi.br/nead/",
    "https://uespi.br/sead-entrega-micro-onibus-totalmente-reformado-a-uespi-para-reforcar-transporte-de-alunos-e-professores/",
@@ -2333,7 +2124,6 @@
    "https://www.furb.br/editais"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.furb.br/pt/graduacao"
   ]
@@ -2360,7 +2150,6 @@
   "falhas": {
    "https://cpr.uem.br/international/index.php/br/ensino/ensino-a-distancia": 2
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.uem.br/",
    "https://portal.nead.uem.br/site/"
@@ -2369,7 +2158,6 @@
  "UERJ": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UEPB": {
@@ -2389,7 +2177,6 @@
    "https://uepb.edu.br/editais/outros-editais/outros-editais-2025/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://uepb.edu.br/ead/",
    "https://uepb.edu.br/download/sead-edital-de-chamada-para-selecao-de-estudantes-para-reingresso-do-curso-de-administracao-publica-ead/",
@@ -2417,7 +2204,6 @@
    "https://ead.unicentro.br/editais/edital-no-79-2023-nead-uab-mec/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.unicentro.br/",
    "https://www3.unicentro.br/uab/"
@@ -2444,7 +2230,6 @@
    "https://cead.uenp.edu.br/documentos?categoria=editais"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ava.uenp.edu.br/",
    "https://cead.uenp.edu.br/",
@@ -2473,7 +2258,6 @@
    "https://www.cead.unimontes.br/uab-unimontes/pos-graduacao/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.ead.unimontes.br/",
    "https://www.cead.unimontes.br/",
@@ -2485,13 +2269,11 @@
  "IBC": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "INES": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIOESTE": {
@@ -2513,7 +2295,6 @@
   "falhas": {
    "https://www.unioeste.br/portal/neaduni/inicio": 1
   },
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.unioeste.br/portal/neaduni/inicio"
   ]
@@ -2528,7 +2309,6 @@
    "https://www.uepg.br/uepg-publica-edital-de-transferencia-para-cursos-ead/ead/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.uepg.br/educacao-a-distancia/",
    "https://www.uepg.br/uepg-publica-edital-de-transferencia-para-cursos-ead/ead/"
@@ -2552,7 +2332,6 @@
    "https://nead.uergs.edu.br/legislacao"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://nead.uergs.edu.br/",
    "https://www.uergs.edu.br/nead",
@@ -2563,31 +2342,26 @@
  "UnDF": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UniRV": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "Uni-FACEF": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFAI": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNICERRADO": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNIFAE": {
@@ -2601,7 +2375,6 @@
    "https://www.fae.br/ead/html/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://www.fae.br/ead/"
   ]
@@ -2616,7 +2389,6 @@
    "https://unifimes.edu.br/2019/extensao/"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://unifimes.edu.br/uab-vai-lanar-programa-de-formao-para-admin/"
   ]
@@ -2641,7 +2413,6 @@
    "https://ead.fiocruz.br/processo-seletivo"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.fiocruz.br/"
   ]
@@ -2649,25 +2420,21 @@
  "FUNDAJ": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UnAC-ES": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "ENAP": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "ESP-CE": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "FIOCRUZ-CV": {
@@ -2685,7 +2452,6 @@
    "https://campusvirtual.fiocruz.br/portal/inscricao-selecao/ead"
   ],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": [
    "https://ead.fiocruz.br/",
    "https://campusvirtual.fiocruz.br/portal/ead"
@@ -2694,13 +2460,11 @@
  "ESP-MG": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  },
  "UNA-SUS": {
   "paginas": [],
   "falhas": {},
-  "sondado_em": "2026-12-11",
   "unidades_sondadas": []
  }
 }
