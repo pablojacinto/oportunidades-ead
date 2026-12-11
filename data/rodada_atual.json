@@ -3,9 +3,9 @@
  "tipo": "automática",
  "instituicoes_na_base": 174,
  "instituicoes_percorridas": 174,
- "instituicoes_lidas": 129,
- "com_pagina_ead_localizada": 107,
- "paginas_lidas": 1297,
+ "instituicoes_lidas": 143,
+ "com_pagina_ead_localizada": 114,
+ "paginas_lidas": 1320,
  "inacessiveis": [
   {
    "sigla": "CPII",
@@ -23,27 +23,7 @@
    "erros": [
     {
      "url": "https://www.esp.mg.gov.br/",
-     "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
-   "sigla": "IBC",
-   "uf": "RJ",
-   "erros": [
-    {
-     "url": "https://www.gov.br/ibc/",
-     "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "IF Sudeste MG",
-   "uf": "MG",
-   "erros": [
-    {
-     "url": "https://www.ifsudestemg.edu.br/",
-     "erro": "UnicodeDecodeError"
+     "erro": "HTTP 404"
     }
    ]
   },
@@ -54,74 +34,6 @@
     {
      "url": "https://www.ifac.edu.br/",
      "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "IFAM",
-   "uf": "AM",
-   "erros": [
-    {
-     "url": "https://ead.ifam.edu.br/",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://ead2.ifam.edu.br/",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://www2.ifam.edu.br/",
-     "erro": "certificado/SSL: UnicodeDecodeError"
-    }
-   ]
-  },
-  {
-   "sigla": "IFB",
-   "uf": "DF",
-   "erros": [
-    {
-     "url": "https://www.ifb.edu.br/ead",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://www.ifb.edu.br/ead/",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://www.ifb.edu.br/",
-     "erro": "UnicodeDecodeError"
-    }
-   ]
-  },
-  {
-   "sigla": "IFC",
-   "uf": "SC",
-   "erros": [
-    {
-     "url": "https://editais.ifc.edu.br/",
-     "erro": "ConnectionError"
-    },
-    {
-     "url": "https://ifc.edu.br/",
-     "erro": "UnicodeDecodeError"
-    }
-   ]
-  },
-  {
-   "sigla": "IFG",
-   "uf": "GO",
-   "erros": [
-    {
-     "url": "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://selecao.ifg.edu.br/",
-     "erro": "HTTP 403"
-    },
-    {
-     "url": "https://www.ifg.edu.br/ead",
-     "erro": "UnicodeDecodeError"
     }
    ]
   },
@@ -190,42 +102,6 @@
    ]
   },
   {
-   "sigla": "IFSULDEMINAS",
-   "uf": "MG",
-   "erros": [
-    {
-     "url": "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://portal.ifsuldeminas.edu.br/ead",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://portal.ifsuldeminas.edu.br/ead/",
-     "erro": "UnicodeDecodeError"
-    }
-   ]
-  },
-  {
-   "sigla": "IFSertãoPE",
-   "uf": "PE",
-   "erros": [
-    {
-     "url": "https://ifsertaope.edu.br/ead/editais/",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://ifsertaope.edu.br/ead/",
-     "erro": "UnicodeDecodeError"
-    },
-    {
-     "url": "https://ifsertaope.edu.br/",
-     "erro": "UnicodeDecodeError"
-    }
-   ]
-  },
-  {
    "sigla": "IFTM",
    "uf": "MG",
    "erros": [
@@ -250,16 +126,6 @@
     {
      "url": "https://portal.ifto.edu.br/uab",
      "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
-   "sigla": "INES",
-   "uf": "RJ",
-   "erros": [
-    {
-     "url": "https://www.gov.br/ines/",
-     "erro": "ConnectionError"
     }
    ]
   },
@@ -292,11 +158,11 @@
      "erro": "HTTP 403"
     },
     {
-     "url": "https://www.uemg.br/extensao/editais-paex",
+     "url": "https://www.uemg.br/courses3/course/letras-libras-lingua-portuguesa-suas-literaturas",
      "erro": "HTTP 403"
     },
     {
-     "url": "https://www.uemg.br/gestao",
+     "url": "https://www.uemg.br/courses3/course/segunda-licenciatura-em-letras-portugues-e-suas-literaturas-ead",
      "erro": "HTTP 403"
     }
    ]
@@ -316,53 +182,11 @@
    ]
   },
   {
-   "sigla": "UERJ",
-   "uf": "RJ",
-   "erros": [
-    {
-     "url": "https://www.uerj.br/",
-     "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "UFBA",
-   "uf": "BA",
-   "erros": [
-    {
-     "url": "https://sead.ufba.br/",
-     "erro": "ConnectionError"
-    },
-    {
-     "url": "https://www.ufba.br/",
-     "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
    "sigla": "UFCG",
    "uf": "PB",
    "erros": [
     {
      "url": "https://portal.ufcg.edu.br/",
-     "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
-   "sigla": "UFCSPA",
-   "uf": "RS",
-   "erros": [
-    {
-     "url": "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://ufcspa.edu.br/estude-na-ufcspa/educacao-a-distancia",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://ufcspa.edu.br/trabalhe-na-ufcspa",
      "erro": "ConnectTimeout"
     }
    ]
@@ -416,24 +240,6 @@
    ]
   },
   {
-   "sigla": "UFPel",
-   "uf": "RS",
-   "erros": [
-    {
-     "url": "https://wp.ufpel.edu.br/cpted/",
-     "erro": "HTTP 468"
-    },
-    {
-     "url": "https://wp.ufpel.edu.br/egpuab/",
-     "erro": "HTTP 468"
-    },
-    {
-     "url": "https://wp.ufpel.edu.br/cpted/editais/",
-     "erro": "HTTP 468"
-    }
-   ]
-  },
-  {
    "sigla": "UFR",
    "uf": "MT",
    "erros": [
@@ -462,16 +268,6 @@
    ]
   },
   {
-   "sigla": "UNA-SUS",
-   "uf": "DF",
-   "erros": [
-    {
-     "url": "https://www.unasus.gov.br/",
-     "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
    "sigla": "UNCISAL",
    "uf": "AL",
    "erros": [
@@ -485,6 +281,10 @@
    "sigla": "UNEAL",
    "uf": "AL",
    "erros": [
+    {
+     "url": "https://www.uneal.edu.br/nead",
+     "erro": "ConnectTimeout"
+    },
     {
      "url": "https://www.uneal.edu.br/",
      "erro": "ConnectTimeout"
@@ -584,9 +384,15 @@
   "FAMEMA",
   "FAMERP",
   "FUNDAJ",
+  "IF Sudeste MG",
+  "IFAM",
+  "IFC",
   "IFPR",
+  "IFRS",
+  "INES",
   "UEMASUL",
   "UENF",
+  "UERJ",
   "UFAPE",
   "UFCAT",
   "UFJ",
@@ -594,6 +400,7 @@
   "UFRJ",
   "UFRN",
   "UFSB",
+  "UNA-SUS",
   "UNESPAR",
   "UNICAMP",
   "UNICERRADO",
@@ -615,7 +422,7 @@
   },
   {
    "nome": "LinkedIn Jobs",
-   "erro": null,
+   "erro": "HTTP 429",
    "achados": 0
   },
   {
@@ -689,14 +496,14 @@
    "achados": 0
   }
  ],
- "candidatos": 937,
- "candidatos_novos": 430,
+ "candidatos": 988,
+ "candidatos_novos": 100,
  "ampliacao": {
   "instituicoes_novas": [],
   "sem_site_localizado": [],
   "instituicoes_descobertas_total": 0,
-  "paginas_novas_aprendidas": 742,
-  "paginas_conhecidas_total": 1211
+  "paginas_novas_aprendidas": 134,
+  "paginas_conhecidas_total": 1261
  },
  "listas_mestras": {
   "abruem": {
@@ -705,49 +512,8 @@
    "ausentes_na_base": []
   },
   "capes_uab": {
-   "ok": true,
-   "arquivos": [
-    "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
-    "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
-    "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
-   ],
-   "ies_na_lista": 144,
-   "colunas": [
-    "AN_INICIO_OFERTA",
-    "NM_REGIAO",
-    "SG_UF",
-    "SG_INSTITUICAO_ENSINO",
-    "NM_IES",
-    "DS_TIPO_CURSO",
-    "NM_CURSO",
-    "ST_FORMACAO_PROFESSORES",
-    "NM_SITUACAO_OFERTA",
-    "ID_POLO",
-    "SG_REGIAO_POLO",
-    "SG_UF_POLO",
-    "NM_SITUACAO_POLO",
-    "NM_POLO",
-    "NM_MUNICIPIO_POLO",
-    "DS_ENDERECO_POLO",
-    "NR_ENDERECO_POLO",
-    "NM_BAIRRO_POLO",
-    "NR_DDD_POLO",
-    "NR_TELEFONE_POLO",
-    "DS_EMAIL_POLO",
-    "QT_INGRESSANTES",
-    "QT_MATRICULADOS",
-    "QT_DESVINCULADO",
-    "QT_DESISTENTE",
-    "QT_FALECIDO",
-    "QT_FORMADOS",
-    "QT_TRANCADOS",
-    "QT_RETIDOS_TCC",
-    "QT_TRANSFERIDO",
-    "QT_NAO_CONCLUINTE",
-    "QT_MATRICULA_CANCELADA",
-    "QT_NAO_MATRICULADO_SEMESTRE"
-   ],
-   "ausentes_na_base": []
+   "ok": false,
+   "erro": "ReadTimeout"
   },
   "emec": {
    "ok": false,
@@ -774,12 +540,12 @@
   "UFRR": [
    "https://ensino.nead.ufrr.br/",
    "https://ufrr.br/nead/",
-   "https://ufrr.br/nead/wp-login.php",
    "https://ufrr.br/nead",
    "https://ufrr.br/nead/o-que-e-a-uab/",
    "https://ufrr.br/nead/sobre-a-uab-na-ufrr/",
    "https://ufrr.br/nead/localizacao/",
-   "https://ufrr.br/nead/contatos/"
+   "https://ufrr.br/nead/contatos/",
+   "https://ufrr.br/nead/calendario/"
   ],
   "UFT": [
    "https://www.uft.edu.br/ead",
@@ -800,16 +566,25 @@
    "https://oriximina.ufopa.edu.br/oriximina/academico/editais/externos-1/"
   ],
   "UFOB": [],
-  "UFBA": [],
+  "UFBA": [
+   "https://sead.ufba.br/",
+   "https://sead.ufba.br/uab",
+   "https://sead.ufba.br/editais",
+   "https://sead.ufba.br/modelos-editais",
+   "https://sead.ufba.br/editais-ingresso-ufba",
+   "https://sead.ufba.br/editais-capes",
+   "https://sead.ufba.br/editais-chamadas-internas",
+   "https://sead.ufba.br/documentacao-de-bolsistas-uab-0"
+  ],
   "UNILAB": [
    "https://unilab.edu.br/iead/",
    "https://virtual.unilab.edu.br/",
-   "https://unilab.edu.br/2013/02/01/cead-da-orientacoes-para-matriculas-de-aprovados-em-cursos-ead/",
    "https://unilab.edu.br/uab-em-numeros/",
-   "https://unilab.edu.br/2019/07/08/educacao-a-distancia-recebe-nota-4-em-avaliacao-do-mec/",
    "https://unilab.edu.br/iead/adm-publica-ead/",
    "https://unilab.edu.br/iead/cursos-iead/",
-   "https://unilab.edu.br/especializacao-em-saude-da-familia/"
+   "https://unilab.edu.br/especializacao-em-saude-da-familia/",
+   "https://unilab.edu.br/iead/editais-em-andamento-iead/",
+   "https://unilab.edu.br/coordenacao-uab/"
   ],
   "UFRA": [
    "https://nead.ufra.edu.br/"
@@ -817,17 +592,20 @@
   "UFC": [
    "https://virtual.ufc.br/",
    "https://virtual.ufc.br/index.php/category/editais/",
-   "https://virtual.ufc.br/index.php/noticias/6988/instituto-ufc-virtual-realiza-primeira-avaliacao-presencial-em-adequacao-ao-novo-marco-regulatorio-da-ead/"
+   "https://virtual.ufc.br/index.php/noticias/6988/instituto-ufc-virtual-realiza-primeira-avaliacao-presencial-em-adequacao-ao-novo-marco-regulatorio-da-ead/",
+   "https://virtual.ufc.br/index.php/editais/6386/edital-no-65-2026-processo-seletivo-para-professor-substituto-de-gestao-e-desenvolvimento-de-software-cronograma-de-atividades/",
+   "https://virtual.ufc.br/index.php/editais/6220/edital-no-43-2026-processo-seletivo-para-professor-substituto-de-design-digital-interativo-cronograma-de-atividades/",
+   "https://virtual.ufc.br/index.php/noticias/1636/aberto-processo-de-selecao-de-tutores-a-distancia-para-as-disciplinas-de-lingua-brasileira-de-sinais-libras-para-os-polos-e-cursos-de-licenciatura-na-modalidade-a-distancia-ofertados/"
   ],
   "UFAL": [
    "https://ufal.br/ufal/ensino/educacao-a-distancia",
-   "https://noticias.ufal.br/servidor/noticias/2026/11/pesquisadores-da-cied-participam-de-evento-sobre-ead-em-florianopolis",
-   "https://noticias.ufal.br/servidor/noticias/2026/11/professores-da-ufal-participam-de-coletanea-sobre-os-20-anos-da-uab-no-brasil",
    "https://ufal.br/ufal/pesquisa-e-inovacao/boletins",
    "https://ufal.br/estudante/assistencia-estudantil/editais-1",
    "https://ufal.br/estudante/egressos/oportunidades",
    "https://ufal.br/servidor/documentos/editais",
-   "https://ufal.br/transparencia/licitacoes/chamada-publica"
+   "https://ufal.br/transparencia/licitacoes/chamada-publica",
+   "https://ufal.br/ufal/ensino/educacao-a-distancia/editais",
+   "https://cied.ufal.br/"
   ],
   "UFSB": [],
   "UFPB": [
@@ -855,7 +633,10 @@
    "https://www2.ufrb.edu.br/ead/editais?view=connection",
    "https://www2.ufrb.edu.br/ead/noticias/532-ufrb-abre-selecao-para-vagas-remanescentes-da-especializacao-em-educacao-cultura-e-diversidade-na-modalidade-ead",
    "https://www2.ufrb.edu.br/ead/mais-selecoes",
-   "https://ufrb.edu.br/ead"
+   "https://ufrb.edu.br/ead",
+   "https://www2.ufrb.edu.br/ead/contato-sead-2025",
+   "https://www2.ufrb.edu.br/ead/novo-documentos-termos",
+   "https://www2.ufrb.edu.br/ead/polos-ead"
   ],
   "UFAPE": [],
   "UFPI": [
@@ -917,8 +698,7 @@
    "https://nead.ufersa.edu.br",
    "https://portal.nead.ufersa.edu.br/",
    "https://portal.nead.ufersa.edu.br/sysnead",
-   "http://nead.ufersa.edu.br",
-   "https://nead.ufersa.edu.br/2026/12/04/edital-013-2026-processo-seletivo-para-formacao-de-cadastro-de-reserva-de-bolsista-para-atuacao-como-coordenadora-de-polo-de-apoio-presencial-polo-serra-de-sao-bento/"
+   "http://nead.ufersa.edu.br"
   ],
   "UFCG": [],
   "UFJ": [],
@@ -1020,9 +800,9 @@
    "https://portal.ufgd.edu.br/vestibular/letras-libras-ead-licenciatura/index",
    "https://portal.ufgd.edu.br/faculdade/ead/index",
    "https://selecao.ufgd.edu.br/",
-   "https://selecao-login.app.ufgd.edu.br/login",
    "https://portal.ufgd.edu.br/coordenadoria/centro-de-selecao/index",
-   "https://portal.ufgd.edu.br/noticias/estao-abertas-as-inscricoes-de-propostas-para-bolsa-monitoria-de-cursos-presenciais-e-ead"
+   "https://portal.ufgd.edu.br/noticias/estao-abertas-as-inscricoes-de-propostas-para-bolsa-monitoria-de-cursos-presenciais-e-ead",
+   "https://portal.faead.ufgd.edu.br/"
   ],
   "UFRRJ": [
    "https://cead.ufrrj.br/",
@@ -1045,10 +825,10 @@
    "https://setec.ufmt.br/",
    "https://setec.ufmt.br",
    "https://setec.ufmt.br/uab/selecaobolsauab",
-   "https://setec.ufmt.br/uab/selecaobolsauab/login",
    "https://setec.ufmt.br/uab/selecaobolsauab/register",
    "https://setec.ufmt.br/uab/selecaobolsauab/edital/265",
-   "https://setec.ufmt.br/uab/selecaobolsauab/edital/263"
+   "https://setec.ufmt.br/uab/selecaobolsauab/edital/263",
+   "https://setec.ufmt.br/uab/selecaobolsauab/edital/264"
   ],
   "UFSCar": [
    "https://www.sead.ufscar.br/",
@@ -1072,9 +852,7 @@
    "https://www.ead.ufrpe.br/pt-br/node/1315"
   ],
   "UNILA": [
-   "https://ead.unila.edu.br/",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/reitoria/areas/departamento-de-ead",
-   "https://portal.unila.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal.unila.edu.br/despublicadas/nead"
+   "https://ead.unila.edu.br/"
   ],
   "UTFPR": [
    "https://www.utfpr.edu.br/cursos/educacao-a-distancia",
@@ -1102,9 +880,9 @@
    "https://uab.ufsc.br/orientacoes-gerais-para-novos-bolsistas-uab/",
    "https://uab.ufsc.br/blog/category/editais/",
    "https://uab.ufsc.br/editais/",
+   "https://uab.ufsc.br/polos-uab/",
    "https://uab.ufsc.br/blog/2026/11/25/edital-no-20-uab-propg-ufsc-2026-processo-seletivo-para-mediador-pedagogico/",
-   "https://uab.ufsc.br/blog/2026/11/18/edital-no-19-uab-propg-ufsc-2026-processo-seletivo-para-tutor-presencial-curso-de-letras-portugues/",
-   "https://uab.ufsc.br/polos-uab/"
+   "https://uab.ufsc.br/blog/2026/11/18/edital-no-19-uab-propg-ufsc-2026-processo-seletivo-para-tutor-presencial-curso-de-letras-portugues/"
   ],
   "UFPR": [
    "https://ufpraberta.ufpr.br/",
@@ -1201,18 +979,18 @@
    "https://www.unirio.br/cead/editais",
    "https://www.unirio.br/cead/",
    "https://www.unirio.br/cead",
-   "https://www.unirio.br/cead/login",
-   "https://www.unirio.br/cead/sitemap"
+   "https://www.unirio.br/cead/sitemap",
+   "https://www.unirio.br/cead/login"
   ],
   "UNIPAMPA": [
    "https://sites.unipampa.edu.br/ead/",
    "https://unipampa.edu.br/portal/unipampa-recebe-textos-para-e-book-sobre-memorias-e-experiencias-na-educacao-distancia",
    "https://sites.unipampa.edu.br/ead/editais-e-chamadas-internas/",
-   "https://sites.unipampa.edu.br/ead/2026/09/30/%f0%9f%93%a2-aviso-de-edital-auxilio-financeiro-para-curricularizacao-da-extensao-ead/",
-   "https://sites.unipampa.edu.br/ead/2026/11/26/retificacao-do-edital-novo-prazo-para-submissao-de-textos/",
    "https://unipampa.edu.br/portal/participe-do-e-book-vozes-da-ead-inscricoes-prorrogadas-ate-7-de-dezembro",
    "https://sites.unipampa.edu.br/",
-   "https://unipampa.edu.br/portal/"
+   "https://unipampa.edu.br/portal/",
+   "https://sites.unipampa.edu.br/sisu/",
+   "https://sites.unipampa.edu.br/cqvs/"
   ],
   "IF Baiano": [
    "https://ifbaiano.edu.br/portal/if-baiano-abre-inscricoes-para-cursos-tecnicos-ead-do-campus-ribeira-do-pombal/",
@@ -1245,7 +1023,9 @@
    "https://cefor.ifes.edu.br/index.php/processo-seletivo/alunos/17727-edital-unificado-n-102-2026-cursos-de-especializacao-do-cefor"
   ],
   "IFMA": [],
-  "IFB": [],
+  "IFB": [
+   "https://www.ifb.edu.br/ead"
+  ],
   "UFV": [
    "https://www.cead.ufv.br/site/",
    "https://www.cead.ufv.br/site/noticias/selecao-de-bolsista-uab-na-funcao-de-professoraregente-orientadora-de-trabalho-de-conclusao-de-curso-tcc-do-curso-de-especializacao-em-educacao-a-distancia-na-educacao-profissional-e-tecnolo/",
@@ -1257,7 +1037,9 @@
    "https://www.cead.ufv.br/site/noticias/selecao-de-bolsista-uab-na-funcao-de-professoraregente-orientadora-de-trabalho-de-conclusao-de-curso-tcc-do-curso-de-especializacao-em-educacao-a-distancia-na-educacao-profissional-e-tecnolo/?page_id=180"
   ],
   "IFNMG": [],
-  "IFSULDEMINAS": [],
+  "IFSULDEMINAS": [
+   "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2"
+  ],
   "IFG": [
    "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead"
   ],
@@ -1426,9 +1208,8 @@
    "https://portal1.iff.edu.br/comunidade/portal-de-selecoes",
    "https://portal1.iff.edu.br/Acesso-a-Informacao/pagina-sobre-licitacoes-contratos",
    "http://selecoes.iff.edu.br",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/ead/",
-   "https://portal1.iff.edu.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//portal1.iff.edu.br/portal/ead"
+   "https://portal1.iff.edu.br/nossos-campi/quissama/cursos/pos-em-ead-na-ept/pos-em-ead-na-ept",
+   "https://selecoes.iff.edu.br/ingresso-de-estudantes/processo-seletivo-da-educacao-a-distancia"
   ],
   "IFPA": [],
   "UFRGS": [],
@@ -1501,23 +1282,22 @@
    "https://www.unirg.edu.br/pesquisa?6"
   ],
   "UEMA": [
-   "https://www.uema.br/2026/11/edital-n-o-257-2026-prog-uema/",
    "https://uemanet.uema.br/",
-   "https://www.uema.br/2018/04/ead-uema-20-anos-formando-cidadaos/",
-   "https://www.uema.br/2017/01/educacao-a-distancia-reitor-da-uema-reune-se-com-prefeitos-e-secretarios-de-educacao-de-22-cidades-do-maranhao/",
    "https://uemanet.uema.br/editais/",
    "https://uemanet.uema.br/2026/12/01/da-formacao-a-sala-de-aula-trajetoria-de-egresso-da-uema-destaca-o-papel-da-ead-na-construcao-de-novos-caminhos-profissionais/",
-   "https://uemanet.uema.br/2026/11/16/uemanet-abre-selecao-para-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-com-bolsa-mensal-de-r-1-100/"
+   "https://uemanet.uema.br/2026/11/16/uemanet-abre-selecao-para-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-com-bolsa-mensal-de-r-1-100/",
+   "https://uemanet.uema.br/2026/12/09/edital-n-17-2026-uemanet-uema-retificacao-no-01-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuacao-em/",
+   "https://uemanet.uema.br/2026/12/02/edital-n-07-2026-uemanet-uema-16a-convocacao-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuaca/"
   ],
   "UEMASUL": [],
   "UECE": [
    "https://www.uece.br/sate/",
    "https://www.uece.br/sate/category/noticias/chamadas-publicas/",
-   "https://www.uece.br/sate/2026/10/19/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-79-2026/",
    "https://www.uece.br/sate/home/servicos-e-informativos/chamadas-publicas/",
+   "https://www.uece.br/sate",
+   "https://www.uece.br/sate/2026/10/19/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-79-2026/",
    "https://www.uece.br/sate/2026/09/10/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-69-2026/",
    "https://www.uece.br/sate/2026/09/04/comunicado-no-35-2026-adendo-no-01-chamada-publica-no-61-2026/",
-   "https://www.uece.br/sate",
    "https://www.uece.br/sate/2026/08/10/sate-uab-uece-publica-o-edital-para-a-chamada-publica-n-61-2026/"
   ],
   "IFRR": [
@@ -1554,7 +1334,6 @@
   "UEAP": [],
   "UVA": [
    "https://ead.uvanet.br/",
-   "https://uab2.uvanet.br/login/index.php",
    "https://uab2.uvanet.br/"
   ],
   "UEPA": [],
@@ -1642,9 +1421,9 @@
    "https://sites.uel.br/nead/editais-anos-anteriores/",
    "http://portal.uel.br/oportunidades/",
    "https://sites.uel.br/nead/",
-   "https://operobal.uel.br/ultimas/2026/12/09/mostra-pesquisas-cientificas-alunos-das-especializacoes-ead-da-uel/",
    "https://ead.uel.br/",
-   "https://sites.uel.br/nead/sobre/"
+   "https://sites.uel.br/nead/sobre/",
+   "https://sites.uel.br/nead/legislacao-nead/"
   ],
   "UNCISAL": [],
   "USCS": [
@@ -1691,10 +1470,10 @@
    "https://portal.nead.uem.br/site/home/processos",
    "https://www.uem.br/estude-na-uem/educacao-a-distancia",
    "https://portal.nead.uem.br/site/",
-   "https://cpr.uem.br/international/index.php/br/ensino/ensino-a-distancia",
    "https://www.uem.br/estudantes/oportunidades-de-formacao",
    "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=261",
-   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=264"
+   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=264",
+   "https://portal.nead.uem.br/tutoria/inicio.php?tipo=processo&id_processo=263"
   ],
   "UERJ": [],
   "UEPB": [
@@ -1737,7 +1516,11 @@
    "https://www.cead.unimontes.br/unimontes-abre-selecao-de-professores-formadores-para-cursos-de-licenciatura-da-uab/",
    "https://www.ead.unimontes.br/"
   ],
-  "IBC": [],
+  "IBC": [
+   "https://www.gov.br/ibc/pt-br/selecoes-e-concursos/processos-seletivos",
+   "https://www.gov.br/ibc/pt-br/selecoes-e-concursos",
+   "https://www.gov.br/ibc/pt-br/acesso-a-informacao/selecoes-e-concursos"
+  ],
   "INES": [],
   "UNIOESTE": [
    "https://www.unioeste.br/portal/neaduni/inicio",

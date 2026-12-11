@@ -4,9 +4,9 @@
   "tipo": "automática",
   "instituicoes_na_base": 174,
   "instituicoes_percorridas": 174,
-  "instituicoes_lidas": 129,
-  "com_pagina_ead_localizada": 107,
-  "paginas_lidas": 1297,
+  "instituicoes_lidas": 143,
+  "com_pagina_ead_localizada": 114,
+  "paginas_lidas": 1320,
   "inacessiveis": [
    {
     "sigla": "CPII",
@@ -24,27 +24,7 @@
     "erros": [
      {
       "url": "https://www.esp.mg.gov.br/",
-      "erro": "ConnectTimeout"
-     }
-    ]
-   },
-   {
-    "sigla": "IBC",
-    "uf": "RJ",
-    "erros": [
-     {
-      "url": "https://www.gov.br/ibc/",
-      "erro": "ConnectionError"
-     }
-    ]
-   },
-   {
-    "sigla": "IF Sudeste MG",
-    "uf": "MG",
-    "erros": [
-     {
-      "url": "https://www.ifsudestemg.edu.br/",
-      "erro": "UnicodeDecodeError"
+      "erro": "HTTP 404"
      }
     ]
    },
@@ -55,74 +35,6 @@
      {
       "url": "https://www.ifac.edu.br/",
       "erro": "ConnectionError"
-     }
-    ]
-   },
-   {
-    "sigla": "IFAM",
-    "uf": "AM",
-    "erros": [
-     {
-      "url": "https://ead.ifam.edu.br/",
-      "erro": "ConnectTimeout"
-     },
-     {
-      "url": "https://ead2.ifam.edu.br/",
-      "erro": "ConnectTimeout"
-     },
-     {
-      "url": "https://www2.ifam.edu.br/",
-      "erro": "certificado/SSL: UnicodeDecodeError"
-     }
-    ]
-   },
-   {
-    "sigla": "IFB",
-    "uf": "DF",
-    "erros": [
-     {
-      "url": "https://www.ifb.edu.br/ead",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://www.ifb.edu.br/ead/",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://www.ifb.edu.br/",
-      "erro": "UnicodeDecodeError"
-     }
-    ]
-   },
-   {
-    "sigla": "IFC",
-    "uf": "SC",
-    "erros": [
-     {
-      "url": "https://editais.ifc.edu.br/",
-      "erro": "ConnectionError"
-     },
-     {
-      "url": "https://ifc.edu.br/",
-      "erro": "UnicodeDecodeError"
-     }
-    ]
-   },
-   {
-    "sigla": "IFG",
-    "uf": "GO",
-    "erros": [
-     {
-      "url": "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://selecao.ifg.edu.br/",
-      "erro": "HTTP 403"
-     },
-     {
-      "url": "https://www.ifg.edu.br/ead",
-      "erro": "UnicodeDecodeError"
      }
     ]
    },
@@ -191,42 +103,6 @@
     ]
    },
    {
-    "sigla": "IFSULDEMINAS",
-    "uf": "MG",
-    "erros": [
-     {
-      "url": "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://portal.ifsuldeminas.edu.br/ead",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://portal.ifsuldeminas.edu.br/ead/",
-      "erro": "UnicodeDecodeError"
-     }
-    ]
-   },
-   {
-    "sigla": "IFSertãoPE",
-    "uf": "PE",
-    "erros": [
-     {
-      "url": "https://ifsertaope.edu.br/ead/editais/",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://ifsertaope.edu.br/ead/",
-      "erro": "UnicodeDecodeError"
-     },
-     {
-      "url": "https://ifsertaope.edu.br/",
-      "erro": "UnicodeDecodeError"
-     }
-    ]
-   },
-   {
     "sigla": "IFTM",
     "uf": "MG",
     "erros": [
@@ -251,16 +127,6 @@
      {
       "url": "https://portal.ifto.edu.br/uab",
       "erro": "ConnectTimeout"
-     }
-    ]
-   },
-   {
-    "sigla": "INES",
-    "uf": "RJ",
-    "erros": [
-     {
-      "url": "https://www.gov.br/ines/",
-      "erro": "ConnectionError"
      }
     ]
    },
@@ -293,11 +159,11 @@
       "erro": "HTTP 403"
      },
      {
-      "url": "https://www.uemg.br/extensao/editais-paex",
+      "url": "https://www.uemg.br/courses3/course/letras-libras-lingua-portuguesa-suas-literaturas",
       "erro": "HTTP 403"
      },
      {
-      "url": "https://www.uemg.br/gestao",
+      "url": "https://www.uemg.br/courses3/course/segunda-licenciatura-em-letras-portugues-e-suas-literaturas-ead",
       "erro": "HTTP 403"
      }
     ]
@@ -317,53 +183,11 @@
     ]
    },
    {
-    "sigla": "UERJ",
-    "uf": "RJ",
-    "erros": [
-     {
-      "url": "https://www.uerj.br/",
-      "erro": "ConnectionError"
-     }
-    ]
-   },
-   {
-    "sigla": "UFBA",
-    "uf": "BA",
-    "erros": [
-     {
-      "url": "https://sead.ufba.br/",
-      "erro": "ConnectionError"
-     },
-     {
-      "url": "https://www.ufba.br/",
-      "erro": "ConnectionError"
-     }
-    ]
-   },
-   {
     "sigla": "UFCG",
     "uf": "PB",
     "erros": [
      {
       "url": "https://portal.ufcg.edu.br/",
-      "erro": "ConnectTimeout"
-     }
-    ]
-   },
-   {
-    "sigla": "UFCSPA",
-    "uf": "RS",
-    "erros": [
-     {
-      "url": "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia",
-      "erro": "ConnectTimeout"
-     },
-     {
-      "url": "https://ufcspa.edu.br/estude-na-ufcspa/educacao-a-distancia",
-      "erro": "ConnectTimeout"
-     },
-     {
-      "url": "https://ufcspa.edu.br/trabalhe-na-ufcspa",
       "erro": "ConnectTimeout"
      }
     ]
@@ -417,24 +241,6 @@
     ]
    },
    {
-    "sigla": "UFPel",
-    "uf": "RS",
-    "erros": [
-     {
-      "url": "https://wp.ufpel.edu.br/cpted/",
-      "erro": "HTTP 468"
-     },
-     {
-      "url": "https://wp.ufpel.edu.br/egpuab/",
-      "erro": "HTTP 468"
-     },
-     {
-      "url": "https://wp.ufpel.edu.br/cpted/editais/",
-      "erro": "HTTP 468"
-     }
-    ]
-   },
-   {
     "sigla": "UFR",
     "uf": "MT",
     "erros": [
@@ -463,16 +269,6 @@
     ]
    },
    {
-    "sigla": "UNA-SUS",
-    "uf": "DF",
-    "erros": [
-     {
-      "url": "https://www.unasus.gov.br/",
-      "erro": "ConnectTimeout"
-     }
-    ]
-   },
-   {
     "sigla": "UNCISAL",
     "uf": "AL",
     "erros": [
@@ -486,6 +282,10 @@
     "sigla": "UNEAL",
     "uf": "AL",
     "erros": [
+     {
+      "url": "https://www.uneal.edu.br/nead",
+      "erro": "ConnectTimeout"
+     },
      {
       "url": "https://www.uneal.edu.br/",
       "erro": "ConnectTimeout"
@@ -585,9 +385,15 @@
    "FAMEMA",
    "FAMERP",
    "FUNDAJ",
+   "IF Sudeste MG",
+   "IFAM",
+   "IFC",
    "IFPR",
+   "IFRS",
+   "INES",
    "UEMASUL",
    "UENF",
+   "UERJ",
    "UFAPE",
    "UFCAT",
    "UFJ",
@@ -595,6 +401,7 @@
    "UFRJ",
    "UFRN",
    "UFSB",
+   "UNA-SUS",
    "UNESPAR",
    "UNICAMP",
    "UNICERRADO",
@@ -616,7 +423,7 @@
    },
    {
     "nome": "LinkedIn Jobs",
-    "erro": null,
+    "erro": "HTTP 429",
     "achados": 0
    },
    {
@@ -690,14 +497,14 @@
     "achados": 0
    }
   ],
-  "candidatos": 937,
-  "candidatos_novos": 430,
+  "candidatos": 988,
+  "candidatos_novos": 100,
   "ampliacao": {
    "instituicoes_novas": [],
    "sem_site_localizado": [],
    "instituicoes_descobertas_total": 0,
-   "paginas_novas_aprendidas": 742,
-   "paginas_conhecidas_total": 1211
+   "paginas_novas_aprendidas": 134,
+   "paginas_conhecidas_total": 1261
   },
   "listas_mestras": {
    "abruem": {
@@ -706,49 +513,8 @@
     "ausentes_na_base": []
    },
    "capes_uab": {
-    "ok": true,
-    "arquivos": [
-     "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
-     "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
-     "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
-    ],
-    "ies_na_lista": 144,
-    "colunas": [
-     "AN_INICIO_OFERTA",
-     "NM_REGIAO",
-     "SG_UF",
-     "SG_INSTITUICAO_ENSINO",
-     "NM_IES",
-     "DS_TIPO_CURSO",
-     "NM_CURSO",
-     "ST_FORMACAO_PROFESSORES",
-     "NM_SITUACAO_OFERTA",
-     "ID_POLO",
-     "SG_REGIAO_POLO",
-     "SG_UF_POLO",
-     "NM_SITUACAO_POLO",
-     "NM_POLO",
-     "NM_MUNICIPIO_POLO",
-     "DS_ENDERECO_POLO",
-     "NR_ENDERECO_POLO",
-     "NM_BAIRRO_POLO",
-     "NR_DDD_POLO",
-     "NR_TELEFONE_POLO",
-     "DS_EMAIL_POLO",
-     "QT_INGRESSANTES",
-     "QT_MATRICULADOS",
-     "QT_DESVINCULADO",
-     "QT_DESISTENTE",
-     "QT_FALECIDO",
-     "QT_FORMADOS",
-     "QT_TRANCADOS",
-     "QT_RETIDOS_TCC",
-     "QT_TRANSFERIDO",
-     "QT_NAO_CONCLUINTE",
-     "QT_MATRICULA_CANCELADA",
-     "QT_NAO_MATRICULADO_SEMESTRE"
-    ],
-    "ausentes_na_base": []
+    "ok": false,
+    "erro": "ReadTimeout"
    },
    "emec": {
     "ok": false,
