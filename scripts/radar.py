@@ -125,6 +125,44 @@ def classificar(texto: str, href: str):
     return None, None
 
 
+SONDA_HOSTS = ["ead", "nead", "sead", "cead", "dead", "cread", "uab", "ead2", "nte", "nutead", "cefor", "virtual",
+               "cied", "ced", "diread", "dired", "ntead", "uaberta", "sedis", "aedi", "cipead", "setec"]
+SONDA_PATHS = ["/ead", "/ead/", "/nead", "/sead", "/cead", "/dead", "/uab", "/cread", "/diread", "/educacao-a-distancia",
+               "/portal/ead", "/institucional/ead"]
+RE_PAG_EAD = re.compile(r"educacao (aberta e )?a distancia|\bead\b|\buab\b|universidade aberta|ensino a distancia")
+
+
+def sondar_unidades(inst: dict) -> list[str]:
+    """Testa endereços típicos de unidades de EaD (ead.dominio, dominio/ead etc.) e devolve os que respondem
+    com página de EaD da própria instituição."""
+    host = urlparse(inst["url"]).hostname or ""
+    base = dominio_base(host)
+    alvos = [f"https://{h}.{base}/" for h in SONDA_HOSTS] + [f"https://{host}{pth}" for pth in SONDA_PATHS]
+    alvos += [f"https://www2.{base}/ead/"] if not host.startswith("www2.") else []
+    home = inst["url"].rstrip("/")
+
+    def teste(u):
+        r, err = get(u, timeout=8)
+        if err:
+            return None
+        final = r.url.rstrip("/")
+        if dominio_base(urlparse(final).hostname or "") != base or final == home:
+            return None
+        soup = BeautifulSoup(r.text[:200000], "html.parser")
+        cab = " ".join(x.get_text(" ") for x in soup.find_all(["title", "h1", "h2"])[:8])
+        if RE_PAG_EAD.search(norm(cab)) or RE_PAG_EAD.search(norm(soup.get_text(" ")[:4000])):
+            return r.url
+        return None
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        achados = [x for x in ex.map(teste, alvos) if x]
+    uniq = []
+    for u in achados:
+        if u not in uniq:
+            uniq.append(u)
+    return uniq[:6]
+
+
 def varrer_instituicao(inst: dict) -> dict:
     res = {"sigla": inst["sigla"], "uf": inst["uf"], "paginas_lidas": [], "paginas_ead": [],
            "erros": [], "candidatos": []}
@@ -132,10 +170,16 @@ def varrer_instituicao(inst: dict) -> dict:
     fila = [(inst["url"], "inicial")]
     for u in reversed(inst.get("_conhecidas", [])[:8]):
         fila.insert(0, (u, "ead"))
-    if inst.get("ead_url"):
-        fila.insert(0, (inst["ead_url"], "ead"))
+    if inst.get("_sondar"):
+        res["sondadas"] = sondar_unidades(inst)
+        for u in reversed(res["sondadas"]):
+            fila.insert(0, (u, "ead"))
+    unidades = inst.get("unidades_ead") or ([inst["ead_url"]] if inst.get("ead_url") else [])
+    for u in reversed(unidades):
+        fila.insert(0, (u, "ead"))
+    limite = 18 + 4 * len(unidades) + 3 * len(res.get("sondadas", []))
     vistos, ead_pages, edit_pages = set(), 0, 0
-    while fila and len(res["paginas_lidas"]) < 18:
+    while fila and len(res["paginas_lidas"]) < min(limite, 45):
         url, tipo = fila.pop(0)
         if url in vistos:
             continue
@@ -151,9 +195,9 @@ def varrer_instituicao(inst: dict) -> dict:
             host = urlparse(href).hostname or ""
             mesmo = dominio_base(host) == base_dom
             nt = norm(texto + " " + urlparse(href).path)
-            if mesmo and tipo == "inicial" and ead_pages < 6 and RE_EAD_LINK.search(nt):
+            if mesmo and tipo in ("inicial", "ead") and ead_pages < 6 + 2 * len(unidades) and RE_EAD_LINK.search(nt) and url not in unidades[1:]:
                 fila.append((href, "ead")); ead_pages += 1
-            elif mesmo and tipo in ("ead", "inicial") and edit_pages < 6 and RE_EDITAIS.search(nt) and (tipo == "ead" or RE_EAD_LINK.search(nt)):
+            elif mesmo and tipo in ("ead", "inicial") and edit_pages < 6 + 2 * len(unidades) and RE_EDITAIS.search(nt) and (tipo == "ead" or RE_EAD_LINK.search(nt)):
                 fila.append((href, "editais")); edit_pages += 1
             publico, sub = classificar(texto, href)
             if not publico or len(texto) < 18:
@@ -361,7 +405,10 @@ def main():
     # 3. varredura instituição por instituição (base + descobertas), começando pelas páginas já aprendidas
     insts = (fontes["instituicoes"] + [d for d in descobertas if d.get("url")])[: a.limite or None]
     for i in insts:
-        i["_conhecidas"] = [u for u in conhecidas.get(i["sigla"], {}).get("paginas", [])]
+        reg_i = conhecidas.get(i["sigla"], {})
+        i["_conhecidas"] = [u for u in reg_i.get("paginas", [])]
+        ult = reg_i.get("sondado_em")
+        i["_sondar"] = not ult or (dt.date.fromisoformat(HOJE) - dt.date.fromisoformat(ult)).days >= 30
     resultados = []
     with ThreadPoolExecutor(max_workers=12) as ex:
         futs = {ex.submit(varrer_instituicao, i): i for i in insts}
@@ -378,6 +425,9 @@ def main():
     for r in resultados:
         reg = conhecidas.setdefault(r["sigla"], {"paginas": [], "falhas": {}})
         falhou = {e["url"] for e in r["erros"]}
+        if "sondadas" in r:
+            reg["sondado_em"] = HOJE
+            reg["unidades_sondadas"] = r["sondadas"]
         for u in r["paginas_ead"]:
             if u not in reg["paginas"]:
                 reg["paginas"].append(u); paginas_novas += 1

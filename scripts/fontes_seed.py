@@ -185,6 +185,76 @@ INES|Instituto Nacional de Educação de Surdos|RJ|www.gov.br/ines|
 FIOCRUZ|Fundação Oswaldo Cruz|RJ|portal.fiocruz.br|
 """
 
+# Outros órgãos públicos que selecionam docentes/tutores ou oferecem cursos gratuitos a distância
+OUTROS_ORGAOS = """
+ENAP|Escola Nacional de Administração Pública|DF|www.enap.gov.br|
+FUNDAJ|Fundação Joaquim Nabuco|PE|www.gov.br/fundaj/pt-br|
+UNA-SUS|Universidade Aberta do SUS|DF|www.unasus.gov.br|
+UnAC-ES|Universidade Aberta Capixaba (SECTI-ES)|ES|secti.es.gov.br|
+ESP-CE|Escola de Saúde Pública do Ceará|CE|www.esp.ce.gov.br|
+ESP-MG|Escola de Saúde Pública de Minas Gerais|MG|www.esp.mg.gov.br|
+FIOCRUZ-CV|Campus Virtual Fiocruz|RJ|campusvirtual.fiocruz.br|
+"""
+
+# Unidades de EaD conhecidas por instituição (núcleos, centros, secretarias, superintendências, diretorias,
+# portais de seleção e faculdades/campi que publicam editais de EaD). Endereços confirmados em editais
+# publicados; o robô lê todas e descarta, depois de 3 falhas seguidas, as que deixarem de responder.
+UNIDADES = {
+    "UNIFAP": ["https://www2.unifap.br/ead/"],
+    "UFAM": ["https://ced.ufam.edu.br/", "https://www.fic.ufam.edu.br/"],
+    "UFPA": ["https://aedi.ufpa.br/", "https://nitae.ufpa.br/"],
+    "UFOPA": ["https://oriximina.ufopa.edu.br/"],
+    "UNIFESSPA": ["https://editais.unifesspa.edu.br/"],
+    "UNIR": ["https://processoseletivo.unir.br/", "https://dired.unir.br/"],
+    "UFRR": ["https://editais.ufrr.br/", "https://www.nead.ufrr.br/", "https://ensino.nead.ufrr.br/"],
+    "UFAL": ["https://cied.ufal.br/"],
+    "UFBA": ["https://sead.ufba.br/"],
+    "UNILAB": ["https://unilab.edu.br/iead/", "https://iead.unilab.edu.br/"],
+    "UFC": ["https://virtual.ufc.br/"],
+    "UFPE": ["https://www.ufpe.br/ead/editais", "https://www.ufpe.br/ead"],
+    "UFPB": ["https://www.sead.ufpb.br/sead/", "https://www.ccsa.ufpb.br/bap/", "https://www.cchla.ufpb.br/libras/"],
+    "UNIVASF": ["https://portais.univasf.edu.br/sead", "https://ps.univasf.edu.br/"],
+    "UFS": ["https://sitecesad.ufs.br/", "https://cesad.ufs.br/"],
+    "UFG": ["https://ciar.ufg.br/"],
+    "UFMT": ["https://setec.ufmt.br/uab/selecaobolsauab/", "https://setec.ufmt.br/"],
+    "UFGD": ["https://portal.faead.ufgd.edu.br/"],
+    "UFMS": ["https://sead.ufms.br/"],
+    "UFJF": ["https://www.cead.ufjf.br/"],
+    "UFOP": ["https://cead.ufop.br/"],
+    "UFU": ["https://fagen.ufu.br/", "https://faces.ufu.br/"],
+    "UFSJ": ["https://nead.ufsj.edu.br/"],
+    "UNIFEI": ["https://ceduc.unifei.edu.br/"],
+    "UFF": ["https://cead.uff.br/"],
+    "UNIRIO": ["https://www.unirio.br/cead/"],
+    "UFABC": ["https://netel.ufabc.edu.br/"],
+    "UFPR": ["https://cipead.ufpr.br/"],
+    "UTFPR": ["https://ead.utfpr.edu.br/"],
+    "UFSM": ["https://www.ufsm.br/orgaos-suplementares/nte"],
+    "UFMA": ["https://seletivos.dted.ufma.br/"],
+    "FURG": ["https://sinsc.furg.br/"],
+    "UFRGS": ["https://www.ufrgs.br/plageder/", "https://www.ufrgs.br/gip/", "https://www.ufrgs.br/litoral/editais-2026/"],
+    "UFPel": ["https://wp.ufpel.edu.br/egpuab/"],
+    "IFAM": ["https://ead.ifam.edu.br/", "https://ead2.ifam.edu.br/"],
+    "IFAL": ["https://www2.ifal.edu.br/o-ifal/ensino/editais"],
+    "IFPE": ["https://selecoes.ead.ifpe.edu.br/", "https://ead.ifpe.edu.br/"],
+    "IFG": ["https://selecao.ifg.edu.br/"],
+    "IF Baiano": ["https://concurso.ifbaiano.edu.br/"],
+    "IFES": ["https://cefor.ifes.edu.br/"],
+    "IFTO": ["https://www.ifto.edu.br/cread"],
+    "IFRN": ["https://ead.ifrn.edu.br/"],
+    "IFRS": ["https://ead.ifrs.edu.br/"],
+    "IFSULDEMINAS": ["https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2"],
+    "UEPA": ["https://www.uepa.br/pt-br/editais"],
+    "UERN": ["https://dead.uern.br/"],
+    "UECE": ["https://www.uece.br/sate/"],
+    "UESPI": ["https://neadseletivos.uespi.br/"],
+    "UEMA": ["https://uemanet.uema.br/"],
+    "UEPG": ["https://nutead.uepg.br/"],
+    "UNIOESTE": ["https://www.unioeste.br/portal/neaduni"],
+    "UNIMONTES": ["https://www.cead.unimontes.br/"],
+    "UEG": ["https://www.ueg.br/cear"],
+}
+
 # Siglas usadas pela CAPES/UAB ou pela ABRUEM que correspondem a instituições já na base
 ALIASES = {"CEFET/RJ": ["CEFET-RJ"], "UFPI": ["FUFPI"], "IFF": ["IF FLUMINENSE"], "IFSertãoPE": ["IF SERTÃO-PE"],
            "IF Baiano": ["IFBAIANO"], "IFC": ["IFCATARINENSE"], "IFFar": ["IFFARROUPILHA"], "IF Goiano": ["IFGOIANO"],
@@ -229,8 +299,12 @@ def parse(block, categoria):
 
 
 inst_ = (parse(FEDERAIS, "Universidade federal") + parse(IFS, "Instituto Federal, CEFET ou Colégio Pedro II")
-        + parse(ESTADUAIS, "Universidade estadual ou municipal") + parse(OUTRAS_UAB, "Outra instituição pública da UAB"))
-inst = [dict(i, aliases=ALIASES.get(i["sigla"], [])) for i in inst_]
+        + parse(ESTADUAIS, "Universidade estadual ou municipal") + parse(OUTRAS_UAB, "Outra instituição pública da UAB")
+        + parse(OUTROS_ORGAOS, "Outro órgão público com EaD"))
+inst = []
+for i in inst_:
+    uni = ([i["ead_url"]] if i["ead_url"] else []) + [u for u in UNIDADES.get(i["sigla"], []) if u != i["ead_url"]]
+    inst.append(dict(i, aliases=ALIASES.get(i["sigla"], []), unidades_ead=uni, ead_url=uni[0] if uni else None))
 fontes = {"listas_mestras": LISTAS,
           "portais": [{"nome": n, "url": u} for n, u in PORTAIS],
           "instituicoes": inst}
