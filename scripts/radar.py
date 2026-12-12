@@ -126,9 +126,9 @@ def classificar(texto: str, href: str):
 
 
 SONDA_HOSTS = ["ead", "nead", "sead", "cead", "dead", "cread", "uab", "ead2", "nte", "nutead", "cefor", "virtual",
-               "cied", "ced", "diread", "dired", "ntead", "uaberta", "sedis", "aedi", "cipead", "setec"]
+               "cied", "ced", "diread", "dired", "ntead", "uaberta", "sedis", "aedi", "cipead", "setec", "editais", "documentos", "qselecao", "concursos", "seletivos", "selecoes.ead"]
 SONDA_PATHS = ["/ead", "/ead/", "/nead", "/sead", "/cead", "/dead", "/uab", "/cread", "/diread", "/educacao-a-distancia",
-               "/portal/ead", "/institucional/ead"]
+               "/portal/ead", "/institucional/ead", "/editais-cead", "/ead-editais", "/iead", "/dted/editais", "/editais-de-concursos-e-processos-seletivos", "/selecoes"]
 RE_PAG_EAD = re.compile(r"educacao (aberta e )?a distancia|\bead\b|\buab\b|universidade aberta|ensino a distancia")
 
 

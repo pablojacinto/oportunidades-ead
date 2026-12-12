@@ -1,5 +1,11 @@
 {
- "ultima_conferencia_manual": "2026-12-10",
+ "ultima_conferencia_manual": "2026-12-12",
  "ultima_rodada_automatica": "2026-12-11",
- "ultima_atualizacao": "2026-12-11T01:46"
+ "ultima_atualizacao": "2026-12-11T01:46",
+ "bloco_conferido": {
+  "bloco": 1,
+  "nome": "Nordeste",
+  "data": "2026-12-12",
+  "proximo": 2
+ }
 }

@@ -208,14 +208,14 @@ UNIDADES = {
     "UNIFESSPA": ["https://editais.unifesspa.edu.br/"],
     "UNIR": ["https://processoseletivo.unir.br/", "https://dired.unir.br/"],
     "UFRR": ["https://editais.ufrr.br/", "https://www.nead.ufrr.br/", "https://ensino.nead.ufrr.br/"],
-    "UFAL": ["https://cied.ufal.br/"],
+    "UFAL": ["https://cied.ufal.br/", "https://editais.ufal.br/"],
     "UFBA": ["https://sead.ufba.br/"],
-    "UNILAB": ["https://unilab.edu.br/iead/", "https://iead.unilab.edu.br/"],
+    "UNILAB": ["https://unilab.edu.br/iead/", "https://iead.unilab.edu.br/", "https://unilab.edu.br/iead/editais-em-andamento-iead/"],
     "UFC": ["https://virtual.ufc.br/"],
     "UFPE": ["https://www.ufpe.br/ead/editais", "https://www.ufpe.br/ead", "https://ead.ufpe.br/"],
-    "UFPB": ["https://www.sead.ufpb.br/sead/", "https://cchsa.ufpb.br/", "https://www.ctdr.ufpb.br/sead/", "https://www.ccsa.ufpb.br/bap/", "https://www.cchla.ufpb.br/libras/"],
+    "UFPB": ["https://www.sead.ufpb.br/sead/", "https://cchsa.ufpb.br/", "https://www.ctdr.ufpb.br/sead/", "https://www.ccsa.ufpb.br/bap/", "https://www.cchla.ufpb.br/libras/", "https://www.sead.ufpb.br/sead/contents/paginas/processos-seletivos-uab-professor-formador/2026"],
     "UNIVASF": ["https://portais.univasf.edu.br/sead", "https://ps.univasf.edu.br/"],
-    "UFS": ["https://sitecesad.ufs.br/", "https://cesad.ufs.br/"],
+    "UFS": ["https://sitecesad.ufs.br/", "https://cesad.ufs.br/", "https://www.sigaa.ufs.br/sigaa/public/processo_seletivo/lista.jsf"],
     "UFG": ["https://ciar.ufg.br/"],
     "UFMT": ["https://setec.ufmt.br/uab/selecaobolsauab/", "https://setec.ufmt.br/"],
     "UFGD": ["https://portal.faead.ufgd.edu.br/"],
@@ -231,12 +231,12 @@ UNIDADES = {
     "UFPR": ["https://cipead.ufpr.br/"],
     "UTFPR": ["https://ead.utfpr.edu.br/"],
     "UFSM": ["https://www.ufsm.br/orgaos-suplementares/nte"],
-    "UFMA": ["https://seletivos.dted.ufma.br/"],
+    "UFMA": ["https://seletivos.dted.ufma.br/", "https://portalpadrao.ufma.br/dted/editais"],
     "FURG": ["https://sinsc.furg.br/"],
     "UFRGS": ["https://www.ufrgs.br/plageder/", "https://www.ufrgs.br/gip/", "https://www.ufrgs.br/litoral/editais-2026/"],
     "UFPel": ["https://wp.ufpel.edu.br/egpuab/"],
     "IFAM": ["https://ead.ifam.edu.br/", "https://ead2.ifam.edu.br/"],
-    "IFAL": ["https://www2.ifal.edu.br/o-ifal/ensino/editais"],
+    "IFAL": ["https://www2.ifal.edu.br/o-ifal/ensino/editais", "https://www2.ifal.edu.br/o-ifal/ensino/editais/2026"],
     "IFPE": ["https://selecoes.ead.ifpe.edu.br/", "https://portal.ifpe.edu.br/ead/"],
     "IFG": ["https://selecao.ifg.edu.br/"],
     "IF Baiano": ["https://concurso.ifbaiano.edu.br/", "https://ifbaiano.edu.br/portal/concursos/"],
@@ -246,7 +246,7 @@ UNIDADES = {
     "IFRS": ["https://ead.ifrs.edu.br/"],
     "IFSULDEMINAS": ["https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2"],
     "UEPA": ["https://www.uepa.br/pt-br/editais"],
-    "UERN": ["https://dead.uern.br/"],
+    "UERN": ["https://dead.uern.br/", "https://dead.uern.br/selecoes"],
     "UECE": ["https://www.uece.br/sate/"],
     "UESPI": ["https://neadseletivos.uespi.br/"],
     "UEMA": ["https://uemanet.uema.br/"],
@@ -255,7 +255,7 @@ UNIDADES = {
     "UNIMONTES": ["https://www.cead.unimontes.br/"],
     "UEG": ["https://www.ueg.br/cear"],
     "IFB": ["https://www.ifb.edu.br/ead"],
-    "IFBA": ["https://portal.ifba.edu.br/prpgi/editais"],
+    "IFBA": ["https://portal.ifba.edu.br/prpgi/editais", "https://portal.ifba.edu.br/ead/uab"],
     "IFPB": ["https://www.ifpb.edu.br/ead/processos-seletivos/editais-uab", "https://www.ifpb.edu.br/ead"],
     "UNICENTRO": ["https://www3.unicentro.br/"],
     "IBC": ["https://www.gov.br/ibc/pt-br/selecoes-e-concursos/processos-seletivos"],
@@ -263,7 +263,15 @@ UNIDADES = {
     "UEMS": ["https://ead4.uems.br/"],
     "UNITINS": ["https://www.unitins.br/concursos/publico"],
     "UESC": ["https://nead.uesc.br/", "https://uesc.br/selecao_ead/"],
-    "UESB": ["https://www.uesb.br/cead/", "https://www.uesb.br/editais/"],
+    "UESB": ["https://www.uesb.br/cead/", "https://www.uesb.br/editais/", "https://cead.uesb.br/editais/"],
+    "UFRB": ["https://www.ufrb.edu.br/cfp/"],
+    "UFCA": ["https://www.ufca.edu.br/cursos/educacao-a-distancia/centro-de-educacao-a-distancia/editais-e-selecoes/"],
+    "UFRPE": ["https://www.ead.ufrpe.br/pt-br/ead-editais"],
+    "UFPI": ["https://ufpi.br/editais-cead"],
+    "UFRN": ["https://sedis.ufrn.br/editais/"],
+    "UFERSA": ["https://nead.ufersa.edu.br/"],
+    "UFCG": ["https://portal.ufcg.edu.br/editais-de-concursos-e-processos-seletivos/"],
+    "IFCE": ["https://qselecao.ifce.edu.br/", "https://portal.ifce.edu.br/campus/reitoria/trabalhe-no-ifce/"],
 }
 
 # Siglas usadas pela CAPES/UAB ou pela ABRUEM que correspondem a instituições já na base
@@ -312,10 +320,12 @@ def parse(block, categoria):
 inst_ = (parse(FEDERAIS, "Universidade federal") + parse(IFS, "Instituto Federal, CEFET ou Colégio Pedro II")
         + parse(ESTADUAIS, "Universidade estadual ou municipal") + parse(OUTRAS_UAB, "Outra instituição pública da UAB")
         + parse(OUTROS_ORGAOS, "Outro órgão público com EaD"))
+BLOCOS = json.load(open(ROOT / "data" / "blocos.json", encoding="utf-8"))["blocos"] if (ROOT / "data" / "blocos.json").exists() else []
+BLOCO_UF = {uf: b["bloco"] for b in BLOCOS for uf in b["ufs"]}
 inst = []
 for i in inst_:
     uni = ([i["ead_url"]] if i["ead_url"] else []) + [u for u in UNIDADES.get(i["sigla"], []) if u != i["ead_url"]]
-    inst.append(dict(i, aliases=ALIASES.get(i["sigla"], []), unidades_ead=uni, ead_url=uni[0] if uni else None))
+    inst.append(dict(i, aliases=ALIASES.get(i["sigla"], []), unidades_ead=uni, ead_url=uni[0] if uni else None, bloco=BLOCO_UF.get(i["uf"])))
 fontes = {"listas_mestras": LISTAS,
           "portais": [{"nome": n, "url": u} for n, u in PORTAIS],
           "instituicoes": inst}

@@ -1,5 +1,10 @@
 [
  {
+  "data": "2026-12-12",
+  "tipo": "conferência manual",
+  "observacoes": "Bloco 1 (Nordeste): busca por domínio em ~35 instituições; 6 seleções novas (1 aberta: UFERSA 013/2026); 11 páginas oficiais novas ensinadas ao robô."
+ },
+ {
   "data": "2026-12-11",
   "tipo": "automática",
   "instituicoes_na_base": 174,

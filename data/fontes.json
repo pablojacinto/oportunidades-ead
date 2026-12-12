@@ -106,7 +106,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ead.ufac.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UNIFAP",
@@ -118,7 +119,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www2.unifap.br/ead/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFAM",
@@ -131,7 +133,8 @@
    "unidades_ead": [
     "https://ced.ufam.edu.br/",
     "https://www.fic.ufam.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFPA",
@@ -144,7 +147,8 @@
    "unidades_ead": [
     "https://aedi.ufpa.br/",
     "https://nitae.ufpa.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFOPA",
@@ -156,7 +160,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://oriximina.ufopa.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UNIFESSPA",
@@ -168,7 +173,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://editais.unifesspa.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFRA",
@@ -178,7 +184,8 @@
    "url": "https://novo.ufra.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UNIR",
@@ -191,7 +198,8 @@
    "unidades_ead": [
     "https://processoseletivo.unir.br/",
     "https://dired.unir.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFRR",
@@ -205,7 +213,8 @@
     "https://editais.ufrr.br/",
     "https://www.nead.ufrr.br/",
     "https://ensino.nead.ufrr.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFT",
@@ -215,7 +224,8 @@
    "url": "https://www.uft.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UFNT",
@@ -225,7 +235,8 @@
    "url": "https://www.ufnt.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UFAL",
@@ -236,8 +247,10 @@
    "ead_url": "https://cied.ufal.br/",
    "aliases": [],
    "unidades_ead": [
-    "https://cied.ufal.br/"
-   ]
+    "https://cied.ufal.br/",
+    "https://editais.ufal.br/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFBA",
@@ -249,7 +262,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://sead.ufba.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFRB",
@@ -260,8 +274,10 @@
    "ead_url": "https://www2.ufrb.edu.br/ead/",
    "aliases": [],
    "unidades_ead": [
-    "https://www2.ufrb.edu.br/ead/"
-   ]
+    "https://www2.ufrb.edu.br/ead/",
+    "https://www.ufrb.edu.br/cfp/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFSB",
@@ -271,7 +287,8 @@
    "url": "https://ufsb.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UFOB",
@@ -281,7 +298,8 @@
    "url": "https://ufob.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UNILAB",
@@ -293,8 +311,10 @@
    "aliases": [],
    "unidades_ead": [
     "https://unilab.edu.br/iead/",
-    "https://iead.unilab.edu.br/"
-   ]
+    "https://iead.unilab.edu.br/",
+    "https://unilab.edu.br/iead/editais-em-andamento-iead/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFC",
@@ -306,7 +326,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://virtual.ufc.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFCA",
@@ -314,9 +335,12 @@
    "categoria": "Universidade federal",
    "uf": "CE",
    "url": "https://www.ufca.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://www.ufca.edu.br/cursos/educacao-a-distancia/centro-de-educacao-a-distancia/editais-e-selecoes/",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://www.ufca.edu.br/cursos/educacao-a-distancia/centro-de-educacao-a-distancia/editais-e-selecoes/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFMA",
@@ -328,8 +352,10 @@
    "aliases": [],
    "unidades_ead": [
     "https://portalpadrao.ufma.br/dted",
-    "https://seletivos.dted.ufma.br/"
-   ]
+    "https://seletivos.dted.ufma.br/",
+    "https://portalpadrao.ufma.br/dted/editais"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFPB",
@@ -345,8 +371,10 @@
     "https://cchsa.ufpb.br/",
     "https://www.ctdr.ufpb.br/sead/",
     "https://www.ccsa.ufpb.br/bap/",
-    "https://www.cchla.ufpb.br/libras/"
-   ]
+    "https://www.cchla.ufpb.br/libras/",
+    "https://www.sead.ufpb.br/sead/contents/paginas/processos-seletivos-uab-professor-formador/2026"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFCG",
@@ -354,9 +382,12 @@
    "categoria": "Universidade federal",
    "uf": "PB",
    "url": "https://portal.ufcg.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://portal.ufcg.edu.br/editais-de-concursos-e-processos-seletivos/",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://portal.ufcg.edu.br/editais-de-concursos-e-processos-seletivos/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFPE",
@@ -370,7 +401,8 @@
     "https://www.ufpe.br/ead/editais",
     "https://www.ufpe.br/ead",
     "https://ead.ufpe.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFRPE",
@@ -381,8 +413,10 @@
    "ead_url": "https://www.ead.ufrpe.br/",
    "aliases": [],
    "unidades_ead": [
-    "https://www.ead.ufrpe.br/"
-   ]
+    "https://www.ead.ufrpe.br/",
+    "https://www.ead.ufrpe.br/pt-br/ead-editais"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFAPE",
@@ -392,7 +426,8 @@
    "url": "https://ufape.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UNIVASF",
@@ -405,7 +440,8 @@
    "unidades_ead": [
     "https://portais.univasf.edu.br/sead",
     "https://ps.univasf.edu.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFPI",
@@ -418,8 +454,10 @@
     "FUFPI"
    ],
    "unidades_ead": [
-    "https://ufpi.br/cead"
-   ]
+    "https://ufpi.br/cead",
+    "https://ufpi.br/editais-cead"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFDPar",
@@ -429,7 +467,8 @@
    "url": "https://ufdpar.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UFRN",
@@ -440,8 +479,10 @@
    "ead_url": "https://sedis.ufrn.br/",
    "aliases": [],
    "unidades_ead": [
-    "https://sedis.ufrn.br/"
-   ]
+    "https://sedis.ufrn.br/",
+    "https://sedis.ufrn.br/editais/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFERSA",
@@ -449,9 +490,12 @@
    "categoria": "Universidade federal",
    "uf": "RN",
    "url": "https://ufersa.edu.br/",
-   "ead_url": null,
+   "ead_url": "https://nead.ufersa.edu.br/",
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [
+    "https://nead.ufersa.edu.br/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFS",
@@ -463,8 +507,10 @@
    "aliases": [],
    "unidades_ead": [
     "https://sitecesad.ufs.br/",
-    "https://cesad.ufs.br/"
-   ]
+    "https://cesad.ufs.br/",
+    "https://www.sigaa.ufs.br/sigaa/public/processo_seletivo/lista.jsf"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UFG",
@@ -476,7 +522,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ciar.ufg.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFJ",
@@ -486,7 +533,8 @@
    "url": "https://portalufj.jatai.ufg.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UFCAT",
@@ -496,7 +544,8 @@
    "url": "https://ufcat.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UFMT",
@@ -509,7 +558,8 @@
    "unidades_ead": [
     "https://setec.ufmt.br/uab/selecaobolsauab/",
     "https://setec.ufmt.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFR",
@@ -519,7 +569,8 @@
    "url": "https://ufr.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UFMS",
@@ -532,7 +583,8 @@
    "unidades_ead": [
     "https://sead.ufms.br/",
     "https://agead.ufms.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFGD",
@@ -544,7 +596,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://portal.faead.ufgd.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UnB",
@@ -556,7 +609,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://cead.unb.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UFES",
@@ -568,7 +622,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://sead.ufes.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFMG",
@@ -580,7 +635,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ufmg.br/dedd/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFOP",
@@ -592,7 +648,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://cead.ufop.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFJF",
@@ -604,7 +661,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.cead.ufjf.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFLA",
@@ -614,7 +672,8 @@
    "url": "https://ufla.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UFV",
@@ -626,7 +685,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.cead.ufv.br/site/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFU",
@@ -639,7 +699,8 @@
    "unidades_ead": [
     "https://fagen.ufu.br/",
     "https://faces.ufu.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFTM",
@@ -649,7 +710,8 @@
    "url": "https://www.uftm.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UFSJ",
@@ -661,7 +723,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://nead.ufsj.edu.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UNIFAL-MG",
@@ -673,7 +736,8 @@
    "aliases": [
     "UNIFAL"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UNIFEI",
@@ -685,7 +749,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ceduc.unifei.edu.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFVJM",
@@ -697,7 +762,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ead.ufvjm.edu.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFRJ",
@@ -707,7 +773,8 @@
    "url": "https://ufrj.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UFF",
@@ -719,7 +786,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://cead.uff.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UFRRJ",
@@ -729,7 +797,8 @@
    "url": "https://portal.ufrrj.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UNIRIO",
@@ -741,7 +810,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.unirio.br/cead/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UNIFESP",
@@ -753,7 +823,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://site.unifesp.br/uab/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFSCar",
@@ -765,7 +836,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.sead.ufscar.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFABC",
@@ -777,7 +849,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://netel.ufabc.edu.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFPR",
@@ -789,7 +862,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://cipead.ufpr.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UTFPR",
@@ -801,7 +875,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ead.utfpr.edu.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UNILA",
@@ -811,7 +886,8 @@
    "url": "https://portal.unila.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UFSC",
@@ -823,7 +899,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://uab.ufsc.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFFS",
@@ -833,7 +910,8 @@
    "url": "https://www.uffs.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UFRGS",
@@ -848,7 +926,8 @@
     "https://www.ufrgs.br/plageder/",
     "https://www.ufrgs.br/gip/",
     "https://www.ufrgs.br/litoral/editais-2026/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFSM",
@@ -860,7 +939,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ufsm.br/orgaos-suplementares/nte"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UFPel",
@@ -873,7 +953,8 @@
    "unidades_ead": [
     "https://wp.ufpel.edu.br/cpted/",
     "https://wp.ufpel.edu.br/egpuab/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "FURG",
@@ -886,7 +967,8 @@
    "unidades_ead": [
     "https://sead.furg.br/editais",
     "https://sinsc.furg.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UNIPAMPA",
@@ -896,7 +978,8 @@
    "url": "https://unipampa.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UFCSPA",
@@ -906,7 +989,8 @@
    "url": "https://ufcspa.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "IFAC",
@@ -916,7 +1000,8 @@
    "url": "https://www.ifac.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFAL",
@@ -927,8 +1012,10 @@
    "ead_url": "https://www2.ifal.edu.br/o-ifal/ensino/editais",
    "aliases": [],
    "unidades_ead": [
-    "https://www2.ifal.edu.br/o-ifal/ensino/editais"
-   ]
+    "https://www2.ifal.edu.br/o-ifal/ensino/editais",
+    "https://www2.ifal.edu.br/o-ifal/ensino/editais/2026"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFAP",
@@ -938,7 +1025,8 @@
    "url": "https://portal.ifap.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFAM",
@@ -951,7 +1039,8 @@
    "unidades_ead": [
     "https://ead.ifam.edu.br/",
     "https://ead2.ifam.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "IFBA",
@@ -962,8 +1051,10 @@
    "ead_url": "https://portal.ifba.edu.br/prpgi/editais",
    "aliases": [],
    "unidades_ead": [
-    "https://portal.ifba.edu.br/prpgi/editais"
-   ]
+    "https://portal.ifba.edu.br/prpgi/editais",
+    "https://portal.ifba.edu.br/ead/uab"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IF Baiano",
@@ -978,7 +1069,8 @@
    "unidades_ead": [
     "https://concurso.ifbaiano.edu.br/",
     "https://ifbaiano.edu.br/portal/concursos/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFCE",
@@ -989,8 +1081,11 @@
    "ead_url": "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/",
    "aliases": [],
    "unidades_ead": [
-    "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/"
-   ]
+    "https://portal.ifce.edu.br/institucional/ead/processos-seletivos/",
+    "https://qselecao.ifce.edu.br/",
+    "https://portal.ifce.edu.br/campus/reitoria/trabalhe-no-ifce/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFB",
@@ -1002,7 +1097,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ifb.edu.br/ead"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "IFES",
@@ -1014,7 +1110,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://cefor.ifes.edu.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "IFG",
@@ -1027,7 +1124,8 @@
    "unidades_ead": [
     "https://www.ifg.edu.br/concursos/selecao-de-bolsistas-ead",
     "https://selecao.ifg.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "IF Goiano",
@@ -1039,7 +1137,8 @@
    "aliases": [
     "IFGOIANO"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFMA",
@@ -1049,7 +1148,8 @@
    "url": "https://portal.ifma.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "IFMG",
@@ -1061,7 +1161,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://plone.ifmg.edu.br/portal/educacao-a-distancia"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "IFNMG",
@@ -1071,7 +1172,8 @@
    "url": "https://www.ifnmg.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "IFSULDEMINAS",
@@ -1083,7 +1185,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "IF Sudeste MG",
@@ -1096,7 +1199,8 @@
     "IFSEMG",
     "IFSUDESTEMG"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "IFTM",
@@ -1106,7 +1210,8 @@
    "url": "https://iftm.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "IFMT",
@@ -1116,7 +1221,8 @@
    "url": "https://ifmt.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFMS",
@@ -1126,7 +1232,8 @@
    "url": "https://www.ifms.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFPA",
@@ -1136,7 +1243,8 @@
    "url": "https://ifpa.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFPB",
@@ -1149,7 +1257,8 @@
    "unidades_ead": [
     "https://www.ifpb.edu.br/ead/processos-seletivos/editais-uab",
     "https://www.ifpb.edu.br/ead"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFPE",
@@ -1162,7 +1271,8 @@
    "unidades_ead": [
     "https://selecoes.ead.ifpe.edu.br/",
     "https://portal.ifpe.edu.br/ead/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFSertãoPE",
@@ -1176,7 +1286,8 @@
    ],
    "unidades_ead": [
     "https://ifsertaope.edu.br/ead/editais/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFPI",
@@ -1186,7 +1297,8 @@
    "url": "https://www.ifpi.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "IFPR",
@@ -1196,7 +1308,8 @@
    "url": "https://ifpr.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "IFRJ",
@@ -1206,7 +1319,8 @@
    "url": "https://portal.ifrj.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "IFF",
@@ -1218,7 +1332,8 @@
    "aliases": [
     "IF FLUMINENSE"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "IFRN",
@@ -1230,7 +1345,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ead.ifrn.edu.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "IFRS",
@@ -1242,7 +1358,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ead.ifrs.edu.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "IFFar",
@@ -1254,7 +1371,8 @@
    "aliases": [
     "IFFARROUPILHA"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "IFSul",
@@ -1264,7 +1382,8 @@
    "url": "https://www.ifsul.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "IFRO",
@@ -1274,7 +1393,8 @@
    "url": "https://portal.ifro.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "IFRR",
@@ -1286,7 +1406,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://sgc.ifrr.edu.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "IFSC",
@@ -1298,7 +1419,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ifsc.edu.br/editais-ead"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "IFC",
@@ -1312,7 +1434,8 @@
    ],
    "unidades_ead": [
     "https://editais.ifc.edu.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "IFSP",
@@ -1324,7 +1447,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://concursopublico.ifsp.edu.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "IFS",
@@ -1334,7 +1458,8 @@
    "url": "https://www.ifs.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "IFTO",
@@ -1346,7 +1471,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ifto.edu.br/cread"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "CEFET-MG",
@@ -1356,7 +1482,8 @@
    "url": "https://www.cefetmg.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "CEFET/RJ",
@@ -1370,7 +1497,8 @@
    ],
    "unidades_ead": [
     "https://processoseletivo.cefet-rj.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "CPII",
@@ -1380,7 +1508,8 @@
    "url": "https://www.cp2.g12.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UEA",
@@ -1392,7 +1521,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://selecao1.uea.edu.br/?area=10&dest=lista"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UERR",
@@ -1402,7 +1532,8 @@
    "url": "https://www.uerr.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UEAP",
@@ -1412,7 +1543,8 @@
    "url": "https://www.ueap.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UEPA",
@@ -1424,7 +1556,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.uepa.br/pt-br/editais"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UNITINS",
@@ -1436,7 +1569,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.unitins.br/concursos/publico"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UNIRG",
@@ -1446,7 +1580,8 @@
    "url": "https://www.unirg.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UNEMAT",
@@ -1458,7 +1593,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://dead.unemat.br/portal/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UEMS",
@@ -1470,7 +1606,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://ead4.uems.br/"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UEG",
@@ -1482,7 +1619,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.ueg.br/cear"
-   ]
+   ],
+   "bloco": 2
   },
   {
    "sigla": "UEMA",
@@ -1494,7 +1632,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://uemanet.uema.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UEMASUL",
@@ -1504,7 +1643,8 @@
    "url": "https://www.uemasul.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UESPI",
@@ -1516,7 +1656,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://neadseletivos.uespi.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UECE",
@@ -1528,7 +1669,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.uece.br/sate/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UVA",
@@ -1540,7 +1682,8 @@
    "aliases": [
     "UVA-CE"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "URCA",
@@ -1550,7 +1693,8 @@
    "url": "https://www.urca.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UERN",
@@ -1561,8 +1705,10 @@
    "ead_url": "https://dead.uern.br/",
    "aliases": [],
    "unidades_ead": [
-    "https://dead.uern.br/"
-   ]
+    "https://dead.uern.br/",
+    "https://dead.uern.br/selecoes"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UEPB",
@@ -1572,7 +1718,8 @@
    "url": "https://uepb.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UPE",
@@ -1582,7 +1729,8 @@
    "url": "https://www.upe.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UNCISAL",
@@ -1592,7 +1740,8 @@
    "url": "https://www.uncisal.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UNEAL",
@@ -1604,7 +1753,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.uneal.edu.br/nead"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UNEB",
@@ -1616,7 +1766,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://unead.uneb.br/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UEFS",
@@ -1626,7 +1777,8 @@
    "url": "https://www.uefs.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UESB",
@@ -1638,8 +1790,10 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.uesb.br/cead/",
-    "https://www.uesb.br/editais/"
-   ]
+    "https://www.uesb.br/editais/",
+    "https://cead.uesb.br/editais/"
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UESC",
@@ -1652,7 +1806,8 @@
    "unidades_ead": [
     "https://nead.uesc.br/",
     "https://uesc.br/selecao_ead/"
-   ]
+   ],
+   "bloco": 1
   },
   {
    "sigla": "UEMG",
@@ -1664,7 +1819,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.uemg.br/publicacoes"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UNIMONTES",
@@ -1676,7 +1832,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.cead.unimontes.br/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "UERJ",
@@ -1686,7 +1843,8 @@
    "url": "https://www.uerj.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "UENF",
@@ -1696,7 +1854,8 @@
    "url": "https://uenf.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "CECIERJ",
@@ -1710,7 +1869,8 @@
     "https://cecierj.edu.br/consorcio-cederj/trabalhe-conosco/tutoria/",
     "https://extensao.cecierj.edu.br/trabalhe-conosco/",
     "https://www.cecierj.edu.br/consorcio-cederj/trabalhe-conosco/diretoria-de-material-didatico/"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "USP",
@@ -1720,7 +1880,8 @@
    "url": "https://www5.usp.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UNESP",
@@ -1732,7 +1893,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://processoseletivo.ead.unesp.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UNICAMP",
@@ -1742,7 +1904,8 @@
    "url": "https://unicamp.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UNIVESP",
@@ -1752,7 +1915,8 @@
    "url": "https://univesp.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "FAMERP",
@@ -1762,7 +1926,8 @@
    "url": "https://www.famerp.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "FAMEMA",
@@ -1772,7 +1937,8 @@
    "url": "https://www.famema.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "USCS",
@@ -1782,7 +1948,8 @@
    "url": "https://www.uscs.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UNITAU",
@@ -1792,7 +1959,8 @@
    "url": "https://unitau.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UEL",
@@ -1804,7 +1972,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://sites.uel.br/nead/editais/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UEM",
@@ -1816,7 +1985,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.nead.uem.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UEPG",
@@ -1828,7 +1998,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://nutead.uepg.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UNICENTRO",
@@ -1841,7 +2012,8 @@
    "unidades_ead": [
     "https://ead.unicentro.br/editais/",
     "https://www3.unicentro.br/"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UNIOESTE",
@@ -1853,7 +2025,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.unioeste.br/portal/neaduni"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "UENP",
@@ -1863,7 +2036,8 @@
    "url": "https://uenp.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UNESPAR",
@@ -1873,7 +2047,8 @@
    "url": "https://unespar.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UDESC",
@@ -1885,7 +2060,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.udesc.br/cead"
-   ]
+   ],
+   "bloco": 4
   },
   {
    "sigla": "FURB",
@@ -1895,7 +2071,8 @@
    "url": "https://www.furb.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UERGS",
@@ -1905,7 +2082,8 @@
    "url": "https://www.uergs.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UnDF",
@@ -1915,7 +2093,8 @@
    "url": "https://www.undf.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UniRV",
@@ -1925,7 +2104,8 @@
    "url": "https://www.unirv.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UNIFIMES",
@@ -1935,7 +2115,8 @@
    "url": "https://www.unifimes.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UNICERRADO",
@@ -1945,7 +2126,8 @@
    "url": "https://www.unicerrado.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UNIFAI",
@@ -1955,7 +2137,8 @@
    "url": "https://www.unifai.edu.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "Uni-FACEF",
@@ -1967,7 +2150,8 @@
    "aliases": [
     "UNIFACEF"
    ],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "UNIFAE",
@@ -1977,7 +2161,8 @@
    "url": "https://www.fae.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 4
   },
   {
    "sigla": "IBC",
@@ -1989,7 +2174,8 @@
    "aliases": [],
    "unidades_ead": [
     "https://www.gov.br/ibc/pt-br/selecoes-e-concursos/processos-seletivos"
-   ]
+   ],
+   "bloco": 3
   },
   {
    "sigla": "INES",
@@ -1999,7 +2185,8 @@
    "url": "https://www.gov.br/ines/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "FIOCRUZ",
@@ -2009,7 +2196,8 @@
    "url": "https://portal.fiocruz.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "ENAP",
@@ -2019,7 +2207,8 @@
    "url": "https://www.enap.gov.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "FUNDAJ",
@@ -2029,7 +2218,8 @@
    "url": "https://www.gov.br/fundaj/pt-br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "UNA-SUS",
@@ -2039,7 +2229,8 @@
    "url": "https://www.unasus.gov.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 2
   },
   {
    "sigla": "UnAC-ES",
@@ -2049,7 +2240,8 @@
    "url": "https://secti.es.gov.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "ESP-CE",
@@ -2059,7 +2251,8 @@
    "url": "https://www.esp.ce.gov.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 1
   },
   {
    "sigla": "ESP-MG",
@@ -2069,7 +2262,8 @@
    "url": "https://www.esp.mg.gov.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   },
   {
    "sigla": "FIOCRUZ-CV",
@@ -2079,7 +2273,8 @@
    "url": "https://campusvirtual.fiocruz.br/",
    "ead_url": null,
    "aliases": [],
-   "unidades_ead": []
+   "unidades_ead": [],
+   "bloco": 3
   }
  ]
 }
