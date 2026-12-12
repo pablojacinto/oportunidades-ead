@@ -1,5 +1,5 @@
 {
- "descricao": "As conferências feitas por Claude pesquisam um bloco por vez, em rodízio (1→2→3→4→1). O robô automático continua lendo todas as instituições nos dias 1 e 15.",
+ "descricao": "Conferências detalhadas de Claude: um bloco a cada 20 dias, em rodízio 1→2→3→4→1 (cada região é revista a cada 80 dias). O robô continua lendo todas as instituições nos dias 1 e 15.",
  "blocos": [
   {
    "bloco": 1,
@@ -52,5 +52,6 @@
     "RS"
    ]
   }
- ]
+ ],
+ "intervalo_dias": 20
 }
