@@ -1,11 +1,11 @@
 {
- "data": "2026-12-11",
+ "data": "2026-12-12",
  "tipo": "automática",
  "instituicoes_na_base": 174,
  "instituicoes_percorridas": 174,
- "instituicoes_lidas": 143,
+ "instituicoes_lidas": 141,
  "com_pagina_ead_localizada": 114,
- "paginas_lidas": 1320,
+ "paginas_lidas": 1362,
  "inacessiveis": [
   {
    "sigla": "CPII",
@@ -102,30 +102,12 @@
    ]
   },
   {
-   "sigla": "IFTM",
-   "uf": "MG",
+   "sigla": "INES",
+   "uf": "RJ",
    "erros": [
     {
-     "url": "https://iftm.edu.br/",
-     "erro": "ConnectTimeout"
-    }
-   ]
-  },
-  {
-   "sigla": "IFTO",
-   "uf": "TO",
-   "erros": [
-    {
-     "url": "https://www.ifto.edu.br/cread",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://portal.ifto.edu.br/cread",
-     "erro": "ConnectTimeout"
-    },
-    {
-     "url": "https://portal.ifto.edu.br/uab",
-     "erro": "ConnectTimeout"
+     "url": "https://www.gov.br/ines/",
+     "erro": "ConnectionError"
     }
    ]
   },
@@ -182,9 +164,41 @@
    ]
   },
   {
+   "sigla": "UERJ",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://www.uerj.br/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UFCA",
+   "uf": "CE",
+   "erros": [
+    {
+     "url": "https://www.ufca.edu.br/cursos/educacao-a-distancia/centro-de-educacao-a-distancia/editais-e-selecoes/",
+     "erro": "ConnectionError"
+    },
+    {
+     "url": "https://www.ufca.edu.br/cursos/educacao-a-distancia/",
+     "erro": "ConnectionError"
+    },
+    {
+     "url": "https://www.ufca.edu.br/instituicao/servicos/centro-de-educacao-a-distancia-cead/",
+     "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
    "sigla": "UFCG",
    "uf": "PB",
    "erros": [
+    {
+     "url": "https://portal.ufcg.edu.br/editais-de-concursos-e-processos-seletivos/",
+     "erro": "ConnectTimeout"
+    },
     {
      "url": "https://portal.ufcg.edu.br/",
      "erro": "ConnectTimeout"
@@ -264,6 +278,16 @@
     {
      "url": "https://www.ufrgs.br/gip/",
      "erro": "ConnectionError"
+    }
+   ]
+  },
+  {
+   "sigla": "UFSB",
+   "uf": "BA",
+   "erros": [
+    {
+     "url": "https://ufsb.edu.br/",
+     "erro": "ReadTimeout"
     }
    ]
   },
@@ -389,17 +413,15 @@
   "IFC",
   "IFPR",
   "IFRS",
-  "INES",
+  "IFTM",
   "UEMASUL",
   "UENF",
-  "UERJ",
   "UFAPE",
   "UFCAT",
   "UFJ",
   "UFLA",
   "UFRJ",
   "UFRN",
-  "UFSB",
   "UNA-SUS",
   "UNESPAR",
   "UNICAMP",
@@ -413,7 +435,7 @@
   {
    "nome": "PCI Concursos",
    "erro": null,
-   "achados": 0
+   "achados": 1
   },
   {
    "nome": "Concursos no Brasil",
@@ -422,7 +444,7 @@
   },
   {
    "nome": "LinkedIn Jobs",
-   "erro": "HTTP 429",
+   "erro": null,
    "achados": 0
   },
   {
@@ -438,7 +460,7 @@
   {
    "nome": "PEBSP: tutor EaD",
    "erro": null,
-   "achados": 6
+   "achados": 5
   },
   {
    "nome": "PEBSP: especializações",
@@ -448,7 +470,7 @@
   {
    "nome": "PEBSP: mestrados",
    "erro": null,
-   "achados": 2
+   "achados": 1
   },
   {
    "nome": "Folha Dirigida / Qconcursos",
@@ -468,7 +490,7 @@
   {
    "nome": "Conecta Professores",
    "erro": null,
-   "achados": 0
+   "achados": 3
   },
   {
    "nome": "InfoEducação",
@@ -492,18 +514,18 @@
   },
   {
    "nome": "Blog Veja História (fonte do Oportunidades Docentes)",
-   "erro": "HTTP 404",
+   "erro": "HTTP 429",
    "achados": 0
   }
  ],
- "candidatos": 988,
- "candidatos_novos": 100,
+ "candidatos": 1010,
+ "candidatos_novos": 91,
  "ampliacao": {
   "instituicoes_novas": [],
   "sem_site_localizado": [],
   "instituicoes_descobertas_total": 0,
-  "paginas_novas_aprendidas": 134,
-  "paginas_conhecidas_total": 1261
+  "paginas_novas_aprendidas": 127,
+  "paginas_conhecidas_total": 1336
  },
  "listas_mestras": {
   "abruem": {
@@ -512,8 +534,49 @@
    "ausentes_na_base": []
   },
   "capes_uab": {
-   "ok": false,
-   "erro": "ReadTimeout"
+   "ok": true,
+   "arquivos": [
+    "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
+    "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
+    "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
+   ],
+   "ies_na_lista": 144,
+   "colunas": [
+    "AN_INICIO_OFERTA",
+    "NM_REGIAO",
+    "SG_UF",
+    "SG_INSTITUICAO_ENSINO",
+    "NM_IES",
+    "DS_TIPO_CURSO",
+    "NM_CURSO",
+    "ST_FORMACAO_PROFESSORES",
+    "NM_SITUACAO_OFERTA",
+    "ID_POLO",
+    "SG_REGIAO_POLO",
+    "SG_UF_POLO",
+    "NM_SITUACAO_POLO",
+    "NM_POLO",
+    "NM_MUNICIPIO_POLO",
+    "DS_ENDERECO_POLO",
+    "NR_ENDERECO_POLO",
+    "NM_BAIRRO_POLO",
+    "NR_DDD_POLO",
+    "NR_TELEFONE_POLO",
+    "DS_EMAIL_POLO",
+    "QT_INGRESSANTES",
+    "QT_MATRICULADOS",
+    "QT_DESVINCULADO",
+    "QT_DESISTENTE",
+    "QT_FALECIDO",
+    "QT_FORMADOS",
+    "QT_TRANCADOS",
+    "QT_RETIDOS_TCC",
+    "QT_TRANSFERIDO",
+    "QT_NAO_CONCLUINTE",
+    "QT_MATRICULA_CANCELADA",
+    "QT_NAO_MATRICULADO_SEMESTRE"
+   ],
+   "ausentes_na_base": []
   },
   "emec": {
    "ok": false,
@@ -535,7 +598,11 @@
    "https://www.fic.ufam.edu.br/",
    "https://www.fic.ufam.edu.br/component/banners/click/122.html",
    "https://www.fic.ufam.edu.br/ultimas-noticias/373-errata-do-edital-de-monitoria-n-001-2027.html",
-   "https://www.fic.ufam.edu.br/ultimas-noticias/372-monitoria-na-fic-edital-abre-oportunidades-para-estudantes-em-2027-1.html"
+   "https://www.fic.ufam.edu.br/ultimas-noticias/372-monitoria-na-fic-edital-abre-oportunidades-para-estudantes-em-2027-1.html",
+   "https://ced.ufam.edu.br/",
+   "https://ced.ufam.edu.br/2013-10-27-00-11-04.html",
+   "http://campusvirtual.ufam.edu.br",
+   "https://ced.ufam.edu.br/legislacao-ead.html"
   ],
   "UFRR": [
    "https://ensino.nead.ufrr.br/",
@@ -667,7 +734,10 @@
    "https://www.ufac.br/site/unidades/niead",
    "https://ead.ufac.br/o-que-e-uab/",
    "https://ead.ufac.br/historico-uab/",
-   "https://ead.ufac.br/tv-niead/"
+   "https://ead.ufac.br/tv-niead/",
+   "https://ead.ufac.br/uab/",
+   "https://ead.ufac.br/editais/",
+   "https://ead.ufac.br/sobre/"
   ],
   "UNIFAP": [
    "https://www2.unifap.br/ead/",
@@ -698,7 +768,8 @@
    "https://nead.ufersa.edu.br",
    "https://portal.nead.ufersa.edu.br/",
    "https://portal.nead.ufersa.edu.br/sysnead",
-   "http://nead.ufersa.edu.br"
+   "http://nead.ufersa.edu.br",
+   "https://nead.ufersa.edu.br/2026/12/04/edital-013-2026-processo-seletivo-para-formacao-de-cadastro-de-reserva-de-bolsista-para-atuacao-como-coordenadora-de-polo-de-apoio-presencial-polo-serra-de-sao-bento/"
   ],
   "UFCG": [],
   "UFJ": [],
@@ -962,7 +1033,8 @@
    "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia",
    "https://ufcspa.edu.br/trabalhe-na-ufcspa",
    "https://ufcspa.edu.br/component/tags/tag/selecao",
-   "https://ufcspa.edu.br/component/tags/tag/edital"
+   "https://ufcspa.edu.br/component/tags/tag/edital",
+   "https://ufcspa.edu.br/trabalhe-na-ufcspa/selecao-de-estagiarios"
   ],
   "UFPel": [
    "https://wp.ufpel.edu.br/cpted/",
@@ -1287,7 +1359,9 @@
    "https://uemanet.uema.br/2026/12/01/da-formacao-a-sala-de-aula-trajetoria-de-egresso-da-uema-destaca-o-papel-da-ead-na-construcao-de-novos-caminhos-profissionais/",
    "https://uemanet.uema.br/2026/11/16/uemanet-abre-selecao-para-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-com-bolsa-mensal-de-r-1-100/",
    "https://uemanet.uema.br/2026/12/09/edital-n-17-2026-uemanet-uema-retificacao-no-01-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuacao-em/",
-   "https://uemanet.uema.br/2026/12/02/edital-n-07-2026-uemanet-uema-16a-convocacao-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuaca/"
+   "https://uemanet.uema.br/2026/12/02/edital-n-07-2026-uemanet-uema-16a-convocacao-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuaca/",
+   "https://uemanet.uema.br/2026/12/01/edital-n-07-2026-uemanet-uema-15a-convocacao-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-de-mediadores-pedagogicos-presenciais-para-atuaca/",
+   "https://uemanet.uema.br/2026/12/02/edital-n-37-2025-uemanet-uema-28a-convocacao-processo-de-selecao-simplificado-para-formacao-de-cadastro-de-reserva-para-professor-formador-dos-cursos-de-nivel-super/"
   ],
   "UEMASUL": [],
   "UECE": [
@@ -1523,14 +1597,14 @@
   ],
   "INES": [],
   "UNIOESTE": [
-   "https://www.unioeste.br/portal/neaduni/inicio",
    "https://www.unioeste.br/portal/neaduni-links",
    "https://www.unioeste.br/portal/neaduni/legislacao-ead/editais/abertos",
    "https://www.unioeste.br/portal/neaduni/legislacao-ead/editais-ead-todos",
    "https://www.unioeste.br/pss-ead",
    "https://www.unioeste.br/portal/neaduni",
    "https://www.unioeste.br/portal/neaduni/legislacao-ead/tcc-e-estagio",
-   "https://www.unioeste.br/portal/neaduni/projetos/capacitacao-ead"
+   "https://www.unioeste.br/portal/neaduni/projetos/capacitacao-ead",
+   "https://www.unioeste.br/portal/neaduni/cursos-ead"
   ],
   "UEPG": [
    "https://ead.uepg.br/site/",
