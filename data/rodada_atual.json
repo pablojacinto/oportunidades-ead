@@ -1,11 +1,11 @@
 {
- "data": "2026-12-12",
+ "data": "2026-12-16",
  "tipo": "automática",
  "instituicoes_na_base": 174,
  "instituicoes_percorridas": 174,
- "instituicoes_lidas": 141,
- "com_pagina_ead_localizada": 114,
- "paginas_lidas": 1362,
+ "instituicoes_lidas": 139,
+ "com_pagina_ead_localizada": 111,
+ "paginas_lidas": 1348,
  "inacessiveis": [
   {
    "sigla": "CPII",
@@ -18,12 +18,32 @@
    ]
   },
   {
+   "sigla": "ESP-CE",
+   "uf": "CE",
+   "erros": [
+    {
+     "url": "https://www.esp.ce.gov.br/",
+     "erro": "HTTP 403"
+    }
+   ]
+  },
+  {
    "sigla": "ESP-MG",
    "uf": "MG",
    "erros": [
     {
      "url": "https://www.esp.mg.gov.br/",
      "erro": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "sigla": "FAMERP",
+   "uf": "SP",
+   "erros": [
+    {
+     "url": "https://www.famerp.br/",
+     "erro": "HTTP 503"
     }
    ]
   },
@@ -88,20 +108,6 @@
    ]
   },
   {
-   "sigla": "IFSP",
-   "uf": "SP",
-   "erros": [
-    {
-     "url": "https://concursopublico.ifsp.edu.br/",
-     "erro": "HTTP 403"
-    },
-    {
-     "url": "https://www.ifsp.edu.br/",
-     "erro": "HTTP 403"
-    }
-   ]
-  },
-  {
    "sigla": "INES",
    "uf": "RJ",
    "erros": [
@@ -132,6 +138,24 @@
    ]
   },
   {
+   "sigla": "UEMA",
+   "uf": "MA",
+   "erros": [
+    {
+     "url": "https://uemanet.uema.br/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://uemanet.uema.br/editais/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://uemanet.uema.br/2026/12/01/da-formacao-a-sala-de-aula-trajetoria-de-egresso-da-uema-destaca-o-papel-da-ead-na-construcao-de-novos-caminhos-profissionais/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
    "sigla": "UEMG",
    "uf": "MG",
    "erros": [
@@ -150,6 +174,16 @@
    ]
   },
   {
+   "sigla": "UENF",
+   "uf": "RJ",
+   "erros": [
+    {
+     "url": "https://uenf.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
    "sigla": "UEPA",
    "uf": "PA",
    "erros": [
@@ -164,29 +198,19 @@
    ]
   },
   {
-   "sigla": "UERJ",
-   "uf": "RJ",
+   "sigla": "UESPI",
+   "uf": "PI",
    "erros": [
     {
-     "url": "https://www.uerj.br/",
-     "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "UFCA",
-   "uf": "CE",
-   "erros": [
-    {
-     "url": "https://www.ufca.edu.br/cursos/educacao-a-distancia/centro-de-educacao-a-distancia/editais-e-selecoes/",
+     "url": "https://neadseletivos.uespi.br/",
      "erro": "ConnectionError"
     },
     {
-     "url": "https://www.ufca.edu.br/cursos/educacao-a-distancia/",
+     "url": "https://uespi.br/",
      "erro": "ConnectionError"
     },
     {
-     "url": "https://www.ufca.edu.br/instituicao/servicos/centro-de-educacao-a-distancia-cead/",
+     "url": "https://uespi.br/uapi/",
      "erro": "ConnectionError"
     }
    ]
@@ -226,16 +250,6 @@
    ]
   },
   {
-   "sigla": "UFOB",
-   "uf": "BA",
-   "erros": [
-    {
-     "url": "https://ufob.edu.br/",
-     "erro": "HTTP 403"
-    }
-   ]
-  },
-  {
    "sigla": "UFPE",
    "uf": "PE",
    "erros": [
@@ -264,6 +278,24 @@
    ]
   },
   {
+   "sigla": "UFRB",
+   "uf": "BA",
+   "erros": [
+    {
+     "url": "https://www2.ufrb.edu.br/ead/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://www.ufrb.edu.br/cfp/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://www2.ufrb.edu.br/ead/editais?view=connection",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
    "sigla": "UFRGS",
    "uf": "RS",
    "erros": [
@@ -278,16 +310,6 @@
     {
      "url": "https://www.ufrgs.br/gip/",
      "erro": "ConnectionError"
-    }
-   ]
-  },
-  {
-   "sigla": "UFSB",
-   "uf": "BA",
-   "erros": [
-    {
-     "url": "https://ufsb.edu.br/",
-     "erro": "ReadTimeout"
     }
    ]
   },
@@ -311,6 +333,24 @@
     },
     {
      "url": "https://www.uneal.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
+   "sigla": "UNIFEI",
+   "uf": "MG",
+   "erros": [
+    {
+     "url": "https://ceduc.unifei.edu.br/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://unifei.edu.br/evento/ead-em-pauta-2026/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://proex.unifei.edu.br/editais/",
      "erro": "ConnectTimeout"
     }
    ]
@@ -372,6 +412,20 @@
    ]
   },
   {
+   "sigla": "USCS",
+   "uf": "SP",
+   "erros": [
+    {
+     "url": "https://uscs.edu.br/cursos-ead/",
+     "erro": "ConnectTimeout"
+    },
+    {
+     "url": "https://www.uscs.edu.br/",
+     "erro": "ConnectTimeout"
+    }
+   ]
+  },
+  {
    "sigla": "UnAC-ES",
    "uf": "ES",
    "erros": [
@@ -390,23 +444,11 @@
      "erro": "HTTP 403"
     }
    ]
-  },
-  {
-   "sigla": "Uni-FACEF",
-   "uf": "SP",
-   "erros": [
-    {
-     "url": "https://www.unifacef.com.br/",
-     "erro": "HTTP 403"
-    }
-   ]
   }
  ],
  "sem_pagina_ead_localizada": [
   "ENAP",
-  "ESP-CE",
   "FAMEMA",
-  "FAMERP",
   "FUNDAJ",
   "IF Sudeste MG",
   "IFAM",
@@ -415,13 +457,15 @@
   "IFRS",
   "IFTM",
   "UEMASUL",
-  "UENF",
+  "UERJ",
   "UFAPE",
   "UFCAT",
   "UFJ",
   "UFLA",
+  "UFOB",
   "UFRJ",
   "UFRN",
+  "UFSB",
   "UNA-SUS",
   "UNESPAR",
   "UNICAMP",
@@ -429,13 +473,14 @@
   "UNIFAI",
   "UPE",
   "USP",
+  "Uni-FACEF",
   "UniRV"
  ],
  "portais": [
   {
    "nome": "PCI Concursos",
    "erro": null,
-   "achados": 1
+   "achados": 0
   },
   {
    "nome": "Concursos no Brasil",
@@ -444,7 +489,7 @@
   },
   {
    "nome": "LinkedIn Jobs",
-   "erro": null,
+   "erro": "HTTP 429",
    "achados": 0
   },
   {
@@ -459,18 +504,18 @@
   },
   {
    "nome": "PEBSP: tutor EaD",
-   "erro": null,
-   "achados": 5
+   "erro": "HTTP 403",
+   "achados": 0
   },
   {
    "nome": "PEBSP: especializações",
-   "erro": null,
-   "achados": 2
+   "erro": "HTTP 403",
+   "achados": 0
   },
   {
    "nome": "PEBSP: mestrados",
-   "erro": null,
-   "achados": 1
+   "erro": "HTTP 403",
+   "achados": 0
   },
   {
    "nome": "Folha Dirigida / Qconcursos",
@@ -490,7 +535,7 @@
   {
    "nome": "Conecta Professores",
    "erro": null,
-   "achados": 3
+   "achados": 1
   },
   {
    "nome": "InfoEducação",
@@ -505,7 +550,7 @@
   {
    "nome": "Oportunidades Docentes",
    "erro": null,
-   "achados": 4
+   "achados": 2
   },
   {
    "nome": "Oportunidades Docentes: processos seletivos",
@@ -514,18 +559,18 @@
   },
   {
    "nome": "Blog Veja História (fonte do Oportunidades Docentes)",
-   "erro": "HTTP 429",
+   "erro": "HTTP 404",
    "achados": 0
   }
  ],
- "candidatos": 1010,
- "candidatos_novos": 91,
+ "candidatos": 1050,
+ "candidatos_novos": 160,
  "ampliacao": {
   "instituicoes_novas": [],
   "sem_site_localizado": [],
   "instituicoes_descobertas_total": 0,
-  "paginas_novas_aprendidas": 127,
-  "paginas_conhecidas_total": 1336
+  "paginas_novas_aprendidas": 93,
+  "paginas_conhecidas_total": 1372
  },
  "listas_mestras": {
   "abruem": {
@@ -1180,9 +1225,7 @@
    "https://ead.ifrn.edu.br/edital-52-2026-dg-zl-re-ifrn",
    "https://ead.ifrn.edu.br/edital-51-2026-dg-zl-re-ifrn"
   ],
-  "IFRS": [
-   "https://ead.ifrs.edu.br/"
-  ],
+  "IFRS": [],
   "IFBA": [
    "https://portal.ifba.edu.br/ead/uab",
    "https://portal.ifba.edu.br/ead",
@@ -1224,7 +1267,16 @@
    "https://portal.ufvjm.edu.br/dead/graduacao",
    "https://portal.ufvjm.edu.br/dead/pos-graduacao"
   ],
-  "IFSP": [],
+  "IFSP": [
+   "https://concursopublico.ifsp.edu.br/",
+   "https://concursopublico.ifsp.edu.br/editais",
+   "https://concursopublico.ifsp.edu.br/not%C3%ADcias/processo-seletivo-simplificado-contrata%C3%A7%C3%A3o-de-professor-visitante-edital-0012022",
+   "https://concursopublico.ifsp.edu.br/arquivos/resultado-de-convoca%C3%A7%C3%A3o-edital-1432026",
+   "https://concursopublico.ifsp.edu.br/arquivos/resultado-de-convoca%C3%A7%C3%A3o-edital-1422026",
+   "https://concursopublico.ifsp.edu.br/arquivos/resultado-de-convoca%C3%A7%C3%A3o-edital-1412026",
+   "https://concursopublico.ifsp.edu.br/arquivos/resultado-de-convoca%C3%A7%C3%A3o-edital-1402026",
+   "https://concursopublico.ifsp.edu.br/arquivos/resultado-de-convoca%C3%A7%C3%A3o-edital-1392026"
+  ],
   "IFAM": [],
   "IFSC": [
    "https://www.ifsc.edu.br/editais-ead",
@@ -1468,14 +1520,7 @@
    "https://ifmt.edu.br/politica-de-ingresso-e-selecoes/perguntas-frequentes/",
    "https://ifmt.edu.br/politica-de-ingresso-e-selecoes/videos-orientativos/"
   ],
-  "UEMG": [
-   "https://www.uemg.br/courses3/course/letras-libras-lingua-portuguesa-suas-literaturas",
-   "https://www.uemg.br/courses3/course/segunda-licenciatura-em-letras-portugues-e-suas-literaturas-ead",
-   "https://www.uemg.br/courses3/course/segunda-licenciatura-em-musica-educacao-musical-escolar-ead",
-   "https://www.uemg.br/publicacoes/24808-edital-ppge-n-06-2026-doutorado-em-educacao-turma-2027-retificacao-n-03",
-   "https://www.uemg.br/publicacoes/24807-edital-ppge-07-2026-mestrado-em-educacao-turma-2027-retificacao-03",
-   "https://www.uemg.br/publicacoes/24809-contratacao-temp-de-professores-47-2026-diamantina-lista-de-inscritos"
-  ],
+  "UEMG": [],
   "UENF": [],
   "USP": [],
   "UNIVESP": [],

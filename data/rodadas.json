@@ -1,5 +1,636 @@
 [
  {
+  "data": "2026-12-16",
+  "tipo": "automática",
+  "instituicoes_na_base": 174,
+  "instituicoes_percorridas": 174,
+  "instituicoes_lidas": 139,
+  "com_pagina_ead_localizada": 111,
+  "paginas_lidas": 1348,
+  "inacessiveis": [
+   {
+    "sigla": "CPII",
+    "uf": "RJ",
+    "erros": [
+     {
+      "url": "https://www.cp2.g12.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "ESP-CE",
+    "uf": "CE",
+    "erros": [
+     {
+      "url": "https://www.esp.ce.gov.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "ESP-MG",
+    "uf": "MG",
+    "erros": [
+     {
+      "url": "https://www.esp.mg.gov.br/",
+      "erro": "HTTP 404"
+     }
+    ]
+   },
+   {
+    "sigla": "FAMERP",
+    "uf": "SP",
+    "erros": [
+     {
+      "url": "https://www.famerp.br/",
+      "erro": "HTTP 503"
+     }
+    ]
+   },
+   {
+    "sigla": "IFAC",
+    "uf": "AC",
+    "erros": [
+     {
+      "url": "https://www.ifac.edu.br/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "IFMA",
+    "uf": "MA",
+    "erros": [
+     {
+      "url": "https://portal.ifma.edu.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "IFNMG",
+    "uf": "MG",
+    "erros": [
+     {
+      "url": "https://www.ifnmg.edu.br/",
+      "erro": "HTTP 405"
+     }
+    ]
+   },
+   {
+    "sigla": "IFPA",
+    "uf": "PA",
+    "erros": [
+     {
+      "url": "https://ifpa.edu.br/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "IFPI",
+    "uf": "PI",
+    "erros": [
+     {
+      "url": "https://www.ifpi.edu.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "IFRJ",
+    "uf": "RJ",
+    "erros": [
+     {
+      "url": "https://portal.ifrj.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "INES",
+    "uf": "RJ",
+    "erros": [
+     {
+      "url": "https://www.gov.br/ines/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "UEAP",
+    "uf": "AP",
+    "erros": [
+     {
+      "url": "https://www.ueap.edu.br/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "UEFS",
+    "uf": "BA",
+    "erros": [
+     {
+      "url": "https://www.uefs.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UEMA",
+    "uf": "MA",
+    "erros": [
+     {
+      "url": "https://uemanet.uema.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://uemanet.uema.br/editais/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://uemanet.uema.br/2026/12/01/da-formacao-a-sala-de-aula-trajetoria-de-egresso-da-uema-destaca-o-papel-da-ead-na-construcao-de-novos-caminhos-profissionais/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UEMG",
+    "uf": "MG",
+    "erros": [
+     {
+      "url": "https://www.uemg.br/publicacoes",
+      "erro": "HTTP 403"
+     },
+     {
+      "url": "https://www.uemg.br/courses3/course/letras-libras-lingua-portuguesa-suas-literaturas",
+      "erro": "HTTP 403"
+     },
+     {
+      "url": "https://www.uemg.br/courses3/course/segunda-licenciatura-em-letras-portugues-e-suas-literaturas-ead",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "UENF",
+    "uf": "RJ",
+    "erros": [
+     {
+      "url": "https://uenf.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UEPA",
+    "uf": "PA",
+    "erros": [
+     {
+      "url": "https://www.uepa.br/pt-br/editais",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.uepa.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UESPI",
+    "uf": "PI",
+    "erros": [
+     {
+      "url": "https://neadseletivos.uespi.br/",
+      "erro": "ConnectionError"
+     },
+     {
+      "url": "https://uespi.br/",
+      "erro": "ConnectionError"
+     },
+     {
+      "url": "https://uespi.br/uapi/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "UFCG",
+    "uf": "PB",
+    "erros": [
+     {
+      "url": "https://portal.ufcg.edu.br/editais-de-concursos-e-processos-seletivos/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://portal.ufcg.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UFDPar",
+    "uf": "PI",
+    "erros": [
+     {
+      "url": "https://ufdpar.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UFNT",
+    "uf": "TO",
+    "erros": [
+     {
+      "url": "https://www.ufnt.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UFPE",
+    "uf": "PE",
+    "erros": [
+     {
+      "url": "https://www.ufpe.br/ead/editais",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.ufpe.br/ead",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://ead.ufpe.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UFR",
+    "uf": "MT",
+    "erros": [
+     {
+      "url": "https://ufr.edu.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "UFRB",
+    "uf": "BA",
+    "erros": [
+     {
+      "url": "https://www2.ufrb.edu.br/ead/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.ufrb.edu.br/cfp/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www2.ufrb.edu.br/ead/editais?view=connection",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UFRGS",
+    "uf": "RS",
+    "erros": [
+     {
+      "url": "https://www.ufrgs.br/sead/",
+      "erro": "ConnectionError"
+     },
+     {
+      "url": "https://www.ufrgs.br/plageder/",
+      "erro": "ConnectionError"
+     },
+     {
+      "url": "https://www.ufrgs.br/gip/",
+      "erro": "ConnectionError"
+     }
+    ]
+   },
+   {
+    "sigla": "UNCISAL",
+    "uf": "AL",
+    "erros": [
+     {
+      "url": "https://www.uncisal.edu.br/",
+      "erro": "não é HTML ()"
+     }
+    ]
+   },
+   {
+    "sigla": "UNEAL",
+    "uf": "AL",
+    "erros": [
+     {
+      "url": "https://www.uneal.edu.br/nead",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.uneal.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UNIFEI",
+    "uf": "MG",
+    "erros": [
+     {
+      "url": "https://ceduc.unifei.edu.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://unifei.edu.br/evento/ead-em-pauta-2026/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://proex.unifei.edu.br/editais/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UNIFESP",
+    "uf": "SP",
+    "erros": [
+     {
+      "url": "https://site.unifesp.br/uab/",
+      "erro": "HTTP 403"
+     },
+     {
+      "url": "https://www.unifesp.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "UNIFESSPA",
+    "uf": "PA",
+    "erros": [
+     {
+      "url": "https://editais.unifesspa.edu.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.unifesspa.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UNIR",
+    "uf": "RO",
+    "erros": [
+     {
+      "url": "https://processoseletivo.unir.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://dired.unir.br/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.unir.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UNIVESP",
+    "uf": "SP",
+    "erros": [
+     {
+      "url": "https://univesp.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   },
+   {
+    "sigla": "USCS",
+    "uf": "SP",
+    "erros": [
+     {
+      "url": "https://uscs.edu.br/cursos-ead/",
+      "erro": "ConnectTimeout"
+     },
+     {
+      "url": "https://www.uscs.edu.br/",
+      "erro": "ConnectTimeout"
+     }
+    ]
+   },
+   {
+    "sigla": "UnAC-ES",
+    "uf": "ES",
+    "erros": [
+     {
+      "url": "https://secti.es.gov.br/",
+      "erro": "HTTP 400"
+     }
+    ]
+   },
+   {
+    "sigla": "UnDF",
+    "uf": "DF",
+    "erros": [
+     {
+      "url": "https://www.undf.edu.br/",
+      "erro": "HTTP 403"
+     }
+    ]
+   }
+  ],
+  "sem_pagina_ead_localizada": [
+   "ENAP",
+   "FAMEMA",
+   "FUNDAJ",
+   "IF Sudeste MG",
+   "IFAM",
+   "IFC",
+   "IFPR",
+   "IFRS",
+   "IFTM",
+   "UEMASUL",
+   "UERJ",
+   "UFAPE",
+   "UFCAT",
+   "UFJ",
+   "UFLA",
+   "UFOB",
+   "UFRJ",
+   "UFRN",
+   "UFSB",
+   "UNA-SUS",
+   "UNESPAR",
+   "UNICAMP",
+   "UNICERRADO",
+   "UNIFAI",
+   "UPE",
+   "USP",
+   "Uni-FACEF",
+   "UniRV"
+  ],
+  "portais": [
+   {
+    "nome": "PCI Concursos",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "Concursos no Brasil",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "LinkedIn Jobs",
+    "erro": "HTTP 429",
+    "achados": 0
+   },
+   {
+    "nome": "Indeed Brasil",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "Encontra Prof's",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "PEBSP: tutor EaD",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "PEBSP: especializações",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "PEBSP: mestrados",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "Folha Dirigida / Qconcursos",
+    "erro": "HTTP 403",
+    "achados": 0
+   },
+   {
+    "nome": "Ache Concursos",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "JC Concursos",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "Conecta Professores",
+    "erro": null,
+    "achados": 1
+   },
+   {
+    "nome": "InfoEducação",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "Oportunidades MA",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "Oportunidades Docentes",
+    "erro": null,
+    "achados": 2
+   },
+   {
+    "nome": "Oportunidades Docentes: processos seletivos",
+    "erro": null,
+    "achados": 0
+   },
+   {
+    "nome": "Blog Veja História (fonte do Oportunidades Docentes)",
+    "erro": "HTTP 404",
+    "achados": 0
+   }
+  ],
+  "candidatos": 1050,
+  "candidatos_novos": 160,
+  "ampliacao": {
+   "instituicoes_novas": [],
+   "sem_site_localizado": [],
+   "instituicoes_descobertas_total": 0,
+   "paginas_novas_aprendidas": 93,
+   "paginas_conhecidas_total": 1372
+  },
+  "listas_mestras": {
+   "abruem": {
+    "ok": true,
+    "total_lido": 46,
+    "ausentes_na_base": []
+   },
+   "capes_uab": {
+    "ok": true,
+    "arquivos": [
+     "BR-CAPES-PROGRAMA-UAB-2023-2024-07-01",
+     "BR-CAPES-PROGRAMA-UAB-2024-2025-10-01",
+     "BR-CAPES-PROGRAMA-UAB-2025-2026-10-01"
+    ],
+    "ies_na_lista": 144,
+    "colunas": [
+     "AN_INICIO_OFERTA",
+     "NM_REGIAO",
+     "SG_UF",
+     "SG_INSTITUICAO_ENSINO",
+     "NM_IES",
+     "DS_TIPO_CURSO",
+     "NM_CURSO",
+     "ST_FORMACAO_PROFESSORES",
+     "NM_SITUACAO_OFERTA",
+     "ID_POLO",
+     "SG_REGIAO_POLO",
+     "SG_UF_POLO",
+     "NM_SITUACAO_POLO",
+     "NM_POLO",
+     "NM_MUNICIPIO_POLO",
+     "DS_ENDERECO_POLO",
+     "NR_ENDERECO_POLO",
+     "NM_BAIRRO_POLO",
+     "NR_DDD_POLO",
+     "NR_TELEFONE_POLO",
+     "DS_EMAIL_POLO",
+     "QT_INGRESSANTES",
+     "QT_MATRICULADOS",
+     "QT_DESVINCULADO",
+     "QT_DESISTENTE",
+     "QT_FALECIDO",
+     "QT_FORMADOS",
+     "QT_TRANCADOS",
+     "QT_RETIDOS_TCC",
+     "QT_TRANSFERIDO",
+     "QT_NAO_CONCLUINTE",
+     "QT_MATRICULA_CANCELADA",
+     "QT_NAO_MATRICULADO_SEMESTRE"
+    ],
+    "ausentes_na_base": []
+   },
+   "emec": {
+    "ok": false,
+    "erro": "sem interface de dados aberta estável; conferência manual"
+   }
+  }
+ },
+ {
   "data": "2026-12-12",
   "tipo": "automática",
   "instituicoes_na_base": 174,
